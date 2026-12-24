@@ -95,7 +95,7 @@ write(root/'report.json',report)
 write(root/'pending.json',pending)
 print('Pairs:',len(out),'Pending:',sum(map(len,pending.values())),'Conflicts:',len(conflicts),'Errors:',len(errors))
 if errors or pending or not out:raise SystemExit('Check report.json and pending.json. Build stopped.')
-manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.2.0',author='GU 中文社区',description='为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.0.6',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
+manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.2.1',author='GU 中文社区',description='为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.0.6',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
 loc=dict(culture='zh-Hans',name='简体中文',pairs=sorted(out.items()))
 files={'mod.json':manifest,'Localization/zh-Hans.json':loc}
 for name,data in files.items():write(release/name,data)

@@ -1,0 +1,1920 @@
+{
+  "Amarath": {
+    "DisplayName": "eece091c0c013a7bce446678",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "9ef237c927dd52f59fd69b26",
+    "Manufacturer": "39530dd0ea963d3c063d79df",
+    "Description": "8c1eb281c285b67211ecdd6e"
+  },
+  "Aurora": {
+    "DisplayName": "e9de098c7733b1b9a6c985aa",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "1c802c12d75dd8289ba09129",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "3457917179141c2e07c88ef3"
+  },
+  "AuroraI": {
+    "DisplayName": "9f8c629d33ede518a43d0daf",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "413fbb60a1c1f1b2b0f75a16",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "77c94fd59ec918e83cf8ff9c"
+  },
+  "AuroraMiner": {
+    "DisplayName": "e18b91bdbdca86f7bcf878c0",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "5fda5acc8f4cab80578350f5",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "d0b1f14148d138070e3e11f1"
+  },
+  "AuroraMinerMk1": {
+    "DisplayName": "6be1f84b42bdc387cea88b2a",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "5fda5acc8f4cab80578350f5",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "37da8439321117d9495d01eb"
+  },
+  "AuroraMk1": {
+    "DisplayName": "393f86b56634d22314ef193b",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "1c802c12d75dd8289ba09129",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "a94e939743376f00903b83fd"
+  },
+  "AuroraP": {
+    "DisplayName": "9dc4de9377677a2145b26fca",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "b438ff0b011230d33d58a3f3",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "e21b1a98dce02bbba2617ff3"
+  },
+  "AxiomAegis": {
+    "DisplayName": "969850e59a53a9708dbdd269",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "2410a703291815dea4308ae1",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "25fbb8db006d864c6e130765"
+  },
+  "AxiomAxis": {
+    "DisplayName": "32b73caefac13ae83b468dce",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "9199ecb1efa0504bcd41dedc",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "823d5cfa9256da56f294115c"
+  },
+  "AxiomBit": {
+    "DisplayName": "869360a6f4f268964b8cb8f0",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "4492ca32c10a9f0fcae0c9b3",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "2b49cc27a05fbd142cadc894"
+  },
+  "AxiomCipher": {
+    "DisplayName": "8c3e467dc5c897ad5815261c",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "74f6356419009acca471c609",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "0fdd2c6e639b731b6a00ff94"
+  },
+  "AxiomCore": {
+    "DisplayName": "7a44be3e4c23cbfe253057c0",
+    "ClassName": "115ccf9610656d3b5afd25f3",
+    "Role": "68e6834080b12c142ece2ab8",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "cd0bab0b487be72a6aaba30f"
+  },
+  "AxiomFacet": {
+    "DisplayName": "137639b3400c000a01304288",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "a86800634e9c4fb690a87b28",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "98c9889d5b0bebd6a4fa3733"
+  },
+  "AxiomFlux": {
+    "DisplayName": "f5edfb1fdf449300af6a0e1a",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "62c1bc076c92133f5db29cec",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "b5525aa992771ac8cc4dd551"
+  },
+  "AxiomForge": {
+    "DisplayName": "8899ecd1626db63dd12b9c57",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "c96443ff928bf5c6e2c4b6cd",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "24ce3f1d75e0b5c5efa78461"
+  },
+  "AxiomFreighter": {
+    "DisplayName": "c0dd471fdb2bb406fcb24917",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "700d06730926fbab06e88e6d",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "573e0a172b1ca08109cabb4b"
+  },
+  "AxiomHarvester": {
+    "DisplayName": "f08484d3f81c300daa3a3157",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "0a90a87e9331dc958eb3d150",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "34c39c6d76fc622a69abca83"
+  },
+  "AxiomLargeMiner": {
+    "DisplayName": "7e6e6092c69058260e473e3d",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "3fe7aeb1cdf8a787b18b8db6",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "fdafac0e656e89913617c0a0"
+  },
+  "AxiomMatrix": {
+    "DisplayName": "76a2171c057b730faadfe352",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "e4acc50b7c62085d12c3539b",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "327f5610b45133edd9d35979"
+  },
+  "AxiomMonad": {
+    "DisplayName": "70e4b402ad6e8a15cb677ca1",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "e24ad97c16b1581329ed854a",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "d83d799a10a8cd272ad0857e"
+  },
+  "AxiomNull": {
+    "DisplayName": "fa1d2db62d4d952e2031452e",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "c351d324883c0b146c806672",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "ef17ed3ec31006ed4decda46"
+  },
+  "AxiomOverseer": {
+    "DisplayName": "dd9903bb025ee8f74832cd54",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "219b0b0bd07ea341515d751d",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "a5f61597157858895aa9c278"
+  },
+  "AxiomParadox": {
+    "DisplayName": "2a0bf9ec5555007d659262fd",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "9d575b9fc3a91df519ea6fa3",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "5c32c729f20e747188ae43c9"
+  },
+  "AxiomPrime": {
+    "DisplayName": "dd8444850764b8740de73e71",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "19c12847b8f778a9f005bfc1",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "b9636a308020ff839eb4ff51"
+  },
+  "AxiomProof": {
+    "DisplayName": "7fbb3ccf9640651f69af3626",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "679bd1fa90529870dd0cec7b",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "9542ef06ec842d55ac4e2010"
+  },
+  "AxiomQuanta": {
+    "DisplayName": "9770a24058b547b49bb78c85",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "fe920663a58970ca6d963f22",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "39964ede50c9b1fea507b0b4"
+  },
+  "AxiomTensor": {
+    "DisplayName": "8ccc264ac3ba91d7dee90540",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "ed10cc8a1551da984cc45720",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "b90b77bd43a5f4762c6c2d1d"
+  },
+  "AxiomTheorem": {
+    "DisplayName": "ddcf66198ebe790bbc61bc4b",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "a571f35c61f7b3f94970e287",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "c16d4be396815c6aead0f7a1"
+  },
+  "AxiomVector": {
+    "DisplayName": "a56ad3f2440820608303a0d4",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "6b1065b388a10488177326a7",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "6e19f3145f27de94461830f5"
+  },
+  "AxiomZero": {
+    "DisplayName": "973d0c649aa97a0635e38739",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "3c93c0949d42f79e662fdef2",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "0cad395adb74a72cc9a6ea8c"
+  },
+  "Basilisk": {
+    "DisplayName": "5fac2c3826942f50c8017db4",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "8f6282eec15faece73357081",
+    "Manufacturer": "dbf7596330b7825f2ee1736c",
+    "Description": "f42fdc7d67d63d73185a7d8d"
+  },
+  "Blackwake": {
+    "DisplayName": "92b2d9660bbbfca36780d8b6",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "93fb9b11aa04cbababc24e32",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "323e369fe51d268600c04b13"
+  },
+  "CalderaAdamant": {
+    "DisplayName": "d0db6ac5f0e8f67b1a84a7e1",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "ab1d03adacacae054f33f18d",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "cc56014b7b4f23932ae527c2"
+  },
+  "CalderaAnvil": {
+    "DisplayName": "297fa03ced0b0de4014e5ffe",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "e65adb8fd539befe12c9ebb9",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "06056edfb2f6a1a0dab108cb"
+  },
+  "CalderaBastion": {
+    "DisplayName": "863cf03d3363b90e8991e431",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "ac548c2387d33e791e974d65",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "8be948845c633a73adb689d8"
+  },
+  "CalderaBellows": {
+    "DisplayName": "7b10e2358b701338941977a5",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "2a6e218f127acbce3ff08aac",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "98cb058dd45f627afbc4efe8"
+  },
+  "CalderaBlackanvil": {
+    "DisplayName": "e422988ad18463f8535614c9",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "014967bbcfe180a4201aefee",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "e1952ad4847206fc53c7bf99"
+  },
+  "CalderaCinderwing": {
+    "DisplayName": "fcbc75963c4e860576fb56b7",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "e65adb8fd539befe12c9ebb9",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "59ace80fbe59f34f0005dcc7"
+  },
+  "CalderaClinker": {
+    "DisplayName": "93c480a6ccee97529d27a45b",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "7478ae5ca0682d946dcc0e58",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "509a06c5e9fd367705f65670"
+  },
+  "CalderaCoalwing": {
+    "DisplayName": "6ec0bc17716f26a8088c626a",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "925952337538a63d6a2ef13b",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "de85c8e7bf0920aa6be02d5e"
+  },
+  "CalderaDeepmaw": {
+    "DisplayName": "2ced59e27623f325df99a0b8",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "5fda5acc8f4cab80578350f5",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "c0d798abd4f11561dd74218f"
+  },
+  "CalderaForgehand": {
+    "DisplayName": "a461efed73a24414791ed91a",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "e2eaccb3825a0479f1984561",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "1d1bf1a4754bd77ab1e35dc4"
+  },
+  "CalderaFoundry": {
+    "DisplayName": "88bc6ea46083b1ed223f6a2c",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "ecc39e22ee13f5ac4fc2d80f",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "0b985075b5d2fa31cc0ea2de"
+  },
+  "CalderaHammerfall": {
+    "DisplayName": "ab587e298673b55d847f090a",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "9ef237c927dd52f59fd69b26",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "36eaea1477e97bcab4f1c582"
+  },
+  "CalderaHearth": {
+    "DisplayName": "0c8b0dbef56c96272926eb41",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "23d4948eefc243f9e91f9dfc",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "570e0d181a8d089a302e7415"
+  },
+  "CalderaIroncaravan": {
+    "DisplayName": "275540d46ab56fa092c64789",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "f672ddbf79d3a20dfc4208fd",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "1ba54c5674f48bb0d97ff94f"
+  },
+  "CalderaIronhide": {
+    "DisplayName": "4c64a28872f840694f3a54a1",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "d46b3de2e3af978652ce0bc5",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "39df6ec079399de734d96757"
+  },
+  "CalderaIronmantle": {
+    "DisplayName": "e57191ff143eb9d597e95ea8",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "97a90f1225d2d99473cb6759",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "95fe6146e178bcaead728337"
+  },
+  "CalderaIronmass": {
+    "DisplayName": "8307935b74f893bb43407422",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "e0b3db13eaa069a87aae881b",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "bf8ec7b4159a04869c85eea5"
+  },
+  "CalderaKilnmaw": {
+    "DisplayName": "246af54b8508fc33b095d0f4",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "ac548c2387d33e791e974d65",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "877960c1911dc07de120eb5b"
+  },
+  "CalderaKilnward": {
+    "DisplayName": "ee84af8795ae758df1bc8265",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "37cf41056a5e50df5b1f5017",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "9bf5411e47b3fa79cbd334f8"
+  },
+  "CalderaLoadforge": {
+    "DisplayName": "46f0059135a2b218815a4956",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "ecc39e22ee13f5ac4fc2d80f",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "f978a5b5a6555835534868fb"
+  },
+  "CalderaMoltenCrown": {
+    "DisplayName": "e810603f8d1564460457471b",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "9288eb26101f4d91166ad66d",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "a293ff49ba6fb89387e66e29"
+  },
+  "CalderaOrebreaker": {
+    "DisplayName": "b65140eaef44f6c6d338ad18",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "828c6621c2b06b74cd4ba68f",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "f6a2fa012d5264bbf4c1bdaa"
+  },
+  "CalderaOrefort": {
+    "DisplayName": "310e24d690b06eb3ee22a05c",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "d91cb2b3f292deea68db5c45",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "c24d4addf5cdd5ae75daf446"
+  },
+  "CalderaRedoubt": {
+    "DisplayName": "da10a6fe2379837346402fe8",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "4da202dc57c6b8b68bec5595",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "c381b355c8d879cc85e2a42f"
+  },
+  "CalderaRivet": {
+    "DisplayName": "e3c96cfb53c6ed3e03eb5ccd",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "7478ae5ca0682d946dcc0e58",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "64c52abbbaaa0c4e77c696fe"
+  },
+  "CalderaScoria": {
+    "DisplayName": "23fde169e4decabf67c90057",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "7478ae5ca0682d946dcc0e58",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "b473e330ee85b1aa68d2eb03"
+  },
+  "CalderaSlagguard": {
+    "DisplayName": "c7f833a870c6224c308fcc74",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "e8deeb40ec6332abeaa5609d",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "260b8ba0a85ff5b8d9063ef4"
+  },
+  "CalderaSlaghammer": {
+    "DisplayName": "57f7a4586d75d36dae9e4698",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "d46b3de2e3af978652ce0bc5",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "bc79cd6f8940d49fc7e19152"
+  },
+  "CalderaSledge": {
+    "DisplayName": "d102fd07e96dc38079a4088d",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "718ff7de58071d0ec48fdf04",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "71ddabfb5aa84d8040c78737"
+  },
+  "CalderaSmelt": {
+    "DisplayName": "68fbcec94be5b9cf3e63316d",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "925952337538a63d6a2ef13b",
+    "Manufacturer": "4596f024f10925e73b615e4d",
+    "Description": "8f82384e0d34cc1a9e8eaf49"
+  },
+  "CalderaTitanvault": {
+    "DisplayName": "7ed9d9c4c8da63e7d3d9109c",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "a9363fbad69ba755873e7096",
+    "Manufacturer": "ffb30cba0025460990b6f3e0",
+    "Description": "d911b227d6237694595f27a9"
+  },
+  "Camel": {
+    "DisplayName": "31e4041f45daa91faef7d51f",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "35a7ed7bf7cc626b4369a46e",
+    "Manufacturer": "29e7305807df47d0dfca1abc",
+    "Description": "0535988a0dbcc83d5e0fac6d"
+  },
+  "Caravan": {
+    "DisplayName": "954f97238b5afd7a2ef52389",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "f672ddbf79d3a20dfc4208fd",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "e9012290d7e0c82e8ec11329"
+  },
+  "CaravanI": {
+    "DisplayName": "065f2098645463b6388ff996",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "9322000d777bfc40fdb61b29",
+    "Manufacturer": "0def750f0f1eb135f25f1f8a",
+    "Description": "954981924ed652a9a18c6ca7"
+  },
+  "Cardinal": {
+    "DisplayName": "6cc27befb6ec498b5c00b5a1",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "098c345c0bd37982e4fb87e9",
+    "Manufacturer": "1eac3e6cbfc21236da1d6ace",
+    "Description": "5a6aae1320812a9eb7094d1e"
+  },
+  "Carrion": {
+    "DisplayName": "45d42316ffb5b8963b8d6662",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "9148d5945474866ddc7ae983",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "ad39227840091ae57b23e3fa"
+  },
+  "Cerberus": {
+    "DisplayName": "5a903fd04ee0c1782a0d3210",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "bad402f46dc333ff4fa2de02",
+    "Manufacturer": "dbf7596330b7825f2ee1736c",
+    "Description": "4cc12772842bec78a09fef96"
+  },
+  "Corsair": {
+    "DisplayName": "a5d41ecf17f69bd6586f90d6",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "040c26365f4e007cbfea430e",
+    "Manufacturer": "cda5cf4c985cffbd1aba2de2",
+    "Description": "d0dd94a29ec053a633e6e589"
+  },
+  "EscapePod": {
+    "DisplayName": "a257ab4a352c2042079be507",
+    "ClassName": "a257ab4a352c2042079be507",
+    "Role": "6aee91a2e57319ec79c35933",
+    "Manufacturer": "7a9d859b49ebe93175ca85b5",
+    "Description": "510ad7347f280221ae377eb2"
+  },
+  "FactionHQ": {
+    "DisplayName": "ade0f7975671c1a0abbf26d1",
+    "ClassName": "115ccf9610656d3b5afd25f3",
+    "Role": "650c584401ac53576ca9cb6f",
+    "Manufacturer": "70ec1e912fed4fd7b6eb516f",
+    "Description": "cfccb36da3bbad3a1a37e3e2"
+  },
+  "Gleaner": {
+    "DisplayName": "1fea30685a1eedbc41ad0775",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "21d4bc8d121e11c007df705d",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "445204966239aefd53602d9c"
+  },
+  "Gryphon": {
+    "DisplayName": "72a57118895d8ac78eca091e",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "21eecdc1c45006c748c43c4a",
+    "Manufacturer": "1cb765d558bb3f0395407418",
+    "Description": "5ffa2e9c7640ff04fa3e5972"
+  },
+  "Halberd": {
+    "DisplayName": "60c397046c19b1d1cd196295",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "f9c90562e88228b92e5c7a6a",
+    "Manufacturer": "39530dd0ea963d3c063d79df",
+    "Description": "5525c5ab4b7bd769aa0671ed"
+  },
+  "HeavyReaper": {
+    "DisplayName": "8e56e4267887854b4c010cba",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "e4ea977a5a2f7385a5f76e05",
+    "Manufacturer": "c50ae1ce50451bb746536251",
+    "Description": "570a6d6bdc33338a57b50801"
+  },
+  "HelionAdamant": {
+    "DisplayName": "d0db6ac5f0e8f67b1a84a7e1",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "13b2ca6b31df48fa473c87d8",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "6b12a96b71249c787f21c0f3"
+  },
+  "HelionAmberwing": {
+    "DisplayName": "3e58a43baa9241e4f0d55ac8",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "f3121e8bb0342fea7a3c1679",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "b5f36626a4665a102762cbdf"
+  },
+  "HelionAphelion": {
+    "DisplayName": "26fe013c0c586e68b611f460",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "3c1bfabf4710e6bcca986996",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "d779e2e333df95e332d6fa54"
+  },
+  "HelionArchimedes": {
+    "DisplayName": "856ce534714aae611fceaf78",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "e2eaccb3825a0479f1984561",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "e1076b68b2d4537490d83a6f"
+  },
+  "HelionAstrolabe": {
+    "DisplayName": "3fcdf8206e2e8f251caa9036",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "5fda5acc8f4cab80578350f5",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "3df3bcafafd55c7e85ce5c72"
+  },
+  "HelionAurelian": {
+    "DisplayName": "84765722434a6eeaedb7948a",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "7478ae5ca0682d946dcc0e58",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "9603914cdd6a541d002295ee"
+  },
+  "HelionAuricCrown": {
+    "DisplayName": "40d167d4ca131b6e6eabca90",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "a9363fbad69ba755873e7096",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "a86309f1553d4d41096efc13"
+  },
+  "HelionBrightspear": {
+    "DisplayName": "c40c7c21fba7c0cd2a2e8776",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "0e84f62ddda1c845d097344d",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "f0a8fc640f27730ac4692c2c"
+  },
+  "HelionCoronal": {
+    "DisplayName": "4f8fc3744b8c57122bbd6c64",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "8f6282eec15faece73357081",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "3a09af14b6371b9ea5316a81"
+  },
+  "HelionDawnlance": {
+    "DisplayName": "34019a4d15152ac8c43f3309",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "819de894b95198d07f954999",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "79202a02419d633d7009a3ac"
+  },
+  "HelionDawnrunner": {
+    "DisplayName": "110f33d07818b6da223bc0f4",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "a70e17f4b8c9ee9c9c2ea7ce",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "7fb5ab37b2efe5dd93c62915"
+  },
+  "HelionDawnshield": {
+    "DisplayName": "c0fe8012b9e1c8de77975c17",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "f9eee0291f6d4827b2610fb6",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "b1880f544d860bbc73a0b091"
+  },
+  "HelionDaybreak": {
+    "DisplayName": "953a8685b54910870dd2c705",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "e3f93f4704a7a2f1fbc8da59",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "0c82231c11b3f6318aa84ec1"
+  },
+  "HelionDaystar": {
+    "DisplayName": "a6c6fea31da853c9ccf17aa0",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "ac548c2387d33e791e974d65",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "0232972b0068904fa1a54ffe"
+  },
+  "HelionFlarestrike": {
+    "DisplayName": "b03cad02d663735fecb04566",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "23572647c8c05f83e4a3fbe8",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "9c743cab7e7362378ecac35a"
+  },
+  "HelionGlimmer": {
+    "DisplayName": "d9379f3e1d2296a46208b83e",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "925952337538a63d6a2ef13b",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "2fd68958415c7bb0de926c8f"
+  },
+  "HelionGoldtrail": {
+    "DisplayName": "0309a37e8eb2045ac33f5766",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "a1c6f1ff77a3ffdbfd00ee04",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "def8e6a033f57f00c9150f59"
+  },
+  "HelionGoldwarden": {
+    "DisplayName": "8328e639aa8ed00126539fbe",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "4da202dc57c6b8b68bec5595",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "761e6f77d1f03c4c7a2fbca9"
+  },
+  "HelionHeliospan": {
+    "DisplayName": "580d13fe25ef9513d6b09540",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "f672ddbf79d3a20dfc4208fd",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "14997a3e3f748c91234094ba"
+  },
+  "HelionLightbound": {
+    "DisplayName": "e1e998ca393529413aae4d6d",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "183cbd4d577466e7e0828921",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "c02902dacf422be4212f2874"
+  },
+  "HelionLumen": {
+    "DisplayName": "faae7186de420ea7d3ea31bf",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "d239dec45bfe3506b75ed664",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "a24deccc9e48d111e07a6223"
+  },
+  "HelionParallax": {
+    "DisplayName": "814f8f5f8164b86b02762900",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "87b38ef2f75ea8fc7b59b2b5",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "8c3c009df085e62bfad949fe"
+  },
+  "HelionRayharvest": {
+    "DisplayName": "a21ea53f8dab890d5943a2f7",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "2a6e218f127acbce3ff08aac",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "70a2c39abd7c8611bb1ffc25"
+  },
+  "HelionSolguard": {
+    "DisplayName": "b0acd18fcc934b121ce69821",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "d46b3de2e3af978652ce0bc5",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "071775ba602e262388b34f5e"
+  },
+  "HelionSolstice": {
+    "DisplayName": "370da4c77ac619a7202735bb",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "2f697ac8734d9ca95f9d13a5",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "d6ca3891c5fcebea4e45eed3"
+  },
+  "HelionStarcourier": {
+    "DisplayName": "5864a92c63b57779d6f4f204",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "fa194624396dfdd696a4e242",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "6e5ef3052e3afe9b5640521a"
+  },
+  "HelionSunbreaker": {
+    "DisplayName": "e68b312970f1396a621539eb",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "e9e80cd7911dff707f81106d",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "710c83d6797c6c87d2c8f892"
+  },
+  "HelionSunlark": {
+    "DisplayName": "aabb447cf067602371322212",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "c8ae6793fea4f5d556ef3c4f",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "105acfc66708de37ee570c02"
+  },
+  "HelionSunskipper": {
+    "DisplayName": "a599ffb51981432a6c6a5f7f",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "a199a436bccfac285cb41993",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "1bd39bf223febffd133b6b21"
+  },
+  "HelionSunstreak": {
+    "DisplayName": "84630f6fecdb06d59ad95fba",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "e0f17997c7a9e21aa4956f76",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "06f4e813b4629743589f77c6"
+  },
+  "HelionSunvault": {
+    "DisplayName": "375d8ca46c5fb221ff3e900b",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "66b8b66380c5ecdc6cb5aa24",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "d504848e60a3379f2e24a12d"
+  },
+  "HelionSunward": {
+    "DisplayName": "3f6e7f2d925630144b60b50f",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "3d4020c0244ac9a89ecb918e",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "3540a80aac8a70df20e0945d"
+  },
+  "HelionSunwatch": {
+    "DisplayName": "41ce5ce0c1bd03e7c46b0ba8",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "3cb0bdddab14644135527a9b",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "91abb52c7355391d4784ebb9"
+  },
+  "HelionZenith": {
+    "DisplayName": "cb54880d003ff7d9e67d0d67",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "f28280f9cd05a6c791ec7bfd",
+    "Manufacturer": "d1681a260adcd00c715370ba",
+    "Description": "71a39b514c5db22f280bf294"
+  },
+  "Hookfang": {
+    "DisplayName": "4742b820103ede603839b2ca",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "c94d0e6ed66b69e0f47820ec",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "92784a0e7eb131473e046aee"
+  },
+  "Hornet": {
+    "DisplayName": "4936aac6b4ddf127bf9c7e7f",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "3fd9373c5dae889fb8319ffd",
+    "Manufacturer": "cda5cf4c985cffbd1aba2de2",
+    "Description": "dc6ac24ee427da8c5df1c07c"
+  },
+  "Ironclad": {
+    "DisplayName": "1d5aa3fde75bf92975be913a",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "e4ea977a5a2f7385a5f76e05",
+    "Manufacturer": "cda5cf4c985cffbd1aba2de2",
+    "Description": "b172250ace5ee3ba73974288"
+  },
+  "Juggernaut": {
+    "DisplayName": "46f5bbbd38c65b0643d5fe2b",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "792949457ea4f5b2f991a198",
+    "Manufacturer": "57651d00c8e34d964ddc35fc",
+    "Description": "85d31037e213d9226d34510f"
+  },
+  "Kestrel": {
+    "DisplayName": "b48cde19e3b69408ce06ed64",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "f29c29d52e970aefa08b913d",
+    "Manufacturer": "b32f97a6fd9a1e94f3f80630",
+    "Description": "0ab3080ad2351b7fa102f306"
+  },
+  "Lancer": {
+    "DisplayName": "f5ecbe3719cf9aada5cb5ae9",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "adfa6be34e8c0319e8e1d69a",
+    "Manufacturer": "cda5cf4c985cffbd1aba2de2",
+    "Description": "42cdaa8317febab391687da6"
+  },
+  "Longbow": {
+    "DisplayName": "31b2fb624d3698dffd5bbe30",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "847f8ca2a82225303c909ffb",
+    "Manufacturer": "39530dd0ea963d3c063d79df",
+    "Description": "9f3f9d9dd0f50cf982e252ca"
+  },
+  "Magpie": {
+    "DisplayName": "4c5a40c066e83bc659c94672",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "7849171d014bc389fb21639f",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "c87c005edd7843ebcd3e291b"
+  },
+  "MagpieG": {
+    "DisplayName": "6564ab977e7d2f4d3f81372b",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "1c5bca6a4024df945c9d8846",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "e212e2c1608d8c6bb64273f9"
+  },
+  "MagpieI": {
+    "DisplayName": "2670f87cfda06a7f466ef78d",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "b0eeb49065a1c116f03b14bc",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "1c4e59db8a8ce4c7d4083ebd"
+  },
+  "MagpieR": {
+    "DisplayName": "17f5a631bb60c2ca8c8bac02",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "5f4612280ef57f850b03f4b9",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "4badb1187585b234ecdd8f10"
+  },
+  "MagpieS": {
+    "DisplayName": "0db7a6383298153f544a93b2",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "781b9b7853284f69f2343306",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "97551b406cdacb21eda41395"
+  },
+  "MagpieT": {
+    "DisplayName": "979dbc990dd0164baac867b7",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "caef424987ebf2b72c03a3b1",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "5e884e5c2f1ad4f97326327f"
+  },
+  "Mammoth": {
+    "DisplayName": "544a3548837a51aff62a0dad",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "a1c6f1ff77a3ffdbfd00ee04",
+    "Manufacturer": "cf66baf06a88811c0e7c2706",
+    "Description": "e663b294be120f21adae5086"
+  },
+  "MammothMk1": {
+    "DisplayName": "7683d47f2d1f00486df3be29",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "a1c6f1ff77a3ffdbfd00ee04",
+    "Manufacturer": "cf66baf06a88811c0e7c2706",
+    "Description": "df3559011540332f8be04d01"
+  },
+  "Mantis": {
+    "DisplayName": "122b237ce90ffd3d15f62750",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "01dd1ca68a68e5095d278122",
+    "Manufacturer": "c9bce34107a91cf9d6932ccb",
+    "Description": "7e2326ac6d7c9ee0d33bd065"
+  },
+  "MeridianArboretum": {
+    "DisplayName": "f158c80983f0e5c3cb8d38f9",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "f672ddbf79d3a20dfc4208fd",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "01a4048159eaa7a40f7570cf"
+  },
+  "MeridianBloomhaven": {
+    "DisplayName": "596d67503f722b2a42f95083",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "be6eaa8b85c476e102dde478",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "c057b8e968907ea5a5611449"
+  },
+  "MeridianCanopy": {
+    "DisplayName": "64a6ddfff2ba644f1f0f972e",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "d46b3de2e3af978652ce0bc5",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "246eec0c44389560bb45db6e"
+  },
+  "MeridianCloudweaver": {
+    "DisplayName": "43345404891a4dacbce1e72d",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "2a6e218f127acbce3ff08aac",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "4ad179b5b7f587477fba76b2"
+  },
+  "MeridianCypress": {
+    "DisplayName": "84c44516e1d4972a8f5fe905",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "e65adb8fd539befe12c9ebb9",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "9ed7f001005a52a08ce1576f"
+  },
+  "MeridianEvergrove": {
+    "DisplayName": "008972f765a80b4da77026f2",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "d1665ec72733f95b36d514c3",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "0529351bbce329b29412a851"
+  },
+  "MeridianEverspring": {
+    "DisplayName": "45685b9539abb192cff72afe",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "bcc37f32ac76b2e49fee0cea",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "6d6488443a4088ddea710d29"
+  },
+  "MeridianGlasshaven": {
+    "DisplayName": "44c2349c51c41493d11e8b53",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "14a74bbf837d45ed055aa90d",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "d1bd20595e4253260828e87b"
+  },
+  "MeridianGreenmantle": {
+    "DisplayName": "81d7ca39d3fb117fe79fb956",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "2cb2285543c005bfc30213c7",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "73ce3f6314d35236c2a2ee80"
+  },
+  "MeridianGrovekeeper": {
+    "DisplayName": "9d406588cc6758cb2e7ec692",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "42be1feeb93f2cd1a8925dea",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "13fef2f53af7ba045db70e9c"
+  },
+  "MeridianHalcyon": {
+    "DisplayName": "2ffef18fba7feb53a9362fe7",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "d46b3de2e3af978652ce0bc5",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "59e1eb7dcb31bba626f21c69"
+  },
+  "MeridianHeartwood": {
+    "DisplayName": "4c3030e85fccf2a4ab3807a4",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "ac548c2387d33e791e974d65",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "18e847e9c620e7104fb89344"
+  },
+  "MeridianLark": {
+    "DisplayName": "a2183114203200bfafe83040",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "7478ae5ca0682d946dcc0e58",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "0e2003d65841571921611e26"
+  },
+  "MeridianLifelink": {
+    "DisplayName": "8701c4216ab0c9a70ce992c6",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "deb2e94b648bca914a1f4e7e",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "cc783e70e2e8e0f6d5158324"
+  },
+  "MeridianLifespan": {
+    "DisplayName": "5899428524d644d9f54a99b3",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "6f7c40a4cfa51d070676e9fa",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "a2bc79e0520e5b0ec40ce445"
+  },
+  "MeridianMistral": {
+    "DisplayName": "0cb39762e6f13f493bdf28ae",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "925952337538a63d6a2ef13b",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "e39deaec42c311607500412d"
+  },
+  "MeridianNacre": {
+    "DisplayName": "d770b8862ab3bc01ea00b246",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "ac548c2387d33e791e974d65",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "7dd2e30b6521007e5a64dd64"
+  },
+  "MeridianPollen": {
+    "DisplayName": "076d13b3d76331f27055108b",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "1c802c12d75dd8289ba09129",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "12598777b03b7bcf23ee5342"
+  },
+  "MeridianRainward": {
+    "DisplayName": "0bb248fa54c8b848b22aa61d",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "f9c90562e88228b92e5c7a6a",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "9f467ce05d3883a2ae8db743"
+  },
+  "MeridianRiverwatch": {
+    "DisplayName": "3702c2d532a27e578826fd9a",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "917280998ab41be7da2f1d07",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "9ad107665e00cf9c1e1646e6"
+  },
+  "MeridianRootcutter": {
+    "DisplayName": "9f0a08e17eab1af8a8e0e939",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "5fda5acc8f4cab80578350f5",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "265b6597260e1348a894d761"
+  },
+  "MeridianSanctuary": {
+    "DisplayName": "275a77faac4972ade3db35d5",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "42fc85d25c97bfafde5f11cf",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "b5466a7b7e4c90b26dcfeb1f"
+  },
+  "MeridianSeedwright": {
+    "DisplayName": "6a9dd63c6e3a53d4d10ecdf4",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "e2eaccb3825a0479f1984561",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "98765d2733dd33a9d0a1a9f1"
+  },
+  "MeridianSylvan": {
+    "DisplayName": "58268a42036675d6668804ee",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "28d00616041207e45fd79361",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "bc5414c98af07971b5d2f02c"
+  },
+  "MeridianTidewarden": {
+    "DisplayName": "2e5becaef21ae37d8907278c",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "caf128e42163e955f06a3a74",
+    "Manufacturer": "7a65d10e7933e0610cc26145",
+    "Description": "fb01896623c2cebb0131b336"
+  },
+  "Monolith": {
+    "DisplayName": "5cbbde53ab424fd60c812dca",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "6e152817352689867e3132a1",
+    "Manufacturer": "2237b1400ec521426b7a92ee",
+    "Description": "9316b74d0d8cb4b38c7f9a83"
+  },
+  "Mule": {
+    "DisplayName": "fe40c362a78d880b145f2ca9",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "f672ddbf79d3a20dfc4208fd",
+    "Manufacturer": "d57aadd9966c9afc3321b739",
+    "Description": "8de026de254f2e0207829c54"
+  },
+  "Mule-G": {
+    "DisplayName": "b3396d762b7290af3fef7be8",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "2a6e218f127acbce3ff08aac",
+    "Manufacturer": "d57aadd9966c9afc3321b739",
+    "Description": "1b549b7afe206071f6bea75d"
+  },
+  "MuleC": {
+    "DisplayName": "553ff03036706fafd8d90828",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "e2eaccb3825a0479f1984561",
+    "Manufacturer": "d57aadd9966c9afc3321b739",
+    "Description": "8b0aa2267ed5876b70621fe1"
+  },
+  "MuleCMk1": {
+    "DisplayName": "bc749f73485c5461fad5a9ae",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "e2eaccb3825a0479f1984561",
+    "Manufacturer": "d57aadd9966c9afc3321b739",
+    "Description": "ffe3990fa831da0574fd3379"
+  },
+  "MuleP": {
+    "DisplayName": "3db5f894f0c649c35c7f1b1b",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "38f4d11c413b9bc5ecabd43a",
+    "Manufacturer": "d57aadd9966c9afc3321b739",
+    "Description": "14030a35e808281956a49db2"
+  },
+  "Nemesis": {
+    "DisplayName": "0e00169ad8095561c51357e4",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "2f697ac8734d9ca95f9d13a5",
+    "Manufacturer": "2237b1400ec521426b7a92ee",
+    "Description": "9edecb95b15953c6412a9191"
+  },
+  "Odyssey": {
+    "DisplayName": "29215b5404a64a82b1f24484",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "38f4d11c413b9bc5ecabd43a",
+    "Manufacturer": "be9202feaf98ba2c989757d6",
+    "Description": "db3c268788e5e83b3a3f95d0"
+  },
+  "Outpost": {
+    "DisplayName": "2af1a47517336e65b7239d87",
+    "ClassName": "115ccf9610656d3b5afd25f3",
+    "Role": "2af1a47517336e65b7239d87",
+    "Manufacturer": "39530dd0ea963d3c063d79df",
+    "Description": "c8e2edb7b429ad70551bfb13"
+  },
+  "Packrat": {
+    "DisplayName": "19fcf77f891b96a3a10b32ed",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "f42218b45273e3860998eb2f",
+    "Manufacturer": "39c69c87964fe694de7ce383",
+    "Description": "b12afe8f9cf0405120a4b72c"
+  },
+  "PackratD": {
+    "DisplayName": "e211a992d3f560b50bc20679",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "8e8268b0fc6df635376a817b",
+    "Manufacturer": "39c69c87964fe694de7ce383",
+    "Description": "4784cfb6971bb3b103dd2b6f"
+  },
+  "PackratDMk1": {
+    "DisplayName": "2d0353e31ac7acfd73dfa123",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "8e8268b0fc6df635376a817b",
+    "Manufacturer": "39c69c87964fe694de7ce383",
+    "Description": "dbae34acc0b21943e0f4612a"
+  },
+  "PackratMk1": {
+    "DisplayName": "5ed04dc8c9e18df110c8adf9",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "f42218b45273e3860998eb2f",
+    "Manufacturer": "39c69c87964fe694de7ce383",
+    "Description": "d640724ce0d66b68ff3e5522"
+  },
+  "PackratR": {
+    "DisplayName": "bc751f6e40928facbe699ed0",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "2654d51195f74f709b87b399",
+    "Manufacturer": "39c69c87964fe694de7ce383",
+    "Description": "ae80fefa17c8ceb0be88885f"
+  },
+  "PackratRMk1": {
+    "DisplayName": "40efd8bf2a37aa0a9eb9aee4",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "2654d51195f74f709b87b399",
+    "Manufacturer": "39c69c87964fe694de7ce383",
+    "Description": "e9012f2b0ae64ffd92f13c24"
+  },
+  "Pebble": {
+    "DisplayName": "b901d921d255c25afcf53d30",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "d7c340035acc69d76d90439f",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "745ebb0655152b5ac9be562c"
+  },
+  "Phantan": {
+    "DisplayName": "557105e7ac7088a9b79bf5e1",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "8ed7bbde89bed580a5ecff14",
+    "Manufacturer": "686a8f3041e7cef0dabb3b48",
+    "Description": "9cc597c1f85199613c9564fe"
+  },
+  "PhantanR": {
+    "DisplayName": "94281ce250f4493bf5a1d9e6",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "3016659fe3728d5847e8bd1c",
+    "Manufacturer": "686a8f3041e7cef0dabb3b48",
+    "Description": "c6282cee552d9f2bedd460c2"
+  },
+  "PhantanRMk1": {
+    "DisplayName": "f172d48fea336f4912b4150d",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "3016659fe3728d5847e8bd1c",
+    "Manufacturer": "686a8f3041e7cef0dabb3b48",
+    "Description": "bdcadb4bc79849b0f3076afc"
+  },
+  "PirateHeavyFighter": {
+    "DisplayName": "caf3cb6709dde20044f14739",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "62754477380b822346d51d1e",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "e29bbfe00eff0e3a8a774a6b"
+  },
+  "PirateLightFighter": {
+    "DisplayName": "31ceedb578ebc0c05435ad9a",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "796229652dee8cf8589e47bc",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "17430979448450fa91f6a6e1"
+  },
+  "PirateSuperHeavyFighter": {
+    "DisplayName": "d8df6fe39cde5786a0b2bedc",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "0510ed8f7cc93a6bcc9e5055",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "fa3e00870472c56b4b91812c"
+  },
+  "Rapier": {
+    "DisplayName": "827d1a2235804db2eb37e5e5",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "2d764dbd98917520b1d5b69e",
+    "Manufacturer": "a31085f7de7f0ca554916550",
+    "Description": "9c30cfd63ec756b04298ddd8"
+  },
+  "Raptor": {
+    "DisplayName": "4dbff4bb889505aea4cc2d03",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "adfa6be34e8c0319e8e1d69a",
+    "Manufacturer": "cda5cf4c985cffbd1aba2de2",
+    "Description": "77ef5bf38db4acf653d954c5"
+  },
+  "Reaper": {
+    "DisplayName": "96e599a2f5d06b8bada64f20",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "f29c29d52e970aefa08b913d",
+    "Manufacturer": "c50ae1ce50451bb746536251",
+    "Description": "75933cd01733a6156abdcd9a"
+  },
+  "RhakharBuilder": {
+    "DisplayName": "b6c1d8f3e9e5c14b1382e620",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "888fb8fa61160b2c4d0ecdc9",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "5be1e6fff72360487a667389"
+  },
+  "RhakharCitadel": {
+    "DisplayName": "12fed5d250330b19a1274372",
+    "ClassName": "115ccf9610656d3b5afd25f3",
+    "Role": "e8696317275d1bd6cea6df0f",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "6d56b2f9734103e8df9c6e00"
+  },
+  "RhakharDorgath": {
+    "DisplayName": "2409af2812dc21ec342b7e9c",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "4da202dc57c6b8b68bec5595",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "104529fa60a7d06872131550"
+  },
+  "RhakharDrazhak": {
+    "DisplayName": "8c9452c961a90a00cd4d487d",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "1371c37138df817da65a1f31",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "bb6686df937ed0886c35c6ed"
+  },
+  "RhakharForge": {
+    "DisplayName": "9f3b2f940e506f37944e4334",
+    "ClassName": "115ccf9610656d3b5afd25f3",
+    "Role": "9f3b2f940e506f37944e4334",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "55f9a799aac8db9e79695768"
+  },
+  "RhakharFreighter": {
+    "DisplayName": "17f6de2cd35b743ce2fe7e73",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "a233d086338bc546f68149ee",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "4d8227a6f5c254ed25eb4348"
+  },
+  "RhakharGasCollector": {
+    "DisplayName": "b1ad3b7169cb0110b19acc63",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "99ebd70b024b13b183739688",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "9102768dc1ea7171300844ce"
+  },
+  "RhakharGharok": {
+    "DisplayName": "0bf02d8439ea63a6e5addca4",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "d948b346ccf10153c0aa27cd",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "6f204671cbff7be183325625"
+  },
+  "RhakharGhorkan": {
+    "DisplayName": "3ed556496dbaaa7e4d5919ea",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "bb3a11df28410fb02866c6e5",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "acc7dce88761b47c97bf5354"
+  },
+  "RhakharHegemon": {
+    "DisplayName": "188580f07ae93a34ded9462e",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "277a7eabe9c4c7120121c97a",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "69adc305876c85701b182b5f"
+  },
+  "RhakharKharik": {
+    "DisplayName": "f4f9ea8740433791cfe9d314",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "8d4ab390f4acf727db62b2cc",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "b28a8c24b964750519992b15"
+  },
+  "RhakharKharsa": {
+    "DisplayName": "e491aa17d42c13e19e979212",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "ce7e59f931f547211ed49875",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "f94d89591390eec49f5f066a"
+  },
+  "RhakharKharvex": {
+    "DisplayName": "af616af504c52f59d22d2fd6",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "23572647c8c05f83e4a3fbe8",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "5d92d30950503ae912b64857"
+  },
+  "RhakharKharzul": {
+    "DisplayName": "3beebb2faba4844de02ff443",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "f0b844e0f5274620aeac65e6",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "9cd8a3eb68db41b40316bf9c"
+  },
+  "RhakharMiner": {
+    "DisplayName": "0391971cd848d2e04fd370c9",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "4373ef5242c2e3dcb1595440",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "9b42e1482c3d44bbfcdcafdb"
+  },
+  "RhakharSahrak": {
+    "DisplayName": "73e983731c2184a383749c52",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "1e7e843a1f4aa087595bb016",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "46a58ce4a5d638ceccd403b2"
+  },
+  "RhakharSalvager": {
+    "DisplayName": "bc16c2e8d2b9a67d9f3db10d",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "73e043f68a59bb6e1248ddf1",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "c502e692db72e730d19aeda5"
+  },
+  "RhakharUrkhaz": {
+    "DisplayName": "ec1f28704a7ad3443d440639",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "2238e393a470683bafd92266",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "a3315a31910f2e497816f3c1"
+  },
+  "RhakharVarkesh": {
+    "DisplayName": "05a87b5b4d953e260519d9e7",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "200a3c95921a48e7d418c4d4",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "5e0bfe03e61298eac8770ba2"
+  },
+  "RhakharVashkar": {
+    "DisplayName": "3204435c06688425a5c615e7",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "35bb82cb8970d0a8507e8397",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "8135e1b97f0ebf99acd18766"
+  },
+  "RhakharVorgath": {
+    "DisplayName": "9b28f7e265d25e2e9a7e5be8",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "0ef92e35a776e0d1d02b621a",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "9f790f31410e3121aeb142ec"
+  },
+  "RhakharVrakh": {
+    "DisplayName": "25db928515e48f25d46e7ba2",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "eaa0a3abc6f2abc058da6e55",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "dbf5273cc8816e4525b9f3e2"
+  },
+  "RhakharWarbringer": {
+    "DisplayName": "b25b721cf120731b0020ae1e",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "8e0ee7475a1af42bd32e2465",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "4768052dd087ece16cbae667"
+  },
+  "RhakharZhar": {
+    "DisplayName": "72682c4c90143bc422af2493",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "379490c9f8d3d9200ba57751",
+    "Manufacturer": "e79eb9902e011fec557aa410",
+    "Description": "1225e6378170416805fe0f63"
+  },
+  "RiftBroodmother": {
+    "DisplayName": "35681c6ac3d0d423365b75ac",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "8f1f8011c05a7f8217362ad3",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "04720f1b022a055f12d34883"
+  },
+  "RiftBrute": {
+    "DisplayName": "d5f36f5783d3ce8c49291a69",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "abb31925e10e45c3d41a3254",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "44f8c186bcc4ecd975e5b91d"
+  },
+  "RiftBulwark": {
+    "DisplayName": "f47cb8de22d5dc800d8f77f3",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "b89092601588f7b11f233894",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "501beb590702f0fd6b19cca9"
+  },
+  "RiftCarapace": {
+    "DisplayName": "ed15cb80884731a8133eeda1",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "4a39cc567c213ecb86729884",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "ffeabce788858b02459b171c"
+  },
+  "RiftColossus": {
+    "DisplayName": "292eb26381f505e6afcca776",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "8b8e9d400d48a492c1137cdb",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "410b6b7e7e8811fe98ade8a9"
+  },
+  "RiftDart": {
+    "DisplayName": "c400363370c8a23606c8ae5a",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "ed986de5d6dedc9885a2b697",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "d7c3f96fc7bb13abfd21a62a"
+  },
+  "RiftFang": {
+    "DisplayName": "09093f6100c92c9903e81f20",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "3ef6bffa7322a1bf5edb5409",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "647f9a6d98a590b802096420"
+  },
+  "RiftHarrier": {
+    "DisplayName": "a3cbd0ba2fe504f87d16b795",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "acc0791d308e83b002958790",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "4b8d3b94ec1dd131bdf4efe0"
+  },
+  "RiftHydra": {
+    "DisplayName": "315f28dde6fdd2397f9e455b",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "be1e36b07521bc233099e42d",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "b19f4783a8b55f6aee1b86b0"
+  },
+  "RiftLeviathan": {
+    "DisplayName": "37e5ca8a5d2401125dd6b7df",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "2adb507886d1cc50ba2fbd96",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "f45af3d8a5b01a485b427aca"
+  },
+  "RiftLurker": {
+    "DisplayName": "2c816a5e1229646b5ae3318e",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "085c257b25c7ed1561a085ae",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "0b28fa2165ec7b266eaa9a99"
+  },
+  "RiftMauler": {
+    "DisplayName": "972ebf900a58838cfe962a6a",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "c9e8c8fc2859efdcdd81bf61",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "359e87bc2b3a686d6c1d18d9"
+  },
+  "RiftMaw": {
+    "DisplayName": "50379a124f67070dbdc3ce2a",
+    "ClassName": "115ccf9610656d3b5afd25f3",
+    "Role": "ea916a537944b1ddc0c14c7f",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "08579479e2b31358b75ef404"
+  },
+  "RiftMite": {
+    "DisplayName": "03889be41863a11a7ffb85fb",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "2fd2e19da086ed8606c80e4f",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "c4df46b35184141cfd766876"
+  },
+  "RiftNest": {
+    "DisplayName": "79ddeeb8a661a1143834ac9e",
+    "ClassName": "115ccf9610656d3b5afd25f3",
+    "Role": "e42d5f72df088bf03fb38223",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "4bdcb20b39553a88347b4a59"
+  },
+  "RiftNexus": {
+    "DisplayName": "79ad42319082d7a649c58fa5",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "612a4b5a42a7a4c725c4440f",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "b9a63ff4f18560224d5c6971"
+  },
+  "RiftOverlord": {
+    "DisplayName": "f65f7152224db0d7df4a2c9d",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "8964941a5ace10322adfab7a",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "956d2d6cd79c0214a126569d"
+  },
+  "RiftProwler": {
+    "DisplayName": "8809aa7f0411ff3895438c6a",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "0b1673385204ab93fda07e31",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "82c216b55a6a841ea5accdb3"
+  },
+  "RiftRavager": {
+    "DisplayName": "03f60ff248c33bdfb3a2144f",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "56be2cf2d5e89b570ae851c9",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "08bb4dd3398073369dfe7bf5"
+  },
+  "RiftRazor": {
+    "DisplayName": "ceb173713eb03ad9fd07ba6e",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "438ac191977371203e4c1faa",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "d62bee497e3e152eb3faac8a"
+  },
+  "RiftReaver": {
+    "DisplayName": "efc3ecb74542bca0053911c5",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "90d594a2cca3c7d16b6f148c",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "0e8943e631911d3ea27c3c08"
+  },
+  "RiftScythe": {
+    "DisplayName": "470d2c5639dbbd7a70a2bc6d",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "895f1716ad9d7a05494af074",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "39362a81c60c1a944314d329"
+  },
+  "RiftSeer": {
+    "DisplayName": "5711c46309613a14a0a0625a",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "13ecc46c5a8247f4c7c75085",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "b388967a0fa8bff2ad405214"
+  },
+  "RiftSkitter": {
+    "DisplayName": "a75409cf32e7fa3a55f55288",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "93e8ded73eca8fbf5151867a",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "0485906e9707aeabe815d5da"
+  },
+  "RiftStalker": {
+    "DisplayName": "68777d1b55fb7d7733a312ff",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "2a23302750b61c69f0b69732",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "c15cf1ab35fb6d2d2aa5c484"
+  },
+  "RiftStinger": {
+    "DisplayName": "9a9ec6a71e20724684bebec5",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "93e8ded73eca8fbf5151867a",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "eabb90fc87f32eb006b57208"
+  },
+  "RiftTitan": {
+    "DisplayName": "5d2f37d7fb16b5eccf5645d5",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "3fc04205370e181d2e74bb9d",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "121174100c0c4643b683cfef"
+  },
+  "RiftTyrant": {
+    "DisplayName": "55c5000016337922ceb1bf33",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "f6058adbb3a22e5ad1408259",
+    "Manufacturer": "45851ac2c90c3102f057af66",
+    "Description": "60b184f5f9b7ed0047324e6c"
+  },
+  "Scrapjack": {
+    "DisplayName": "ebf3a82a837959beb8e3b73e",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "78a8a524c3664290a7b67d6b",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "f2f5119f444f041dc218ea7f"
+  },
+  "Sovereign": {
+    "DisplayName": "a5d9c1443c88c95b61252023",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "c29418e224b03feef61f38c6",
+    "Manufacturer": "39530dd0ea963d3c063d79df",
+    "Description": "3703b4d16145ecf793f6bf77"
+  },
+  "Strongbox": {
+    "DisplayName": "3c30154b1459242bdb388926",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "ecc39e22ee13f5ac4fc2d80f",
+    "Manufacturer": "29e7305807df47d0dfca1abc",
+    "Description": "739bfe8ecd44ccdc446223e1"
+  },
+  "Talon": {
+    "DisplayName": "55c6d491cadd4a29fdd0b1e3",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "e7123168595270d8364353e1",
+    "Manufacturer": "cda5cf4c985cffbd1aba2de2",
+    "Description": "06708f861fdabc3d7f809da0"
+  },
+  "Tempest": {
+    "DisplayName": "4b21ebff52639c9be4e81a54",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "b375f7c1bbdd51d9d021b07c",
+    "Manufacturer": "ccc49064f87cda18444400d1",
+    "Description": "288d72e28e6854f8733bea1a"
+  },
+  "Termite": {
+    "DisplayName": "c0a77169fabc3832248b4790",
+    "ClassName": "ca5929f52e95b62663fdc6b5",
+    "Role": "8f364f24f5581de33854b4d0",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "50219c6c751a933fee85bf84"
+  },
+  "Termite-G": {
+    "DisplayName": "dbdbd99dc03f45da1a62ebb8",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "2a6e218f127acbce3ff08aac",
+    "Manufacturer": "22fb581e1af634f01eaebd04",
+    "Description": "651ad045e7a2ab2b9fe624e1"
+  },
+  "Tradewind": {
+    "DisplayName": "bb4325739a546385bcb23499",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "b772eaf4f9ee4a4be8de5e44",
+    "Manufacturer": "786a5f3e7770f843cad1cf25",
+    "Description": "1fd4ac096371a281d91aeaca"
+  },
+  "Trident": {
+    "DisplayName": "71c095b134e2d3b1af4bbc53",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "9ef237c927dd52f59fd69b26",
+    "Manufacturer": "a7734356d349fa84995a8343",
+    "Description": "7f15bdbfc27c9554a8a99378"
+  },
+  "Valkyrie": {
+    "DisplayName": "f4fc2b23c5e19e5758fdcffd",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "2207d943605eab57c81c4db1",
+    "Manufacturer": "39530dd0ea963d3c063d79df",
+    "Description": "59ff4e90aa7f3b3fb03888a7"
+  },
+  "Vanguard": {
+    "DisplayName": "ce1edfea6d6b8c2217b9ee00",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "37cb94ef92f6bfdd6da42c38",
+    "Manufacturer": "39530dd0ea963d3c063d79df",
+    "Description": "00559a4f2db654f387f4d261"
+  },
+  "VardaBlackbarge": {
+    "DisplayName": "b0ab4d3cf999e267a9a165c6",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "8bdfe44e066eda9a83055efc",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "a1ea41e0060063f904568b28"
+  },
+  "VardaBloodwrit": {
+    "DisplayName": "86a54032f24cd9183a664f05",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "e8deeb40ec6332abeaa5609d",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "a85ca18084ac67342a19a47b"
+  },
+  "VardaBulwark": {
+    "DisplayName": "4ba0ca7bd8add03fe1d89163",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "d799fe7a0d04dfb048c0b2da",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "3a225b5de44ed9caeac7f3a7"
+  },
+  "VardaCrimsonedict": {
+    "DisplayName": "18c72f2ebf373f81d8a9c517",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "2c29a3c19e646614f0a35a50",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "02b90bcb855c872121ed2c98"
+  },
+  "VardaDreadclaw": {
+    "DisplayName": "53c35bd1c1f0ccc25f2e2bf2",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "ac548c2387d33e791e974d65",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "a2b1fe347ad589a34fc39865"
+  },
+  "VardaGarrison": {
+    "DisplayName": "4c63cc8cd1704c8bec2701e1",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "6cd671e99e7f8fbf0c57ed27",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "8da78292657676f3b8feec1b"
+  },
+  "VardaGlaive": {
+    "DisplayName": "b68beafc96edb7646557bc4b",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "925952337538a63d6a2ef13b",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "d224e6cf6f424ecee2735d68"
+  },
+  "VardaImperator": {
+    "DisplayName": "ff11b4b84f4542ab5083d40a",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "2f697ac8734d9ca95f9d13a5",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "b4cad72ad389c2ab63ba131e"
+  },
+  "VardaIronbound": {
+    "DisplayName": "c576243cd7e1246bb0df039a",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "97a90f1225d2d99473cb6759",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "79ba351cdc31010d58909a0e"
+  },
+  "VardaIrondominion": {
+    "DisplayName": "41121baca343c606a60186d8",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "adf59679d6f7cd19c9ed1aed",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "b89bd67fae3288236311e5a5"
+  },
+  "VardaIronhammer": {
+    "DisplayName": "fd92170c98eabbbdfb926e77",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "4da202dc57c6b8b68bec5595",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "4fb5ac0d2c06b8ee20d612d9"
+  },
+  "VardaIronjudgment": {
+    "DisplayName": "17b4e64494a42d48c11baacc",
+    "ClassName": "c3e7b802163684f8f135d176",
+    "Role": "d84a3f0c2dcbf74caf59a3d8",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "a134c32170ed1ed1f8337fd5"
+  },
+  "VardaIronleviathan": {
+    "DisplayName": "893f7a00b5f933ffe011de95",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "66b8b66380c5ecdc6cb5aa24",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "eb70ab8cdf5e6e7873181495"
+  },
+  "VardaIronlung": {
+    "DisplayName": "53ad9b34600a6b2879d0c978",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "eb6e8614768019fe9bcdf2fc",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "00c9446a782da182d1d3b25e"
+  },
+  "VardaIronmantle": {
+    "DisplayName": "e57191ff143eb9d597e95ea8",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "37cf41056a5e50df5b1f5017",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "b941c905a3325397998ff599"
+  },
+  "VardaIronmonarch": {
+    "DisplayName": "50f011ad36d8381b9d9e45fc",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "f28280f9cd05a6c791ec7bfd",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "8c0afaa3a3b9a690a3516a8a"
+  },
+  "VardaIronmule": {
+    "DisplayName": "9f1ba39e3f7b392d6e5a8eab",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "23d4948eefc243f9e91f9dfc",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "4754aa81698f5aff92bca59a"
+  },
+  "VardaIronwright": {
+    "DisplayName": "3fa427d9dd65a7d71004e9b7",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "e2eaccb3825a0479f1984561",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "1d6156602a0434e0321cb25a"
+  },
+  "VardaMordant": {
+    "DisplayName": "1d5b234eaea329c828a1b654",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "7478ae5ca0682d946dcc0e58",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "0b61f19dd7fb5c972622c82a"
+  },
+  "VardaReaver": {
+    "DisplayName": "5a9ade9533769fdd035fdf99",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "d46b3de2e3af978652ce0bc5",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "8a6adb166deba1bfba7c7aa2"
+  },
+  "VardaRedwarden": {
+    "DisplayName": "92a09d8fd6a7f62809732de9",
+    "ClassName": "744634a2f6b89844d149d4e1",
+    "Role": "815c164f8e641a64231cf344",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "49221a32042bce056b925714"
+  },
+  "VardaSable": {
+    "DisplayName": "6994c64b470e4c2ca6d880e4",
+    "ClassName": "65a88347a15db09ccabcd2d6",
+    "Role": "b463402b20c58a0255965915",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "f12d5611c9bde5eda35775ca"
+  },
+  "VardaStonejaw": {
+    "DisplayName": "8de314e58f3e86e2e3748f71",
+    "ClassName": "c1652f76450b48ff293cf125",
+    "Role": "13b2ca6b31df48fa473c87d8",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "a42efaec81c3deafadaef4ae"
+  },
+  "VardaTalon": {
+    "DisplayName": "2bf08da3e3487d447502acf8",
+    "ClassName": "7478ae5ca0682d946dcc0e58",
+    "Role": "7478ae5ca0682d946dcc0e58",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "bbc83cbfd11548a5edd2488a"
+  },
+  "VardaVindicator": {
+    "DisplayName": "36e75651fb234ddc6b88f572",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "e65adb8fd539befe12c9ebb9",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "f4bfbc3e0a87a9c5c5fc4c71"
+  },
+  "VardaWarhawk": {
+    "DisplayName": "111179b41d907b5acfc089de",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "b2b9fbdd2e25ab4d7646f095",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "b4119a9de4ecd32d1883b4f4"
+  },
+  "VardaWarsovereign": {
+    "DisplayName": "b84171f3e74b2fa1ce655c80",
+    "ClassName": "792949457ea4f5b2f991a198",
+    "Role": "74774a4c0606364b9a1637d7",
+    "Manufacturer": "d1ff543a0b6ebc74b00f8b9c",
+    "Description": "0fcc79c54aaa2a1cf957892b"
+  },
+  "Vault": {
+    "DisplayName": "5d55c415e356dd7b59f329aa",
+    "ClassName": "15622d564663d3e8ddbd11ce",
+    "Role": "d799fe7a0d04dfb048c0b2da",
+    "Manufacturer": "29e7305807df47d0dfca1abc",
+    "Description": "1fa8f1161fabe7da75728286"
+  },
+  "VoidDrifter": {
+    "DisplayName": "aa1e2318091979b5fb02aa4b",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "5d2706fb551065fd47147b4d",
+    "Manufacturer": "95c5d6d5e180d9130e364ea0",
+    "Description": "e98254dea31c8332c9f9ec41"
+  },
+  "VoidMatriarch": {
+    "DisplayName": "01c7b08e89fa1e37f024cda1",
+    "ClassName": "ac548c2387d33e791e974d65",
+    "Role": "c262408989e991a3a78ef223",
+    "Manufacturer": "95c5d6d5e180d9130e364ea0",
+    "Description": "6e181e99f2eb68180e2e1154"
+  },
+  "VoidReaver": {
+    "DisplayName": "464bbc340b327fe0f10b9dfb",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "042e031c07c0f69b50d409b3",
+    "Manufacturer": "95c5d6d5e180d9130e364ea0",
+    "Description": "2f5657f45e811481b9a9e508"
+  },
+  "VoidStalker": {
+    "DisplayName": "127d67cb26822a75801bf41a",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "042e031c07c0f69b50d409b3",
+    "Manufacturer": "95c5d6d5e180d9130e364ea0",
+    "Description": "8faf80d44ca29d13410a2a83"
+  },
+  "Warden": {
+    "DisplayName": "81258b7c45d5e6c99bf24132",
+    "ClassName": "d46b3de2e3af978652ce0bc5",
+    "Role": "b2b9fbdd2e25ab4d7646f095",
+    "Manufacturer": "cda5cf4c985cffbd1aba2de2",
+    "Description": "cc08273b668a27108b3278b4"
+  },
+  "Wayfarer": {
+    "DisplayName": "231aab7cf65c34e7b3a550cf",
+    "ClassName": "e65adb8fd539befe12c9ebb9",
+    "Role": "a4577696c048d6746c5aa77f",
+    "Manufacturer": "685c9fbdbd80b18746057bdc",
+    "Description": "2bb557efc46dbabadb5de152"
+  },
+  "Woxen": {
+    "DisplayName": "10de1dc2b4edab2994f47894",
+    "ClassName": "bcba88cea4ae8e3adf8f3167",
+    "Role": "6e7e256f61c7196579acc604",
+    "Manufacturer": "047e2e5453cdc8b074dd6683",
+    "Description": "f96a2e70b0684f60c30b1441"
+  }
+}

@@ -8,7 +8,7 @@ def read(p):
 
 def prose(key):
     key = re.sub(r'`[^`]*`|"station"', '', key)
-    return re.sub(r"(?i)\bholds station|\blast (?:team |one )?standing\b|\bstanding (?:orders?|still|by|pay|field|sites?|behind a gate|over its crown)\b|\bcredits \(the ending's screen\)", '', key)
+    return re.sub(r"(?i)\bholds station|station-keeping|\blast (?:team |one )?standing\b|\bstanding (?:orders?|still|by|pay|field|sites?|behind a gate|over its crown)\b|\bcredits \(the ending's screen\)", '', key)
 
 def tokens(s):
     values = re.findall(r'%(?:\d+\$)?[-+0#]*\d*(?:\.\d+)?[diuoxXfFeEgGcs]|\{\w+(?::[^}]+)?\}',s)
@@ -42,6 +42,8 @@ def main():
         for word,zh in [('corvette','轻护舰'),('frigate','护卫舰')]:
             if re.search(r'\b'+word+r's?\b',key,re.I) and zh not in value:
                 errors.append(('舰级',key[:50],value[:50]))
+    from library import audit
+    audit(merged,errors)
     wiki=read(data/'ShipWiki.json')
     ids=read(root/'ship-ids.json')
     classes=read(data/'Sandbox/ship_classes.json')
