@@ -1,0 +1,6 @@
+__pycache__/
+*.zip
+*.tmp
+/workshop/*.json
+/workshop/report.html
+/term-review.tsv
