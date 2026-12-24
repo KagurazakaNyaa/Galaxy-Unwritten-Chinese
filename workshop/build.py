@@ -22,6 +22,7 @@ base=words(game/'GalaxyUnwritten/Content/Data/Localization/zh-Hans.json')
 if args.add:
  if not args.add.isdigit() or not (w/args.add/'mod.json').is_file():raise SystemExit('Invalid workshop ID')
  if not (src/(args.add+'.json')).exists():write(src/(args.add+'.json'),{})
+ui=words(root.parent/"GU_Chinese_UI/Localization/zh-Hans.json")
 other={}
 available=[]
 for folder in sorted(w.glob('*/mod.json')):
@@ -77,7 +78,9 @@ for file in sorted(src.glob('*.json')):
    if not k:continue
    if k in other or k in base:
     original=other.get(k,base.get(k))
-    if original!=z:conflicts[k]=[original,z]
+    if original!=z:
+     if k not in other and ui.get(k)==z:continue
+     else:conflicts[k]=[original,z]
     continue
    if k in out and out[k]!=z:errors.append([i,k,out[k],z])
    out[k]=z
@@ -92,12 +95,13 @@ write(root/'report.json',report)
 write(root/'pending.json',pending)
 print('Pairs:',len(out),'Pending:',sum(map(len,pending.values())),'Conflicts:',len(conflicts),'Errors:',len(errors))
 if errors or pending or not out:raise SystemExit('Check report.json and pending.json. Build stopped.')
-manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.1.0',author='GU 中文社区',description='为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.0.6',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
+manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.2.0',author='GU 中文社区',description='为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.0.6',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
 loc=dict(culture='zh-Hans',name='简体中文',pairs=sorted(out.items()))
 files={'mod.json':manifest,'Localization/zh-Hans.json':loc}
 for name,data in files.items():write(release/name,data)
 with zipfile.ZipFile(root/'GU_Chinese.zip','w',zipfile.ZIP_DEFLATED) as z:
  for name in files:z.write(release/name,'GU_Chinese/'+name)
+subprocess.run([os.sys.executable,'-X','utf8',root.parent/'check.py','--data',game/'GalaxyUnwritten/Content/Data'],check=True)
 if args.install:
  def run(*params):
   r=subprocess.run([game/'gu_modder.com',*params],cwd=game,capture_output=True)

@@ -67,10 +67,19 @@ def generate(w,game,src,read,write):
    if p.exists():
     for r in read(p):
      if r.get('price'):prices[r['id']]=r['price']
+  names=read(root.parent/'ship-ids.json')
+  for source in sorted(src.glob('*.json')):
+   classes=w/source.stem/'Data/Sandbox/ship_classes.json'
+   if not classes.exists():continue
+   translations=read(source)
+   for row in read(classes):
+    translated=translations.get(row.get('name'))
+    if translated:names[row['id']]=translated
   for ship,val in prices.items():
+   display=names.get(ship,ship)
    if not val or val<1:val=80000
    def prompt(status,zh):
-    add('insurance',f'New Eden Insurance · {ship} [{status}]. Select a 12-hour policy:',f'新伊甸保险 · {ship}［{zh}］。请选择 12 小时保单：')
+    add('insurance',f'New Eden Insurance · {ship} [{status}]. Select a 12-hour policy:',f'新伊甸保险 · {display}［{zh}］。请选择 12 小时保单：')
    prompt('UNINSURED','未投保')
    for tier,pre,pay in re.findall(r'label = "(\w+)", premium_pct = ([\d.]+), payout_pct = ([\d.]+)',ne):
     label=dict(Basic='基础',Standard='标准',Platinum='白金')[tier]
@@ -79,7 +88,7 @@ def generate(w,game,src,read,write):
      v=int(val*(float(pay)+crystal*.10))
      add('insurance',f'{tier} — {p} Cr ({v} Cr payout)',f'{label} — {p} 信用点（赔付 {v} 信用点）')
      add('insurance',f'Coverage: {v} Cr ({tier}).',f'保额：{v} 信用点（{label}）。')
-     add('insurance',f'Payout: +{v} Cr ({ship} · {tier.upper()}).',f'赔款：+{v} 信用点（{ship} · {label}）。')
+     add('insurance',f'Payout: +{v} Cr ({ship} · {tier.upper()}).',f'赔款：+{v} 信用点（{display} · {label}）。')
      prompt(f'{tier.upper()} ({v} Cr payout)',f'{label}，赔付 {v} 信用点')
      if tier=='Platinum':add('insurance',f'Insured 1 fleet ships (Platinum, -{p} Cr).',f'已为 1 艘舰船投保白金险，扣除 {p} 信用点。')
  write(root/'generated.json',dict(counts=counts,total=len(result)))

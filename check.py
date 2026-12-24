@@ -1,26 +1,95 @@
-import csv, json, re
+"""Check both release dictionaries against local game data before installation."""
+import argparse, csv, json, re
 from pathlib import Path
 
 root = Path(__file__).resolve().parent
-terms = [line.split(maxsplit=1) for line in (root/'terms.txt').read_text('utf-8-sig').splitlines() if line.strip()]
-rules = [(re.compile(r'\b'+re.escape(en)+r'\b', re.I), en, zh) for en, zh in terms]
-seen = {}
-duplicates = 0
-reviews = []
-for folder in ['GU_Chinese_UI', 'workshop/release/GU_Chinese']:
-    pairs = json.loads((root/folder/'Localization/zh-Hans.json').read_text('utf-8-sig'))['pairs']
-    print(folder, len(pairs))
-    for key, value in pairs:
-        if key in seen:
-            duplicates += 1
-            print('Duplicate:', repr(key), seen[key], (folder, value))
-        seen[key] = folder, value
-        for pattern, en, zh in rules:
-            if pattern.search(key) and not any(word in value for word in zh.split('|')):
-                reviews.append([folder, en, zh, key, value])
-with (root/'term-review.tsv').open('w', encoding='utf-8-sig', newline='') as f:
-    writer = csv.writer(f, delimiter='\t')
-    writer.writerow(['来源','术语','参考译法','英文','当前译文'])
-    writer.writerows(reviews)
-print('Duplicate keys:', duplicates, 'Review candidates:', len(reviews))
-raise SystemExit(bool(duplicates))
+def read(p):
+    return json.loads(p.read_text('utf-8-sig'))
+
+def prose(key):
+    key = re.sub(r'`[^`]*`|"station"', '', key)
+    return re.sub(r"(?i)\bholds station|\blast (?:team |one )?standing\b|\bstanding (?:orders?|still|by|pay|field|sites?|behind a gate|over its crown)\b|\bcredits \(the ending's screen\)", '', key)
+
+def tokens(s):
+    values = re.findall(r'%(?:\d+\$)?[-+0#]*\d*(?:\.\d+)?[diuoxXfFeEgGcs]|\{\w+(?::[^}]+)?\}',s)
+    return sorted(re.sub(r'^%\d+\$', '%', x) for x in values)
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--data',type=Path,default=Path('F:/SteamLibrary/steamapps/common/Galaxy Unwritten/GalaxyUnwritten/Content/Data'))
+    data = parser.parse_args().data
+    rules = []
+    for line in (root/'terms.txt').read_text('utf-8-sig').splitlines():
+        if line.strip():
+            en,zh = line.split(maxsplit=1)
+            rules.append((en,zh,re.compile(r'\b'+re.escape(en)+r's?\b',re.I)))
+    seen, errors, review = {}, [], []
+    for folder in ('GU_Chinese_UI','workshop/release/GU_Chinese'):
+        for key,value in read(root/folder/'Localization/zh-Hans.json')['pairs']:
+            if key in seen or not value.strip():
+                errors.append(('重复键或空译文',key))
+            if tokens(key)!=tokens(value):
+                errors.append(('占位符',key[:65],tokens(key),tokens(value)))
+            seen[key]=value
+            text=prose(key)
+            for en,zh,pat in rules:
+                if pat.search(text) and not any(w in value for w in zh.split('|')):
+                    if en=='Station' and 'Trade Station' in text and '交易站' in value and not pat.search(text.replace('Trade Station','')):
+                        continue
+                    review.append((folder,en,zh,key,value))
+    merged=dict(read(data/'Localization/zh-Hans.json')['pairs'])|seen
+    for key,value in merged.items():
+        for word,zh in [('corvette','轻护舰'),('frigate','护卫舰')]:
+            if re.search(r'\b'+word+r's?\b',key,re.I) and zh not in value:
+                errors.append(('舰级',key[:50],value[:50]))
+    wiki=read(data/'ShipWiki.json')
+    ids=read(root/'ship-ids.json')
+    classes=read(data/'Sandbox/ship_classes.json')
+    def verify(ship,key):
+        if not merged.get(key) or re.search(r'[A-Za-z]{2,}',merged[key].replace('XL','')):
+            errors.append(('舰船文本',ship,key[:40]))
+    for ship,key in wiki.items():
+        verify(ship,key)
+        if not ids.get(ship):
+            errors.append(('缺少保险译名',ship))
+    for row in classes:
+        for field in ('name','role','manufacturer','description'):
+            if row.get(field):
+                verify(row['id'],row[field])
+        if row.get('name') and ids.get(row['id'])!=merged.get(row['name']):
+            errors.append(('保险译名不一致',row['id']))
+    workshop=data.parents[4]/'workshop/content/5489350'
+    mod_count=0
+    for source in (root/'workshop/source').glob('*.json'):
+        path=workshop/source.stem/'Data/Sandbox/ship_classes.json'
+        if not path.exists():
+            continue
+        for row in read(path):
+            mod_count+=1
+            for field in ('name','role','manufacturer','description'):
+                if row.get(field):
+                    value=merged.get(row[field],'')
+                    if not value or re.search('[a-zA-Z]{3,}',value.replace('DLS','').replace('SFI','')):
+                        errors.append(('工坊舰型',row['id'],field))
+            if row.get('name') in merged:
+                ids[row['id']]=merged[row['name']]
+    for key,value in seen.items():
+        if key.startswith('New Eden Insurance · ') and '[UNINSURED]' in key:
+            ship=key.split(' · ',1)[1].split(' [')[0]
+            if not ids.get(ship) or ids[ship] not in value:
+                errors.append(('未匹配保险舰名',ship))
+    print('工坊舰型',mod_count)
+    for key,value in read(root/'ships.json').items():
+        if merged.get(key)!=value:
+            errors.append(('译名不一致',key,merged.get(key),value))
+    with (root/'term-review.tsv').open('w',encoding='utf-8-sig',newline='') as f:
+        writer=csv.writer(f,delimiter='\t')
+        writer.writerow(['来源','术语','参考译法','英文','当前译文'])
+        writer.writerows(review)
+    print('图鉴',len(wiki),'舰型',len(classes),'需复核',len(review),'错误',len(errors))
+    for item in errors[:15]:
+        print(item)
+    raise SystemExit(bool(errors))
+
+if __name__=='__main__':
+    main()

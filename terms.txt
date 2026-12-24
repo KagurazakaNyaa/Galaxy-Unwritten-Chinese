@@ -1,8 +1,8 @@
-Standing 关系|关系值
+Standing 声望
 Reputation 声望
 Faction 势力
 Credits 信用点
-Corvette 护卫舰
-Frigate 巡防舰
+Corvette 轻护舰
+Frigate 护卫舰
 Station 空间站
 Sector 星区
