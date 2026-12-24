@@ -1,6 +1,8 @@
-# Galaxy Unwritten 创意工坊联合汉化 1.1.0
+# Galaxy Unwritten 创意工坊联合汉化
 
-适配游戏 1.0.6。已安装在游戏目录 GalaxyUnwritten\Mods\GU_Chinese。重新启动游戏，在 Mods 菜单确认已启用并排在原模组之后，语言选简体中文。没有强制依赖。只发布 GU_Chinese.zip 内的文件夹。移除时在 Mods 菜单停用即可。
+[安装说明](../README.md) · [更新日志](../CHANGELOG.md)
+
+适配游戏 1.0.6。将 `release/GU_Chinese` 复制到游戏目录 `GalaxyUnwritten/Mods/`。重新启动游戏，在 Mods 菜单确认已启用并排在原模组之后，语言选简体中文。没有强制依赖。移除时在 Mods 菜单停用即可。
 
 ## 每次 Steam 更新工坊后
 
@@ -18,5 +20,3 @@
 维护命令会运行 dynamic.py，从本机脚本、译稿与船价等参考数据生成完整原文及译文。生成结果按组计入 generated.json。不要直接编辑 release。参考值来自 gu_modder query ships 和 module_families，BUILD_INFO 前三行变化或 reference.json 不存在时自动刷新。遇到未知的装备、脚本结构或档位时需复核脚本和报告。仅在订阅对应模组时加载该组规则。
 
 已覆盖远征、奖励池、植入体、采矿 0 至配额、泰坦前 100 个序号、装备奖励及常见保单等。交易进度仅覆盖开始、半程和达标，未按每个信用点枚举。自定义船名、其他模组改价、超额采矿、实时套利、余额和声望等可能回退为英文。更新时需核对固定的脚本文案、报价公式、任务倍率与命名规则。不会自动翻译完全新增的规则或文本。
-
-测试使用官方离屏沙盒，独立 Lua 调用 game.message、game.dialog、game.objective 和 game.spawn_ship。为适应沙盒默认英文，测试用模组另有英文槽镜像。发布包仅有 zh-Hans，不改变英文界面。测试未使用玩家存档。中文增强模组独立维护，见 GU-UI。
