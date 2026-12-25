@@ -1951,6 +1951,10 @@
       "基础 — 23170 信用点（赔付 115850 信用点）"
     ],
     [
+      "Basic — 23540625 Cr (188325004 Cr payout)",
+      "基础 — 23540625 信用点（赔付 188325004 信用点）"
+    ],
+    [
       "Basic — 235815 Cr (1886520 Cr payout)",
       "基础 — 235815 信用点（赔付 1886520 信用点）"
     ],
@@ -2181,6 +2185,10 @@
     [
       "Basic — 31034714 Cr (248277715 Cr payout)",
       "基础 — 31034714 信用点（赔付 248277715 信用点）"
+    ],
+    [
+      "Basic — 31387500 Cr (156937504 Cr payout)",
+      "基础 — 31387500 信用点（赔付 156937504 信用点）"
     ],
     [
       "Basic — 314420 Cr (1572100 Cr payout)",
@@ -4903,6 +4911,10 @@
       "保额：156477600 信用点（基础）。"
     ],
     [
+      "Coverage: 156937504 Cr (Basic).",
+      "保额：156937504 信用点（基础）。"
+    ],
+    [
       "Coverage: 1572100 Cr (Basic).",
       "保额：1572100 信用点（基础）。"
     ],
@@ -5261,6 +5273,10 @@
     [
       "Coverage: 1881900 Cr (Standard).",
       "保额：1881900 信用点（标准）。"
+    ],
+    [
+      "Coverage: 188325004 Cr (Basic).",
+      "保额：188325004 信用点（基础）。"
     ],
     [
       "Coverage: 1886520 Cr (Basic).",
@@ -5751,6 +5767,10 @@
       "保额：234977155 信用点（标准）。"
     ],
     [
+      "Coverage: 235406256 Cr (Standard).",
+      "保额：235406256 信用点（标准）。"
+    ],
+    [
       "Coverage: 2358150 Cr (Standard).",
       "保额：2358150 信用点（标准）。"
     ],
@@ -6033,6 +6053,10 @@
     [
       "Coverage: 2649050 Cr (Basic).",
       "保额：2649050 信用点（基础）。"
+    ],
+    [
+      "Coverage: 266793756 Cr (Standard).",
+      "保额：266793756 信用点（标准）。"
     ],
     [
       "Coverage: 2669325 Cr (Standard).",
@@ -6447,6 +6471,10 @@
       "保额：31350000 信用点（白金）。"
     ],
     [
+      "Coverage: 313875008 Cr (Platinum).",
+      "保额：313875008 信用点（白金）。"
+    ],
+    [
       "Coverage: 31392100 Cr (Basic).",
       "保额：31392100 信用点（基础）。"
     ],
@@ -6649,6 +6677,10 @@
     [
       "Coverage: 34297425 Cr (Standard).",
       "保额：34297425 信用点（标准）。"
+    ],
+    [
+      "Coverage: 345262508 Cr (Platinum).",
+      "保额：345262508 信用点（白金）。"
     ],
     [
       "Coverage: 3458620 Cr (Platinum).",
@@ -12891,6 +12923,10 @@
       "已为 1 艘舰船投保白金险，扣除 64876 信用点。"
     ],
     [
+      "Insured 1 fleet ships (Platinum, -65913751 Cr).",
+      "已为 1 艘舰船投保白金险，扣除 65913751 信用点。"
+    ],
+    [
       "Insured 1 fleet ships (Platinum, -660282 Cr).",
       "已为 1 艘舰船投保白金险，扣除 660282 信用点。"
     ],
@@ -13113,6 +13149,10 @@
     [
       "Insured 1 fleet ships (Platinum, -86897200 Cr).",
       "已为 1 艘舰船投保白金险，扣除 86897200 信用点。"
+    ],
+    [
+      "Insured 1 fleet ships (Platinum, -87885002 Cr).",
+      "已为 1 艘舰船投保白金险，扣除 87885002 信用点。"
     ],
     [
       "Insured 1 fleet ships (Platinum, -880376 Cr).",
@@ -71687,6 +71727,62 @@
       "新伊甸保险 · 幻影救援型（一代）［未投保］。请选择 12 小时保单："
     ],
     [
+      "New Eden Insurance · PirateCapitalShip [BASIC (130398000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 赤潮［基础，赔付 130398000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateCapitalShip [BASIC (156477600 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 赤潮［基础，赔付 156477600 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateCapitalShip [PLATINUM (260796000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 赤潮［白金，赔付 260796000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateCapitalShip [PLATINUM (286875600 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 赤潮［白金，赔付 286875600 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateCapitalShip [STANDARD (195597000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 赤潮［标准，赔付 195597000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateCapitalShip [STANDARD (221676600 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 赤潮［标准，赔付 221676600 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateCapitalShip [UNINSURED]. Select a 12-hour policy:",
+      "新伊甸保险 · 赤潮［未投保］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateFlagship [BASIC (156937504 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 恐潮［基础，赔付 156937504 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateFlagship [BASIC (188325004 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 恐潮［基础，赔付 188325004 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateFlagship [PLATINUM (313875008 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 恐潮［白金，赔付 313875008 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateFlagship [PLATINUM (345262508 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 恐潮［白金，赔付 345262508 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateFlagship [STANDARD (235406256 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 恐潮［标准，赔付 235406256 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateFlagship [STANDARD (266793756 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · 恐潮［标准，赔付 266793756 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · PirateFlagship [UNINSURED]. Select a 12-hour policy:",
+      "新伊甸保险 · 恐潮［未投保］。请选择 12 小时保单："
+    ],
+    [
       "New Eden Insurance · PirateHeavyFighter [BASIC (210600 Cr payout)]. Select a 12-hour policy:",
       "新伊甸保险 · 海盗重型战斗机［基础，赔付 210600 信用点］。请选择 12 小时保单："
     ],
@@ -76031,6 +76127,10 @@
       "赔款：+130398000 信用点（复仇女神 · 基础）。"
     ],
     [
+      "Payout: +130398000 Cr (PirateCapitalShip · BASIC).",
+      "赔款：+130398000 信用点（赤潮 · 基础）。"
+    ],
+    [
       "Payout: +130542836 Cr (VardaIronmonarch · STANDARD).",
       "赔款：+130542836 信用点（铁王 · 标准）。"
     ],
@@ -76607,6 +76707,14 @@
       "赔款：+156477600 信用点（复仇女神 · 基础）。"
     ],
     [
+      "Payout: +156477600 Cr (PirateCapitalShip · BASIC).",
+      "赔款：+156477600 信用点（赤潮 · 基础）。"
+    ],
+    [
+      "Payout: +156937504 Cr (PirateFlagship · BASIC).",
+      "赔款：+156937504 信用点（恐潮 · 基础）。"
+    ],
+    [
       "Payout: +1572100 Cr (MeridianCloudweaver · BASIC).",
       "赔款：+1572100 信用点（织云者 · 基础）。"
     ],
@@ -77135,6 +77243,10 @@
       "赔款：+1881900 信用点（铁甲 · 标准）。"
     ],
     [
+      "Payout: +188325004 Cr (PirateFlagship · BASIC).",
+      "赔款：+188325004 信用点（恐潮 · 基础）。"
+    ],
+    [
       "Payout: +1886520 Cr (MeridianCloudweaver · BASIC).",
       "赔款：+1886520 信用点（织云者 · 基础）。"
     ],
@@ -77297,6 +77409,10 @@
     [
       "Payout: +195597000 Cr (Nemesis · STANDARD).",
       "赔款：+195597000 信用点（复仇女神 · 标准）。"
+    ],
+    [
+      "Payout: +195597000 Cr (PirateCapitalShip · STANDARD).",
+      "赔款：+195597000 信用点（赤潮 · 标准）。"
     ],
     [
       "Payout: +1965150 Cr (CalderaSledge · STANDARD).",
@@ -77699,6 +77815,10 @@
       "赔款：+221676600 信用点（复仇女神 · 标准）。"
     ],
     [
+      "Payout: +221676600 Cr (PirateCapitalShip · STANDARD).",
+      "赔款：+221676600 信用点（赤潮 · 标准）。"
+    ],
+    [
       "Payout: +2227170 Cr (CalderaSledge · STANDARD).",
       "赔款：+2227170 信用点（重锤 · 标准）。"
     ],
@@ -77881,6 +78001,10 @@
     [
       "Payout: +234977155 Cr (HelionAuricCrown · STANDARD).",
       "赔款：+234977155 信用点（金冠 · 标准）。"
+    ],
+    [
+      "Payout: +235406256 Cr (PirateFlagship · STANDARD).",
+      "赔款：+235406256 信用点（恐潮 · 标准）。"
     ],
     [
       "Payout: +2358150 Cr (MeridianCloudweaver · STANDARD).",
@@ -78243,6 +78367,10 @@
       "赔款：+260796000 信用点（复仇女神 · 白金）。"
     ],
     [
+      "Payout: +260796000 Cr (PirateCapitalShip · PLATINUM).",
+      "赔款：+260796000 信用点（赤潮 · 白金）。"
+    ],
+    [
       "Payout: +2613240 Cr (AxiomLargeMiner · STANDARD).",
       "赔款：+2613240 信用点（吞噬者 · 标准）。"
     ],
@@ -78309,6 +78437,10 @@
     [
       "Payout: +2649050 Cr (PhantanRMk1 · BASIC).",
       "赔款：+2649050 信用点（幻影救援型（一代） · 基础）。"
+    ],
+    [
+      "Payout: +266793756 Cr (PirateFlagship · STANDARD).",
+      "赔款：+266793756 信用点（恐潮 · 标准）。"
     ],
     [
       "Payout: +2669325 Cr (HelionArchimedes · STANDARD).",
@@ -78605,6 +78737,10 @@
     [
       "Payout: +286875600 Cr (Nemesis · PLATINUM).",
       "赔款：+286875600 信用点（复仇女神 · 白金）。"
+    ],
+    [
+      "Payout: +286875600 Cr (PirateCapitalShip · PLATINUM).",
+      "赔款：+286875600 信用点（赤潮 · 白金）。"
     ],
     [
       "Payout: +287025 Cr (CalderaCinderwing · STANDARD).",
@@ -78919,6 +79055,10 @@
       "赔款：+31350000 信用点（裂隙毒牙 · 白金）。"
     ],
     [
+      "Payout: +313875008 Cr (PirateFlagship · PLATINUM).",
+      "赔款：+313875008 信用点（恐潮 · 白金）。"
+    ],
+    [
       "Payout: +31392100 Cr (CalderaRedoubt · BASIC).",
       "赔款：+31392100 信用点（棱堡 · 基础）。"
     ],
@@ -79217,6 +79357,10 @@
     [
       "Payout: +34297425 Cr (CalderaBlackanvil · STANDARD).",
       "赔款：+34297425 信用点（黑砧 · 标准）。"
+    ],
+    [
+      "Payout: +345262508 Cr (PirateFlagship · PLATINUM).",
+      "赔款：+345262508 信用点（恐潮 · 白金）。"
     ],
     [
       "Payout: +3458620 Cr (MeridianCloudweaver · PLATINUM).",
@@ -83655,6 +83799,10 @@
       "白金 — 64876 信用点（赔付 231700 信用点）"
     ],
     [
+      "Platinum — 65913751 Cr (345262508 Cr payout)",
+      "白金 — 65913751 信用点（赔付 345262508 信用点）"
+    ],
+    [
       "Platinum — 660282 Cr (3458620 Cr payout)",
       "白金 — 660282 信用点（赔付 3458620 信用点）"
     ],
@@ -83881,6 +84029,10 @@
     [
       "Platinum — 86897200 Cr (455175811 Cr payout)",
       "白金 — 86897200 信用点（赔付 455175811 信用点）"
+    ],
+    [
+      "Platinum — 87885002 Cr (313875008 Cr payout)",
+      "白金 — 87885002 信用点（赔付 313875008 信用点）"
     ],
     [
       "Platinum — 880376 Cr (3144200 Cr payout)",
@@ -87727,6 +87879,10 @@
       "标准 — 41706 信用点（赔付 173775 信用点）"
     ],
     [
+      "Standard — 42373126 Cr (266793756 Cr payout)",
+      "标准 — 42373126 信用点（赔付 266793756 信用点）"
+    ],
+    [
       "Standard — 424467 Cr (2672570 Cr payout)",
       "标准 — 424467 信用点（赔付 2672570 信用点）"
     ],
@@ -87953,6 +88109,10 @@
     [
       "Standard — 55862485 Cr (351726763 Cr payout)",
       "标准 — 55862485 信用点（赔付 351726763 信用点）"
+    ],
+    [
+      "Standard — 56497501 Cr (235406256 Cr payout)",
+      "标准 — 56497501 信用点（赔付 235406256 信用点）"
     ],
     [
       "Standard — 565956 Cr (2358150 Cr payout)",

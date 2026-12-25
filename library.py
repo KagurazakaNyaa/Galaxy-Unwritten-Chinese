@@ -56,7 +56,8 @@ def main():
             print(i+1,run('play','shot')['picture'],flush=True)
         return
     new={}
-    for ship in sorted(set(old)|set(args.add)):
+    wiki = json.loads((args.game/'GalaxyUnwritten/Content/Data/ShipWiki.json').read_text('utf-8-sig'))
+    for ship in sorted(set(old)|set(args.add)|set(wiki)):
         entry=run('ship',ship)['stats_raw']
         if entry['ID']!=ship:
             raise ValueError((ship,entry['ID']))

@@ -42,5 +42,5 @@
 图鉴详情与 ShipWiki 短文来自两套文本。新增或改名时核对 [显示名称](ships.json) 和 [保险舰名](ship-ids.json)，保留脚本 ID。工坊保险舰名取自订阅内容和对应译稿。
 
 1. 游戏更新后，可先在游戏目录执行 `gu_modder.com start` 加快查询。回到仓库运行 `python -X utf8 library.py`，用 `--game` 指定其他游戏根目录。
-2. 工具只查询已知 ID。用 `--add` 追加新 ID，核对变化后加 `--write` 更新 [字段索引](library-fields.json)。用 `gu_modder.com stop` 结束自己启动的查询进程。
+2. 工具查询已索引的舰型和 ShipWiki 中的全部 ID。用 `--add` 追加其他 ID，核对变化后加 `--write` 更新 [字段索引](library-fields.json)。用 `gu_modder.com stop` 结束自己启动的查询进程。
 3. 在官方离屏 play 会话中打开舰船图鉴，选择全部舰级、所有势力，按 C 切到详细资料并选中首项。运行 `python -X utf8 library.py --capture 10` 从当前页连续截取 10 页，按已解锁数量调整。检查截图是否翻页、文字是否完整，按 Tab 查看配装。核对进度时看实际收录数，百分比会四舍五入。

@@ -50,7 +50,12 @@ def main():
     def verify(ship,key):
         if not merged.get(key) or re.search(r'[A-Za-z]{2,}',merged[key].replace('XL','')):
             errors.append(('舰船文本',ship,key[:40]))
+    indexed = read(root/'library-fields.json')
     for ship,key in wiki.items():
+        if ship not in indexed:
+            errors.append(('新增 Wiki 舰型，请运行 library.py 核对',ship))
+        if key not in seen:
+            errors.append(('Wiki 原文尚未由汉化包复核',ship,key[:50]))
         verify(ship,key)
         if not ids.get(ship):
             errors.append(('缺少保险译名',ship))

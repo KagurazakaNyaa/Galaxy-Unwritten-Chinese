@@ -1189,6 +1189,20 @@
     "Manufacturer": "686a8f3041e7cef0dabb3b48",
     "Description": "bdcadb4bc79849b0f3076afc"
   },
+  "PirateCapitalShip": {
+    "DisplayName": "e575f491c5f88c00321c3677",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "9601384ca484fc7f806718d9",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "f73053923d80022286cfa049"
+  },
+  "PirateFlagship": {
+    "DisplayName": "2b2a818c43fca3546e87f18a",
+    "ClassName": "fdb1ef3606d1db5d2ca7a8b2",
+    "Role": "2a5babca0a68a24beec590bb",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "8162b449922d112e8fc0f0ea"
+  },
   "PirateHeavyFighter": {
     "DisplayName": "caf3cb6709dde20044f14739",
     "ClassName": "d46b3de2e3af978652ce0bc5",

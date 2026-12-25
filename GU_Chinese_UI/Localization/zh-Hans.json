@@ -10473,6 +10473,42 @@
     [
       "An armoured frontier station: a citadel with a tower of stacked decks over its hub, a heavy dock pod on either flank, armoured blocks fore and aft, a hangar in its bow, a reactor below and a heavy shield fed by two generators. No armour - knock out both generators and the shield stays down.",
       "这座边境空间站的中央枢纽上方耸立着多层指挥塔，两侧各设一座重型停靠舱，前后均有防护结构。机库位于前方，反应堆位于下方。两台发生器为重型护盾供能。空间站没有独立装甲，摧毁两台发生器即可阻止护盾恢复。"
+    ],
+    [
+      "Redwake",
+      "赤潮"
+    ],
+    [
+      "Dreadwake",
+      "恐潮"
+    ],
+    [
+      "REDWAKE",
+      "赤潮"
+    ],
+    [
+      "DREADWAKE",
+      "恐潮"
+    ],
+    [
+      "Six drives in two armoured outriggers push the largest hull the clans ever built. A Redwake that loses one bank of them limps home with half its broadside.",
+      "赤潮是氏族建造过的最大舰船，两个装甲侧舱各装有三台引擎。任何一侧受损失效，它都只能靠另一侧的引擎艰难返航，舷侧火力也会减半。"
+    ],
+    [
+      "Forty-two turrets cover every side of the Dreadwake. It keeps close to the clans' headquarters, and whoever attacks there meets it first.",
+      "恐潮的四十二座炮塔覆盖各个方向。它始终守在氏族总部附近，任何来犯之敌都得先过它这一关。"
+    ],
+    [
+      "The clans kept the Sunstreak's long ivory bow and terraced bridge when they drew up plans for their flagship. Two red armoured outriggers house three drives apiece and carry half the ship's eight heavy guns. Losing either bank can cost a captain both speed and a broadside.",
+      "氏族在设计旗舰时，保留了日痕修长的象牙色舰首和阶梯式舰桥。两个红色装甲侧舱各装有三台引擎，合计搭载了全舰八门重炮中的四门。损失任一侧舱，都可能令舰船减速，并使一侧的舷炮无法开火。"
+    ],
+    [
+      "The clans kept the Sunstreak's long ivory bow and terraced bridge when they drew up plans for the largest ship they build. Two red armoured outriggers house three drives apiece and carry half the ship's eight heavy guns. Losing either bank can cost a captain both speed and a broadside.",
+      "氏族在设计旗下最大的战舰时，保留了日痕修长的象牙色舰首和阶梯式舰桥。两个红色装甲侧舱各装有三台引擎，合计搭载了全舰八门重炮中的四门。损失任一侧舱，都可能令舰船减速，并使一侧的舷炮无法开火。"
+    ],
+    [
+      "One Redwake never left the clans' yard: they kept adding to it. Gun towers stand on its foredeck and over its drives, armoured gun houses sit on both outriggers and two iron rams guard the bow. It carries forty-two turrets, fourteen of them heavy. There is only one Dreadwake, and it guards the pirate headquarters.",
+      "有一艘赤潮始终没有驶出氏族船厂，工匠们一直在为它加装武器。前甲板和引擎上方立起了炮塔，两侧舱体增设了装甲炮室，舰首还有两根钢铁撞角。如今，这艘独一无二的恐潮拥有四十二座炮塔，其中十四座为重型炮塔。它专职守卫海盗总部。"
     ]
   ]
 }
