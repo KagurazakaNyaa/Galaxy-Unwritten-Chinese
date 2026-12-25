@@ -24,14 +24,12 @@ def audit(merged, errors):
             clean = re.sub(r'\b(?:XL|UID)\b','',value)
             if not value.strip() or re.search(r'[A-Za-z]{2,}|[\u2160-\u217f�]',clean):
                 errors.append(('图鉴英文或缺字',ship,field,value[:52]))
-    factions = json.loads((root/'GU_Chinese_UI/Data/Sandbox/factions.json').read_text('utf8'))
-    expected = {'Helion':'Helion Concord','Meridian':'Meridian Union','Orion':'Orion Free Worlds',
-                'Caldera':'Caldera Syndicate','Varda':'Varda Dominion'}
-    if len(factions)!=len(expected) or {f['id'] for f in factions}!=set(expected):
-        errors.append(('势力范围变动',))
-    for row in factions:
-        if set(row)!={'id','name'} or row['name']!=merged.get(expected.get(row['id'])):
-            errors.append(('势力显示名或字段不符',row['id']))
+    for name in ('Helion Concord','Meridian Union','Orion Free Worlds','Caldera Syndicate','Varda Dominion'):
+        if not re.search(r'[一-龥]',merged.get(name,'')):
+            errors.append(('势力词典缺少中文',name))
+    for folder in (root/'GU_Chinese_UI',root/'workshop/release/GU_Chinese'):
+        for path in (folder/'Data').rglob('*.json'):
+            errors.append(('禁止跨语言数据覆盖',str(path)))
     print('图鉴详情',len(manifest),'字段',sum(map(len,manifest.values())))
 
 def main():

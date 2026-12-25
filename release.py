@@ -12,8 +12,6 @@ subprocess.run([sys.executable,'-X','utf8',root/'workshop/maintain.py','--steama
 folders = [root/'GU_Chinese_UI',root/'workshop/release/GU_Chinese']
 def members(folder):
     paths = ['mod.json','Localization/zh-Hans.json']
-    if folder.name=='GU_Chinese_UI':
-        paths.append('Data/Sandbox/factions.json')
     return paths
 def read(p):
     return json.loads(p.read_text('utf-8-sig'))
@@ -42,7 +40,17 @@ if args.install:
         for f in members(folder):
             path=dest/f
             before[path]=path.read_bytes() if path.exists() else None
+    # Retire the known 1.2.1/1.2.2 override only. Preserve local edits.
+    legacy=mods/'GU_Chinese_UI/Data/Sandbox/factions.json'
+    if legacy.exists():
+        import hashlib
+        data=legacy.read_bytes()
+        if hashlib.sha256(data.replace(b'\r\n',b'\n')).hexdigest() != '75f59bcfe71381db8b04cd524bb295f05ed5bec5ae6510988654e450dc1294b9':
+            raise ValueError(f'旧版势力覆盖已被修改，保留文件并停止安装 {legacy}')
+        before[legacy]=data
     try:
+        if legacy in before:
+            legacy.unlink()
         for folder in folders:
             for f in members(folder):
                 path=mods/folder.name/f
