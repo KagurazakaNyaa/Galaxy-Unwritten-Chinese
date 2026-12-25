@@ -1,0 +1,37 @@
+[
+  {
+    "id": "DLSSovereignIndustrial",
+    "name": "DLS 君主号",
+    "role": "武装采矿运输舰",
+    "manufacturer": "DLS 工业集团",
+    "description": "DLS 工业集团研发的重武装工业采矿母舰，固体与液体货舱总容量为 57,600 立方米，配有先进的防御系统。"
+  },
+  {
+    "id": "DLSProspector",
+    "name": "DLS 勘探者号",
+    "role": "采矿运输船",
+    "manufacturer": "DLS 工业集团",
+    "description": "DLS 工业集团专为小行星带长期作业制造的工业采矿舰。勘探者号配备高效开采系统、大容量矿仓和可靠的远程推进系统。加固的叉形船体内设有专用采矿设备和受保护的货运设施。"
+  },
+  {
+    "id": "DLSMiningDrone",
+    "name": "DLS 采矿无人机",
+    "role": "自主采矿无人机",
+    "manufacturer": "DLS 工业集团",
+    "description": "DLS 工业集团制造的自主工业采矿无人机，专为小行星开采设计。配备专用采矿激光器和自动资源收集系统，无需船员，可支援大型 DLS 采矿舰。"
+  },
+  {
+    "id": "DLSPioneer",
+    "name": "DLS 先驱号",
+    "role": "入门采矿船",
+    "manufacturer": "DLS 工业集团",
+    "description": "DLS 工业集团制造的入门采矿船。先驱号不配备武器，装有专用采矿激光器和 860 立方米固体货舱，适合刚投身工业的独立矿工。"
+  },
+  {
+    "id": "DLSSwift",
+    "name": "DLS 雨燕号",
+    "role": "高速运输船",
+    "manufacturer": "DLS 工业集团",
+    "description": "DLS 工业集团为工业快运、优先货运和限时配送开发的轻型高速运输船。雨燕号采用紧凑的加固船体，配备先进的巡航引擎和反应灵敏的飞控系统。它舍弃重甲与重武器，换取速度、机动性和运输效率，依靠灵活机动避开敌人。"
+  }
+]
