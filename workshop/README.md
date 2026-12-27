@@ -2,7 +2,7 @@
 
 [安装说明](../README.md) · [更新日志](../CHANGELOG.md)
 
-适配游戏 1.0.7。将 `release/GU_Chinese` 复制到游戏目录 `GalaxyUnwritten/Mods/`。重新启动游戏，在 Mods 菜单确认已启用并排在原模组之后，语言选简体中文。没有强制依赖。移除时在 Mods 菜单停用即可。
+适配游戏 1.0.8。将 `release/GU_Chinese` 复制到游戏目录 `GalaxyUnwritten/Mods/`。重新启动游戏，在 Mods 菜单确认已启用并排在原模组之后，语言选简体中文。没有强制依赖。移除时在 Mods 菜单停用即可。
 
 ## 每次 Steam 更新工坊后
 

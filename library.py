@@ -11,7 +11,16 @@ index = root/'library-fields.json'
 def digest(text):
     return hashlib.sha256(text.encode('utf8')).hexdigest()[:24]
 
+# Match complete Latin words even when adjacent to Chinese punctuation or text.
+def ship_words(values):
+    return set(re.findall(r'[A-Za-z]+', ' '.join(values)))
+
+def unexpected_text(value, allowed):
+    value = value.replace(' m3 ', ' ').replace(' X 形', ' 形')
+    return bool(ship_words([value]) - allowed or re.search(r'[\u2160-\u217f�]',value))
+
 def audit(merged, errors):
+    allowed = ship_words(json.loads((root/'ship-ids.json').read_text('utf8')).values()) | {'XL','UID'}
     manifest = json.loads(index.read_text('utf8'))
     keys = {digest(key): key for key in merged}
     for ship,fields in manifest.items():
@@ -21,9 +30,8 @@ def audit(merged, errors):
                 errors.append(('新版原文或缺失字段', ship, field))
                 continue
             value = merged[key]
-            clean = re.sub(r'\b(?:XL|UID)\b','',value)
-            if not value.strip() or re.search(r'[A-Za-z]{2,}|[\u2160-\u217f�]',clean):
-                errors.append(('图鉴英文或缺字',ship,field,value[:52]))
+            if not value.strip() or unexpected_text(value, allowed):
+                errors.append(('图鉴未识别英文或缺字',ship,field,value[:52]))
     for name in ('Helion Concord','Meridian Union','Orion Free Worlds','Caldera Syndicate','Varda Dominion'):
         if not re.search(r'[一-龥]',merged.get(name,'')):
             errors.append(('势力词典缺少中文',name))

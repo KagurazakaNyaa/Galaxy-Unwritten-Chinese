@@ -47,8 +47,10 @@ def main():
     wiki=read(data/'ShipWiki.json')
     ids=read(root/'ship-ids.json')
     classes=read(data/'Sandbox/ship_classes.json')
+    from library import ship_words, unexpected_text
+    allowed = ship_words(ids.values()) | {'XL','UID'}
     def verify(ship,key):
-        if not merged.get(key) or re.search(r'[A-Za-z]{2,}',merged[key].replace('XL','')):
+        if not merged.get(key) or unexpected_text(merged[key],allowed):
             errors.append(('舰船文本',ship,key[:40]))
     indexed = read(root/'library-fields.json')
     for ship,key in wiki.items():
@@ -71,12 +73,18 @@ def main():
         path=workshop/source.stem/'Data/Sandbox/ship_classes.json'
         if not path.exists():
             continue
-        for row in read(path):
+        rows=read(path)
+        mod_words=allowed | {'DLS','SFI'} | ship_words(
+            row['name'] for row in rows if row.get('name') and row['name'] not in ('DLS Mining Drone','Unknown Titan Behemoth'))
+        for row in rows:
+            name=row.get('name','').strip()
+            if name and name not in ('DLS Mining Drone','Unknown Titan Behemoth') and merged.get(name)!=name:
+                errors.append(('工坊舰名未保留',name))
             mod_count+=1
             for field in ('name','role','manufacturer','description'):
                 if row.get(field):
                     value=merged.get(row[field],'')
-                    if not value or re.search('[a-zA-Z]{3,}',value.replace('DLS','').replace('SFI','')):
+                    if not value or unexpected_text(value,mod_words):
                         errors.append(('工坊舰型',row['id'],field))
             if row.get('name') in merged:
                 ids[row['id']]=merged[row['name']]

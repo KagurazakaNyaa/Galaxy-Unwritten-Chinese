@@ -33,6 +33,10 @@ def tokens(s):
  return sorted(re.findall(r'%(?:\d+\$)?[-+0#]*\d*(?:\.\d+)?[diuoxXfFeEgGcs]|\{\w+(?::[^}]+)?\}',s))
 def fields(obj,key=''):
  if isinstance(obj,dict):
+  # Hull sections expose a display label alongside internal names and roles.
+  if 'display' in obj and 'min' in obj and 'max' in obj and isinstance(obj['display'],str):
+   yield obj['display']
+   return
   for k,v in obj.items():yield from fields(v,k)
  elif isinstance(obj,list):
   for v in obj:yield from fields(v,key)
@@ -95,7 +99,7 @@ write(root/'report.json',report)
 write(root/'pending.json',pending)
 print('Pairs:',len(out),'Pending:',sum(map(len,pending.values())),'Conflicts:',len(conflicts),'Errors:',len(errors))
 if errors or pending or not out:raise SystemExit('Check report.json and pending.json. Build stopped.')
-manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.2.2',author='GU 中文社区',description='为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.0.7',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
+manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.2.4',author='GU 中文社区',description='为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.0.8',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
 loc=dict(culture='zh-Hans',name='简体中文',pairs=sorted(out.items()))
 files={'mod.json':manifest,'Localization/zh-Hans.json':loc}
 for name,data in files.items():write(release/name,data)
