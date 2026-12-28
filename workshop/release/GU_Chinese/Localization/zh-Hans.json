@@ -1747,6 +1747,10 @@
       "基础 — 1600000 信用点（赔付 8000000 信用点）"
     ],
     [
+      "Basic — 1642500 Cr (13140000 Cr payout)",
+      "基础 — 1642500 信用点（赔付 13140000 信用点）"
+    ],
+    [
       "Basic — 1650000 Cr (13200000 Cr payout)",
       "基础 — 1650000 信用点（赔付 13200000 信用点）"
     ],
@@ -1941,6 +1945,10 @@
     [
       "Basic — 218347 Cr (1746780 Cr payout)",
       "基础 — 218347 信用点（赔付 1746780 信用点）"
+    ],
+    [
+      "Basic — 2190000 Cr (10950000 Cr payout)",
+      "基础 — 2190000 信用点（赔付 10950000 信用点）"
     ],
     [
       "Basic — 2200000 Cr (11000000 Cr payout)",
@@ -4327,6 +4335,10 @@
       "保额：1092421947 信用点（白金）。"
     ],
     [
+      "Coverage: 10950000 Cr (Basic).",
+      "保额：10950000 信用点（基础）。"
+    ],
+    [
       "Coverage: 11000000 Cr (Basic).",
       "保额：11000000 信用点（基础）。"
     ],
@@ -4705,6 +4717,10 @@
     [
       "Coverage: 1310100 Cr (Standard).",
       "保额：1310100 信用点（标准）。"
+    ],
+    [
+      "Coverage: 13140000 Cr (Basic).",
+      "保额：13140000 信用点（基础）。"
     ],
     [
       "Coverage: 131600 Cr (Platinum).",
@@ -5207,6 +5223,10 @@
       "保额：164204876 信用点（标准）。"
     ],
     [
+      "Coverage: 16425000 Cr (Standard).",
+      "保额：16425000 信用点（标准）。"
+    ],
+    [
       "Coverage: 1649765 Cr (Standard).",
       "保额：1649765 信用点（标准）。"
     ],
@@ -5449,6 +5469,10 @@
     [
       "Coverage: 1844640 Cr (Basic).",
       "保额：1844640 信用点（基础）。"
+    ],
+    [
+      "Coverage: 18615000 Cr (Standard).",
+      "保额：18615000 信用点（标准）。"
     ],
     [
       "Coverage: 18676800 Cr (Platinum).",
@@ -5823,6 +5847,10 @@
       "保额：2183500 信用点（基础）。"
     ],
     [
+      "Coverage: 21900000 Cr (Platinum).",
+      "保额：21900000 信用点（白金）。"
+    ],
+    [
       "Coverage: 219068582 Cr (Basic).",
       "保额：219068582 信用点（基础）。"
     ],
@@ -6037,6 +6065,10 @@
     [
       "Coverage: 2402400 Cr (Standard).",
       "保额：2402400 信用点（标准）。"
+    ],
+    [
+      "Coverage: 24090000 Cr (Platinum).",
+      "保额：24090000 信用点（白金）。"
     ],
     [
       "Coverage: 240975 Cr (Standard).",
@@ -12243,10 +12275,6 @@
       "植入体已安装！请小心驾驶，或购买克隆备份。"
     ],
     [
-      "Industrial mining laser with improved range and golden beam setting.",
-      "射程更远的工业采矿激光器，采用金色光束。"
-    ],
-    [
       "Inspect a downed escort warship and bring its combat recorder back to the agent.",
       "检查被击毁的护航战舰，将战斗记录仪交给代理人。"
     ],
@@ -13411,6 +13439,10 @@
       "已为 1 艘舰船投保白金险，扣除 4480000 信用点。"
     ],
     [
+      "Insured 1 fleet ships (Platinum, -4599000 Cr).",
+      "已为 1 艘舰船投保白金险，扣除 4599000 信用点。"
+    ],
+    [
       "Insured 1 fleet ships (Platinum, -4620000 Cr).",
       "已为 1 艘舰船投保白金险，扣除 4620000 信用点。"
     ],
@@ -13605,6 +13637,10 @@
     [
       "Insured 1 fleet ships (Platinum, -611373 Cr).",
       "已为 1 艘舰船投保白金险，扣除 611373 信用点。"
+    ],
+    [
+      "Insured 1 fleet ships (Platinum, -6132000 Cr).",
+      "已为 1 艘舰船投保白金险，扣除 6132000 信用点。"
     ],
     [
       "Insured 1 fleet ships (Platinum, -6160000 Cr).",
@@ -67879,6 +67915,34 @@
       "新伊甸保险 · Conveyor［未投保］。请选择 12 小时保单："
     ],
     [
+      "New Eden Insurance · AxiomGrinder [BASIC (5400000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Reducer［基础，赔付 5400000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · AxiomGrinder [BASIC (6480000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Reducer［基础，赔付 6480000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · AxiomGrinder [PLATINUM (10800000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Reducer［白金，赔付 10800000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · AxiomGrinder [PLATINUM (11880000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Reducer［白金，赔付 11880000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · AxiomGrinder [STANDARD (8100000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Reducer［标准，赔付 8100000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · AxiomGrinder [STANDARD (9180000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Reducer［标准，赔付 9180000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · AxiomGrinder [UNINSURED]. Select a 12-hour policy:",
+      "新伊甸保险 · Reducer［未投保］。请选择 12 小时保单："
+    ],
+    [
       "New Eden Insurance · AxiomHarvester [BASIC (195000 Cr payout)]. Select a 12-hour policy:",
       "新伊甸保险 · Harvester［基础，赔付 195000 信用点］。请选择 12 小时保单："
     ],
@@ -69669,6 +69733,34 @@
     [
       "New Eden Insurance · Gryphon [UNINSURED]. Select a 12-hour policy:",
       "新伊甸保险 · Gryphon［未投保］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Gullet [BASIC (10950000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Gullet［基础，赔付 10950000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Gullet [BASIC (13140000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Gullet［基础，赔付 13140000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Gullet [PLATINUM (21900000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Gullet［白金，赔付 21900000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Gullet [PLATINUM (24090000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Gullet［白金，赔付 24090000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Gullet [STANDARD (16425000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Gullet［标准，赔付 16425000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Gullet [STANDARD (18615000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Gullet［标准，赔付 18615000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Gullet [UNINSURED]. Select a 12-hour policy:",
+      "新伊甸保险 · Gullet［未投保］。请选择 12 小时保单："
     ],
     [
       "New Eden Insurance · Halberd [BASIC (11319300 Cr payout)]. Select a 12-hour policy:",
@@ -74039,6 +74131,34 @@
       "新伊甸保险 · 裂隙 TYRANT［未投保］。请选择 12 小时保单："
     ],
     [
+      "New Eden Insurance · Ripgut [BASIC (6750000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Ripgut［基础，赔付 6750000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Ripgut [BASIC (8100000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Ripgut［基础，赔付 8100000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Ripgut [PLATINUM (13500000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Ripgut［白金，赔付 13500000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Ripgut [PLATINUM (14850000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Ripgut［白金，赔付 14850000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Ripgut [STANDARD (10125000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Ripgut［标准，赔付 10125000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Ripgut [STANDARD (11475000 Cr payout)]. Select a 12-hour policy:",
+      "新伊甸保险 · Ripgut［标准，赔付 11475000 信用点］。请选择 12 小时保单："
+    ],
+    [
+      "New Eden Insurance · Ripgut [UNINSURED]. Select a 12-hour policy:",
+      "新伊甸保险 · Ripgut［未投保］。请选择 12 小时保单："
+    ],
+    [
       "New Eden Insurance · SFIBloodthorn [BASIC (6250000 Cr payout)]. Select a 12-hour policy:",
       "新伊甸保险 · Starforged Bloodthorn［基础，赔付 6250000 信用点］。请选择 12 小时保单："
     ],
@@ -76163,6 +76283,10 @@
       "信用点不足，无法购买此保单。"
     ],
     [
+      "Not functional for mining. Do not buy or fit. Replace with the standard Mining Laser. / Nicht funktionsfaehig. Nicht kaufen oder einbauen. Standard-Bergbaulaser benutzen.",
+      "无法采矿。请勿购买或装配，请改用标准采矿激光器。"
+    ],
+    [
       "OFW Hyperion",
       "OFW Hyperion"
     ],
@@ -76699,6 +76823,10 @@
       "赔款：+10125000 信用点（裂隙 BROODMOTHER · 标准）。"
     ],
     [
+      "Payout: +10125000 Cr (Ripgut · STANDARD).",
+      "赔款：+10125000 信用点（Ripgut · 标准）。"
+    ],
+    [
       "Payout: +10125000 Cr (SFIShadowseeker · STANDARD).",
       "赔款：+10125000 信用点（Starforged Shadowseeker · 标准）。"
     ],
@@ -76883,6 +77011,10 @@
       "赔款：+1080000 信用点（虚空主母 · 基础）。"
     ],
     [
+      "Payout: +10800000 Cr (AxiomGrinder · PLATINUM).",
+      "赔款：+10800000 信用点（Reducer · 白金）。"
+    ],
+    [
       "Payout: +10800000 Cr (RiftStalker · PLATINUM).",
       "赔款：+10800000 信用点（裂隙 STALKER · 白金）。"
     ],
@@ -76905,6 +77037,10 @@
     [
       "Payout: +1092421947 Cr (VardaDominus · PLATINUM).",
       "赔款：+1092421947 信用点（Dominus · 白金）。"
+    ],
+    [
+      "Payout: +10950000 Cr (Gullet · BASIC).",
+      "赔款：+10950000 信用点（Gullet · 基础）。"
     ],
     [
       "Payout: +11000000 Cr (SFITitanforge · BASIC).",
@@ -77033,6 +77169,10 @@
     [
       "Payout: +11475000 Cr (RiftBroodmother · STANDARD).",
       "赔款：+11475000 信用点（裂隙 BROODMOTHER · 标准）。"
+    ],
+    [
+      "Payout: +11475000 Cr (Ripgut · STANDARD).",
+      "赔款：+11475000 信用点（Ripgut · 标准）。"
     ],
     [
       "Payout: +11475000 Cr (SFIShadowseeker · STANDARD).",
@@ -77169,6 +77309,10 @@
     [
       "Payout: +1188000 Cr (VardaDreadclaw · PLATINUM).",
       "赔款：+1188000 信用点（Dreadclaw · 白金）。"
+    ],
+    [
+      "Payout: +11880000 Cr (AxiomGrinder · PLATINUM).",
+      "赔款：+11880000 信用点（Reducer · 白金）。"
     ],
     [
       "Payout: +11880000 Cr (RiftStalker · PLATINUM).",
@@ -77431,6 +77575,10 @@
       "赔款：+1310100 信用点（Pollen · 白金）。"
     ],
     [
+      "Payout: +13140000 Cr (Gullet · BASIC).",
+      "赔款：+13140000 信用点（Gullet · 基础）。"
+    ],
+    [
       "Payout: +131600 Cr (CalderaClinker · PLATINUM).",
       "赔款：+131600 信用点（Clinker · 白金）。"
     ],
@@ -77553,6 +77701,10 @@
     [
       "Payout: +13500000 Cr (RiftBroodmother · PLATINUM).",
       "赔款：+13500000 信用点（裂隙 BROODMOTHER · 白金）。"
+    ],
+    [
+      "Payout: +13500000 Cr (Ripgut · PLATINUM).",
+      "赔款：+13500000 信用点（Ripgut · 白金）。"
     ],
     [
       "Payout: +13500000 Cr (SFIShadowseeker · PLATINUM).",
@@ -77813,6 +77965,10 @@
     [
       "Payout: +14850000 Cr (RiftBroodmother · PLATINUM).",
       "赔款：+14850000 信用点（裂隙 BROODMOTHER · 白金）。"
+    ],
+    [
+      "Payout: +14850000 Cr (Ripgut · PLATINUM).",
+      "赔款：+14850000 信用点（Ripgut · 白金）。"
     ],
     [
       "Payout: +14850000 Cr (SFIShadowseeker · PLATINUM).",
@@ -78183,6 +78339,10 @@
       "赔款：+164204876 信用点（Monolith · 标准）。"
     ],
     [
+      "Payout: +16425000 Cr (Gullet · STANDARD).",
+      "赔款：+16425000 信用点（Gullet · 标准）。"
+    ],
+    [
       "Payout: +1649765 Cr (Aurora · STANDARD).",
       "赔款：+1649765 信用点（Aurora · 标准）。"
     ],
@@ -78521,6 +78681,10 @@
     [
       "Payout: +1844640 Cr (AxiomLargeMiner · BASIC).",
       "赔款：+1844640 信用点（Devourer · 基础）。"
+    ],
+    [
+      "Payout: +18615000 Cr (Gullet · STANDARD).",
+      "赔款：+18615000 信用点（Gullet · 标准）。"
     ],
     [
       "Payout: +18676800 Cr (VardaRedwarden · PLATINUM).",
@@ -79099,6 +79263,10 @@
       "赔款：+2183500 信用点（Brightspear · 基础）。"
     ],
     [
+      "Payout: +21900000 Cr (Gullet · PLATINUM).",
+      "赔款：+21900000 信用点（Gullet · 白金）。"
+    ],
+    [
       "Payout: +219068582 Cr (HelionSolstice · BASIC).",
       "赔款：+219068582 信用点（Solstice · 基础）。"
     ],
@@ -79421,6 +79589,10 @@
     [
       "Payout: +2402400 Cr (MuleCMk1 · STANDARD).",
       "赔款：+2402400 信用点（Mule 工程型 Mk I · 标准）。"
+    ],
+    [
+      "Payout: +24090000 Cr (Gullet · PLATINUM).",
+      "赔款：+24090000 信用点（Gullet · 白金）。"
     ],
     [
       "Payout: +240975 Cr (CalderaAnvil · STANDARD).",
@@ -82231,6 +82403,10 @@
       "赔款：+540000 信用点（Dreadclaw · 基础）。"
     ],
     [
+      "Payout: +5400000 Cr (AxiomGrinder · BASIC).",
+      "赔款：+5400000 信用点（Reducer · 基础）。"
+    ],
+    [
       "Payout: +5400000 Cr (RiftStalker · BASIC).",
       "赔款：+5400000 信用点（裂隙 STALKER · 基础）。"
     ],
@@ -82743,6 +82919,10 @@
       "赔款：+648000 信用点（Dreadclaw · 基础）。"
     ],
     [
+      "Payout: +6480000 Cr (AxiomGrinder · BASIC).",
+      "赔款：+6480000 信用点（Reducer · 基础）。"
+    ],
+    [
       "Payout: +6480000 Cr (RiftStalker · BASIC).",
       "赔款：+6480000 信用点（裂隙 STALKER · 基础）。"
     ],
@@ -82893,6 +83073,10 @@
     [
       "Payout: +6750000 Cr (RiftReaver · BASIC).",
       "赔款：+6750000 信用点（裂隙 REAVER · 基础）。"
+    ],
+    [
+      "Payout: +6750000 Cr (Ripgut · BASIC).",
+      "赔款：+6750000 信用点（Ripgut · 基础）。"
     ],
     [
       "Payout: +6750000 Cr (SFICrusader · STANDARD).",
@@ -83459,12 +83643,20 @@
       "赔款：+810000 信用点（Reaver · 白金）。"
     ],
     [
+      "Payout: +8100000 Cr (AxiomGrinder · STANDARD).",
+      "赔款：+8100000 信用点（Reducer · 标准）。"
+    ],
+    [
       "Payout: +8100000 Cr (RiftBroodmother · BASIC).",
       "赔款：+8100000 信用点（裂隙 BROODMOTHER · 基础）。"
     ],
     [
       "Payout: +8100000 Cr (RiftStalker · STANDARD).",
       "赔款：+8100000 信用点（裂隙 STALKER · 标准）。"
+    ],
+    [
+      "Payout: +8100000 Cr (Ripgut · BASIC).",
+      "赔款：+8100000 信用点（Ripgut · 基础）。"
     ],
     [
       "Payout: +8100000 Cr (SFIShadowseeker · BASIC).",
@@ -83849,6 +84041,10 @@
     [
       "Payout: +918000 Cr (VardaWarhawk · PLATINUM).",
       "赔款：+918000 信用点（Warhawk · 白金）。"
+    ],
+    [
+      "Payout: +9180000 Cr (AxiomGrinder · STANDARD).",
+      "赔款：+9180000 信用点（Reducer · 标准）。"
     ],
     [
       "Payout: +9180000 Cr (RiftStalker · STANDARD).",
@@ -85295,6 +85491,10 @@
       "白金 — 4480000 信用点（赔付 16000000 信用点）"
     ],
     [
+      "Platinum — 4599000 Cr (24090000 Cr payout)",
+      "白金 — 4599000 信用点（赔付 24090000 信用点）"
+    ],
+    [
       "Platinum — 4620000 Cr (24200000 Cr payout)",
       "白金 — 4620000 信用点（赔付 24200000 信用点）"
     ],
@@ -85493,6 +85693,10 @@
     [
       "Platinum — 611373 Cr (3202430 Cr payout)",
       "白金 — 611373 信用点（赔付 3202430 信用点）"
+    ],
+    [
+      "Platinum — 6132000 Cr (21900000 Cr payout)",
+      "白金 — 6132000 信用点（赔付 21900000 信用点）"
     ],
     [
       "Platinum — 6160000 Cr (22000000 Cr payout)",
@@ -89523,6 +89727,10 @@
       "标准 — 2880000 信用点（赔付 12000000 信用点）"
     ],
     [
+      "Standard — 2956500 Cr (18615000 Cr payout)",
+      "标准 — 2956500 信用点（赔付 18615000 信用点）"
+    ],
+    [
       "Standard — 2970000 Cr (18700000 Cr payout)",
       "标准 — 2970000 信用点（赔付 18700000 信用点）"
     ],
@@ -89721,6 +89929,10 @@
     [
       "Standard — 393025 Cr (2474605 Cr payout)",
       "标准 — 393025 信用点（赔付 2474605 信用点）"
+    ],
+    [
+      "Standard — 3942000 Cr (16425000 Cr payout)",
+      "标准 — 3942000 信用点（赔付 16425000 信用点）"
     ],
     [
       "Standard — 3960000 Cr (16500000 Cr payout)",
@@ -90583,20 +90795,12 @@
       "星铸 超大型脉冲激光炮"
     ],
     [
-      "Starforge OreMaster Mining Laser",
-      "星铸 采矿大师采矿激光器"
-    ],
-    [
       "Starforge Quick Shield",
       "星铸 快充护盾"
     ],
     [
       "Starforge Small Pulse Laser",
       "星铸 小型脉冲激光炮"
-    ],
-    [
-      "Starforge Strip Miner",
-      "星铸 露天采矿器"
     ],
     [
       "Starforge TitanGuard Armor",
@@ -91517,6 +91721,14 @@
     [
       "Zainou 'Deadeye' (+50% Officer drop chance & bounty) — 260000 Cr",
       "载诺“神枪手”（军官装备掉率与赏金 +50%） — 260000 信用点"
+    ],
+    [
+      "[LEGACY - BUG] Starforge OreMaster Mining Laser",
+      "[旧版故障] 星铸 采矿大师采矿激光器"
+    ],
+    [
+      "[LEGACY - BUG] Starforge Strip Miner",
+      "[旧版故障] 星铸 露天采矿器"
     ]
   ]
 }

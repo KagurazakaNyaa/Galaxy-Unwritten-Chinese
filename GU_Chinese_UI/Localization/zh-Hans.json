@@ -7004,7 +7004,7 @@
     ],
     [
       "The fleet is at peace: it fights nobody now.",
-      "舰队是和平的：它现在不打谁。"
+      "舰队目前未与任何势力交战。"
     ],
     [
       "The logo folder is full. Remove a file and refresh.",
@@ -10509,6 +10509,1650 @@
     [
       "One Redwake never left the clans' yard: they kept adding to it. Gun towers stand on its foredeck and over its drives, armoured gun houses sit on both outriggers and two iron rams guard the bow. It carries forty-two turrets, fourteen of them heavy. There is only one Dreadwake, and it guards the pirate headquarters.",
       "有一艘 Redwake 始终没有驶出氏族船厂，工匠们一直在为它加装武器。前甲板和引擎上方立起了炮塔，两侧舱体增设了装甲炮室，舰首还有两根钢铁撞角。如今，这艘独一无二的 Dreadwake 拥有四十二座炮塔，其中十四座为重型炮塔。它专职守卫海盗总部。"
+    ],
+    [
+      "Gullet",
+      "Gullet"
+    ],
+    [
+      "Eight hundred metres of scrapyard on four drives. The whole bow is a throat: an armoured collar, six rings of teeth turning against each other and two rollers behind them. Its beam draws in any wreck up to a corvette's size, and dead void beasts as well, and grinds them whole within a minute or two. That is some twenty times a Reclaimer's pace, for a quarter of the materials and nothing to learn a blueprint from. Two cannon turrets and eight point-defence lasers cover it from every side. Every human yard that builds large hulls sells it.",
+      "四台引擎推着一座长达八百米的废船拆解场。舰首的装甲环内，六圈利齿相向旋转，后方还有两根滚轴。牵引光束能吸入轻护舰及以下舰船的残骸，也能拖入虚空巨兽的尸体，一两分钟便可整具粉碎。处理速度约为 Packrat 回收型 的二十倍，代价是只能回收四分之一的材料，也无法从中获取蓝图。两座加农炮塔和八门点防御激光炮提供全向掩护。凡是能建造大型舰体的人类船厂都出售这艘船。"
+    ],
+    [
+      "Wreck Grinder",
+      "残骸粉碎船"
+    ],
+    [
+      "Reducer",
+      "Reducer"
+    ],
+    [
+      "The Axiom waste nothing, but they build cheaply. This eight hundred metre machine is a crude copy of a human wreck grinder with a furnace behind its teeth and one great eye where the bridge should be: any wreck up to a corvette's size goes in at the bow, structural alloy and energy cells come out for the next drones. It is slower and weaker than even the clans' Ripgut, and most of what it swallows goes up in slag. After a battle the machines send it to clear the field. No crew is required.",
+      "公理从不浪费资源，造船也极尽节省。这台长八百米的机器粗略仿制了人类的残骸粉碎船，在利齿后装上熔炉，舰桥的位置则是一只巨眼。轻护舰及以下舰船的残骸从舰首送入，产出的结构合金和能量电池可用于制造下一批无人机。它比氏族的 Ripgut 还慢、还脆弱，吞下的残骸大半都成了炉渣。战斗结束后，机械部队会派它清理战场。无需船员。"
+    ],
+    [
+      "Wreck Smelting Machine",
+      "残骸熔炼机"
+    ],
+    [
+      "Ripgut",
+      "Ripgut"
+    ],
+    [
+      "The clans never paid for the Gullet's plans, and it shows. The same great throat sits on a hull of salvaged plate under layers of black and red paint, with half its teeth recast from old armour. It swallows what the Gullet does - any wreck up to a corvette, dead void beasts too - but its mill turns a third slower, its holds are smaller and its shield is a class lighter. Only the clans' yards build it.",
+      "一看就知道，氏族没花钱买过 Gullet 的图纸。巨口还是那张巨口，层层黑红涂漆下的舰体却是用回收的金属板拼成的，半数利齿也由旧装甲重铸而成。和 Gullet 一样，它能吞下轻护舰及以下舰船的残骸和虚空巨兽的尸体，但粉碎机转速低了三分之一，货舱更小，护盾也低了一级。只有氏族船厂建造此舰。"
+    ],
+    [
+      "Clan Wreck Grinder",
+      "氏族残骸粉碎船"
+    ],
+    [
+      "It needs at least {least} people aboard. A shipyard delivers it with a captain and that crew.",
+      "船上至少需要 {least} 人。造船厂交付时会配好舰长和这些船员。"
+    ],
+    [
+      "Breaks big ships and stations",
+      "摧毁大型飞船和空间站"
+    ],
+    [
+      "Heavy turrets: {heavy}. They reach {range} km and are made for destroyers, capital ships and stations. They turn too slowly for fighters.",
+      "重型炮塔：{heavy}。射程达 {range} km，专为对付驱逐舰、主力舰和空间站而造。它们转动太慢，难以跟踪战斗机。"
+    ],
+    [
+      "Stops missiles and fighters",
+      "拦截导弹和战斗机"
+    ],
+    [
+      "Point-defence turrets: {pd}. They shoot down missiles and drive off fighters, also those that attack the ships beside it.",
+      "点防御炮塔：{pd}。可击落导弹并赶走战斗机，包括攻击身旁友舰的敌机。"
+    ],
+    [
+      "Attacks stations",
+      "攻击空间站"
+    ],
+    [
+      "Right-click an enemy station with this ship selected and choose Attack. The station's shield has to fall first, only then do its modules take damage. Send several ships: a large station has dozens of turrets.",
+      "选中这艘船，右键点击敌方空间站并选择“攻击”。必须先打掉空间站的护盾，模块才会受到伤害。多派几艘船：大型空间站有几十座炮塔。"
+    ],
+    [
+      "Guards and patrols",
+      "警戒与巡逻"
+    ],
+    [
+      "With Patrol it fights every enemy that shows up in a sector. Under Station ships, Security it guards a station or its whole sector by itself.",
+      "下达“巡逻”指令后，它会迎战星区内出现的所有敌人。在“空间站飞船”的“警卫”中，它能独自守卫一座空间站或整个星区。"
+    ],
+    [
+      "Leads a fleet",
+      "率领舰队"
+    ],
+    [
+      "On the Empire page, right-click it and choose Lead a new fleet. The others join it with a role each, and you pick the formation they fly in. An order to the leader counts for the whole fleet.",
+      "在“帝国”页面右键点击它，选择“带领新舰队”。其他船只以各自的角色加入，队形由你选定。给领队下达的命令对整支舰队生效。"
+    ],
+    [
+      "Boards and captures ships",
+      "登舰并俘获飞船"
+    ],
+    [
+      "It has berths for {crew} people. Take soldiers aboard: when an enemy ship drifts disabled, bring a ship of yours within 5 km and send them over. If they win, the ship is yours.",
+      "它有可容纳 {crew} 人的铺位。让士兵上船：当敌舰瘫痪漂流时，把你的一艘飞船开到 5 km 以内，派他们过去。若他们获胜，这艘船就归你了。"
+    ],
+    [
+      "Good against shields and armour",
+      "兼顾破盾与破甲"
+    ],
+    [
+      "Its weapons do {vsshield} damage a second to a shield and {vsarmour} to armour. It can take a target apart without help.",
+      "它的武器每秒对护盾造成 {vsshield} 点伤害，对装甲造成 {vsarmour} 点。无需帮手，它就能独自解决目标。"
+    ],
+    [
+      "How much it can take",
+      "生存能力"
+    ],
+    [
+      "The shield stops {shield} damage and recharges by itself. Armour and hull stop another {plate}, but those need a dock or a repair ship afterwards.",
+      "护盾可抵挡 {shield} 点伤害，并会自动回充。装甲和船体还能再扛 {plate} 点，但事后需要靠船坞或维修船修复。"
+    ],
+    [
+      "It has no weapons. In dangerous sectors give it an escort: select a fighter, right-click this ship and choose Protect.",
+      "它没有武器。在危险星区给它派护航：选中一架战斗机，右键点击这艘船并选择“保护”。"
+    ],
+    [
+      "Carries containers",
+      "运输货箱"
+    ],
+    [
+      "Its hold takes {container} m³ of container goods. With Automation, Auto trade it buys where goods are cheap and sells where they are dear.",
+      "货舱可装 {container} m³ 的集装货物。开启“自动化”中的“自动交易”后，它会自行低价买入、高价卖出。"
+    ],
+    [
+      "Works for your stations",
+      "为你的空间站服务"
+    ],
+    [
+      "Add it to a station under Station ships, Traders. It brings building materials while the station grows, then the goods its factories need, and it sells what they make.",
+      "在“空间站飞船”的“商船”中把它分配给一座空间站。空间站扩建时它运来建材，之后运来工厂所需的货物，并出售工厂的产品。"
+    ],
+    [
+      "Hands cargo to your other ships",
+      "给你的其他飞船转交货物"
+    ],
+    [
+      "When two ships of yours are within 5 km of each other, right-click one and choose Trade cargo. What you click is aboard the other at once.",
+      "当你的两艘船相距不超过 5 km 时，右键点击其中一艘并选择“交易货物”。你点选的货物会立即转到另一艘船上。"
+    ],
+    [
+      "Mines ore",
+      "开采矿石"
+    ],
+    [
+      "With Automation, Auto mining it cuts rock in the asteroid fields within reach and sells the ore by itself. Its hold takes {solid} m³. At the helm you can guide the laser yourself: keep its heat in the green band and it cuts more.",
+      "开启“自动化”中的“自动采矿”后，它会在可及范围内的小行星带切割岩石，并自行出售矿石。货舱容量为 {solid} m³。接管驾驶时你可以亲自操控激光：让热量保持在绿色区间，切得更多。"
+    ],
+    [
+      "Add it to a station under Station ships, Miners. It mines what the station's factories need and unloads it there instead of selling it.",
+      "在“空间站飞船”的“采矿船”中把它分配给一座空间站。它会开采空间站工厂所需的原料，直接在那里卸货，而不是拿去出售。"
+    ],
+    [
+      "This is the older make. The newer one is a little faster and holds more, but costs more.",
+      "这是旧型号。新型号速度稍快、载量更大，但价格更高。"
+    ],
+    [
+      "Cannot take much",
+      "防护薄弱"
+    ],
+    [
+      "Shield, armour and hull together stop only {whole} damage, less than on most human ships of its class. Keep moving, and leave the front line to others.",
+      "护盾、装甲和船体合计只能承受 {whole} 点伤害，低于大多数同级的人类舰船。保持机动，前线交给别人。"
+    ],
+    [
+      "Carries people",
+      "运送人员"
+    ],
+    [
+      "It has berths for {crew} people. Fill them with soldiers: when you board an enemy ship, every ship of yours in the sector can send its people over.",
+      "它有可容纳 {crew} 人的铺位。让士兵住满铺位：你对敌舰发起登舰时，星区内你的每艘飞船都能派人过去。"
+    ],
+    [
+      "The Aegis is the broadest of the Axiom's battleships. Lightweight systems keep it cheap for its size, and it runs entirely on its own.",
+      "Aegis 是公理最宽的战列舰。凭借轻量化系统，它的造价就体型而言相当低廉，而且完全自主运行。"
+    ],
+    [
+      "Needs no crew",
+      "无需船员"
+    ],
+    [
+      "A machine core flies it. It takes your orders without a captain, draws no wages, and costs no lives when it is lost.",
+      "由机械核心驾驶。无需舰长即可接受命令，不领薪水，损失时也不会有人丧命。"
+    ],
+    [
+      "How to get one",
+      "如何获得"
+    ],
+    [
+      "No shipyard sells it. Very rarely a badly damaged one is left adrift instead of blowing up: go there, take it, and it flies for you. Once you have learnt its blueprint, your own shipyard can build it too, for twice what it costs the Axiom.",
+      "没有造船厂出售它。极少数情况下，重创的舰体不会爆炸，而是漂流在太空中：前往那里接管它，它便为你所用。一旦掌握它的蓝图，你自己的造船厂也能建造，花费是公理造价的两倍。"
+    ],
+    [
+      "Lives on its shield",
+      "依赖护盾"
+    ],
+    [
+      "The shield stops {shield} damage and recharges by itself. When it is down, turn away until it is back. Armour and hull stop another {plate}, but those need a repair.",
+      "护盾可抵挡 {shield} 点伤害，并会自动回充。护盾一破，就转身撤开，等它恢复。装甲和船体还能再扛 {plate} 点，但受损后需要维修。"
+    ],
+    [
+      "Escorts other ships",
+      "为其他飞船护航"
+    ],
+    [
+      "Right-click a ship of yours with this one selected and choose Protect: it flies along, through gates too, and fights whoever attacks. As a Bodyguard under Station ships, Security it goes with the trader or miner whose way is the most dangerous.",
+      "选中这艘船，右键点击你的另一艘船并选择“保护”：它会一路随行，穿过星门也不掉队，并迎击任何来犯者。在“空间站飞船”的“警卫”中担任“护卫”时，它会跟随航路最危险的那艘商船或采矿船。"
+    ],
+    [
+      "Fights in a fleet",
+      "随舰队作战"
+    ],
+    [
+      "Right-click the leader with this ship selected and choose Join its fleet. The role Capital ships first suits it best: it goes for corvettes and larger ships near the leader.",
+      "选中这艘船，右键点击领队并选择“加入其舰队”。它最适合“优先攻击主力舰”角色：攻击领队附近的轻护舰及更大型的舰船。"
+    ],
+    [
+      "Holds its own in a dogfight",
+      "缠斗中毫不逊色"
+    ],
+    [
+      "It turns {turn} degrees a second and deals {dps} damage a second. It can follow most fighters, and it still hurts a larger ship.",
+      "它每秒转向 {turn} 度，每秒造成 {dps} 点伤害。大多数战斗机它都跟得上，对更大的舰船也照样打得疼。"
+    ],
+    [
+      "Right-click the leader with this ship selected and choose Join its fleet. The role Fighters first suits it best: it keeps enemy fighters and drones off the others.",
+      "选中这艘船，右键点击领队并选择“加入其舰队”。它最适合“优先攻击战斗机”角色：替其他舰船挡开敌方战斗机和无人机。"
+    ],
+    [
+      "Cuts through armour",
+      "破甲利器"
+    ],
+    [
+      "Its weapons do {vsarmour} damage a second to armour, but only {vsshield} to a shield. Let lasers or plasma bring the shield down first, then it finishes the target.",
+      "它的武器对装甲每秒造成 {vsarmour} 点伤害，对护盾却只有 {vsshield} 点。先让激光或等离子打掉护盾，再由它收拾目标。"
+    ],
+    [
+      "The Cipher has just one exhaust at the stern. This makes it easy to distinguish from the six-nozzle Null.",
+      "Cipher 的舰尾只有一个喷口。凭这一点，很容易把它与有六个喷口的 Null 区分开来。"
+    ],
+    [
+      "Hits hard along its bow",
+      "舰首方向火力凶猛"
+    ],
+    [
+      "Guns built into the hull: {bow}. They fire only straight ahead, so point the bow at the target.",
+      "舰体内置火炮：{bow}。只能向正前方射击，因此要用舰首对准目标。"
+    ],
+    [
+      "Right-click the leader with this ship selected and choose Join its fleet. The role Protect the leader suits it best: it goes for whoever threatens the leader, and its light turrets cover the ships beside it.",
+      "选中这艘船，右键点击领队并选择“加入其舰队”。它最适合“保护领队”角色：谁威胁领队就打谁，轻型炮塔还能掩护身旁的友舰。"
+    ],
+    [
+      "Fights ships of its own size",
+      "对抗同等大小的飞船"
+    ],
+    [
+      "Cannon turrets: {medium}. They turn towards the enemy by themselves and hit corvettes, frigates and freighters.",
+      "加农炮塔：{medium}。它们会自行转向敌人，打击轻护舰、护卫舰和货船。"
+    ],
+    [
+      "The Forge brings the guns of a battleship to Axiom construction sites. It raises the stations there without a single crew member aboard.",
+      "Forge 把战列舰的火炮带到公理的建设工地。舰上没有一名船员，却能建起那里的空间站。"
+    ],
+    [
+      "Builds your stations",
+      "建造你的空间站"
+    ],
+    [
+      "A station grows only while a builder ship is at the site. Right-click the site on the map and send it there: it raises one module after another, as long as the materials arrive. With a builder of your own you do not have to hire one.",
+      "只有建造船在工地时，空间站才会扩建。在地图上右键点击工地并派它前去：只要材料陆续送达，它就会一个接一个地装起模块。有了自己的建造船，就不必另外雇用。"
+    ],
+    [
+      "Its hold takes {container} m³ of container goods. Between two jobs it can earn its keep with Auto trade.",
+      "货舱可装 {container} m³ 的集装货物。任务间隙，它可以靠“自动交易”赚回自己的开销。"
+    ],
+    [
+      "Hauls ore and other bulk goods",
+      "运输矿石及其他散货"
+    ],
+    [
+      "Its open hold takes {solid} m³ of ore, silicon, ice or scrap. As one of your Station ships, Traders it brings a station the raw materials it needs. On Auto trade it mostly picks container goods, because they pay better.",
+      "它的开放式货舱可装 {solid} m³ 的矿石、硅、冰或废金属。作为“空间站飞船”中的“商船”，它会把空间站所需的原料运回来。在“自动交易”时，它多半挑选集装货物，因为利润更高。"
+    ],
+    [
+      "Can defend itself",
+      "能够自卫"
+    ],
+    [
+      "Light turrets: {pd}. They shoot down missiles and drive off single fighters. Against a corvette it needs an escort.",
+      "轻型炮塔：{pd}。可击落导弹并赶走落单的战斗机。对抗轻护舰时需要护航。"
+    ],
+    [
+      "Four jointed arms feed rock into a crusher. This small mining machine works in the asteroid belts without a single person aboard.",
+      "四条关节臂把岩石送进破碎机。这台小型采矿机在小行星带工作，船上空无一人。"
+    ],
+    [
+      "No shipyard sells it. Once you have learnt its blueprint, your own shipyard can build it, for twice what it costs the Axiom.",
+      "没有造船厂出售它。一旦掌握它的蓝图，你自己的造船厂即可建造，花费是公理造价的两倍。"
+    ],
+    [
+      "Mines ore on a grand scale",
+      "大规模开采矿石"
+    ],
+    [
+      "With Automation, Auto mining it cuts rock and sells the ore by itself. Its laser is far stronger than that of a small miner, and its hold takes {solid} m³.",
+      "开启“自动化”中的“自动采矿”后，它会切割岩石并自行出售矿石。它的激光远强于小型采矿船，货舱容量为 {solid} m³。"
+    ],
+    [
+      "Light turrets: {pd}, cannon turrets: {medium}. They drive off fighters and small raiders. It is still a working ship: keep it out of battles.",
+      "轻型炮塔：{pd}，加农炮塔：{medium}。可赶走战斗机和小股劫掠者。它仍然是工作船：别让它参战。"
+    ],
+    [
+      "Strikes head-on",
+      "正面突击"
+    ],
+    [
+      "It turns only {turn} degrees a second, but deals {dps} damage a second. Fly straight at the target, fire, and break off before a nimbler fighter gets behind you.",
+      "它每秒只能转向 {turn} 度，但每秒能造成 {dps} 点伤害。直扑目标开火，赶在更灵活的战机绕到你身后之前脱离。"
+    ],
+    [
+      "Closed hangars flank the computing core of this autonomous mothership. The Overseer has considerably more cargo space than the Monad command ship.",
+      "这艘自主母舰的计算核心两侧是封闭式机库。Overseer 的货舱空间远大于 Monad 指挥舰。"
+    ],
+    [
+      "In your fleet it fights with its own guns only: it carries no fighters into battle.",
+      "在你的舰队中，它只凭自身火炮作战：不会搭载战斗机投入战斗。"
+    ],
+    [
+      "A row of six exhausts distinguishes this assault destroyer from the Quanta, which has eleven. It is light and cheap for a ship of its class.",
+      "一排六个喷口，让这艘突击驱逐舰有别于拥有十一个喷口的 Quanta。在同级舰船中，它又轻又便宜。"
+    ],
+    [
+      "A long back and a heavy bow give this destroyer the look of a crouching animal. Its torpedoes make it dangerous to much larger ships.",
+      "修长的背脊和沉重的舰首让这艘驱逐舰像一头蹲伏的野兽。鱼雷使它对大得多的飞船也构成威胁。"
+    ],
+    [
+      "Launches torpedoes",
+      "发射鱼雷"
+    ],
+    [
+      "Its launchers fire torpedoes at big ships by themselves. Torpedoes are slow and devastating: frigates and larger ships cannot dodge them.",
+      "它的发射管会自行向大型飞船发射鱼雷。鱼雷速度慢但破坏力惊人：护卫舰及更大的飞船无法闪避。"
+    ],
+    [
+      "Thick orange plates cover this flagship from bow to stern. Few ships of its size carry more armour, but its guns, its shield and its engines are all modest.",
+      "厚重的橙色装甲板从舰首到舰尾覆盖着这艘旗舰。同等大小的飞船中很少有装甲更厚的，但它的火炮、护盾和引擎都很一般。"
+    ],
+    [
+      "Takes a lot of damage",
+      "防护坚固"
+    ],
+    [
+      "Shield, armour and hull together stop {whole} damage, more than on most human ships of its class. The shield comes back by itself, armour and hull need a dock or a repair ship.",
+      "护盾、装甲和船体合计可承受 {whole} 点伤害，高于大多数同级的人类舰船。护盾会自行恢复，装甲和船体则要靠船坞或维修船修复。"
+    ],
+    [
+      "One pilot flies it. It needs no other crew.",
+      "一名飞行员即可驾驶。无需其他船员。"
+    ],
+    [
+      "Fires homing missiles",
+      "发射追踪导弹"
+    ],
+    [
+      "It carries {missiles} homing missiles. Lock on, fire from a distance and turn away. Buy new ones at a station that sells missiles, or have a Magpie Supply refill them in space.",
+      "它携带 {missiles} 枚追踪导弹。锁定目标，远距离发射后转向脱离。可在出售导弹的空间站购买新导弹，或让 Magpie Supply 在太空中为其补充。"
+    ],
+    [
+      "Strips shields",
+      "削盾利器"
+    ],
+    [
+      "Its weapons do {vsshield} damage a second to a shield, but only {vsarmour} to armour. It opens a fight well. For the armour, bring a ship with cannons or railguns.",
+      "它的武器对护盾每秒造成 {vsshield} 点伤害，对装甲却只有 {vsarmour} 点。适合打头阵。对付装甲，还得带上装备加农炮或磁轨炮的船。"
+    ],
+    [
+      "Fires in bursts",
+      "爆发式火力"
+    ],
+    [
+      "With every weapon firing, its capacitor is empty after {sustain} seconds, and the rate of fire drops. Fire when the target is in your sights, and let it recharge in between.",
+      "全部武器齐射时，电容在 {sustain} 秒后耗尽，射速随之下降。等目标进了准星再开火，间隙让电容回充。"
+    ],
+    [
+      "It has no beam to guide by hand: let its captain work in the cloud.",
+      "它没有可手动操控的光束：让它的舰长在气体云中作业吧。"
+    ],
+    [
+      "Collects gas",
+      "采集气体"
+    ],
+    [
+      "With Automation, Auto mining it gathers hydrogen and helium in the gas clouds within reach and sells them by itself. Its tanks take {liquid} m³.",
+      "开启“自动化”中的“自动采矿”后，它会在可及范围内的气体云中收集氢与氦，并自行出售。储罐容量为 {liquid} m³。"
+    ],
+    [
+      "Shoots back",
+      "会还击"
+    ],
+    [
+      "With {dps} damage a second it is better armed than most freighters. Raiders in fighters should think twice, but a warship is too much for it.",
+      "它每秒造成 {dps} 点伤害，武装强于大多数货船。驾驶战斗机的劫掠者应当三思，但战舰它应付不来。"
+    ],
+    [
+      "The Ironhide carries some of the thickest armour among heavy fighters. Even with six engines it needs room to turn.",
+      "Ironhide 拥有重型战斗机中最厚的装甲之一。即便有六台引擎，它转弯时仍需要足够的空间。"
+    ],
+    [
+      "This bright red cutter is a familiar sight at customs posts and rescue stations. It is a simple, affordable corvette for guarding a sector.",
+      "这艘鲜红色的巡逻舰是海关哨站和救援空间站的常见身影。作为轻护舰，它简单实惠，适合守卫星区。"
+    ],
+    [
+      "Ochre containers line the hull of this compact clan corvette. No other human gun corvette carries as much armour or as large a hold on a raid.",
+      "这艘紧凑的氏族轻护舰，舰体上排满了赭色货箱。在人类的炮击轻护舰中，没有哪一艘能带着这么厚的装甲和这么大的货舱去劫掠。"
+    ],
+    [
+      "Railguns built into the hull: {bow}. They fire only straight ahead, so point the bow at the target.",
+      "舰体内置磁轨炮：{bow}。只能向正前方射击，因此要用舰首对准目标。"
+    ],
+    [
+      "A ring of thrusters and a beacon give stranded pilots a way home. The capsule has neither weapons nor a shield.",
+      "一圈推进器和一个信标为受困的飞行员指引回家之路。这个逃生舱既没有武器，也没有护盾。"
+    ],
+    [
+      "Brings you home",
+      "带你回家"
+    ],
+    [
+      "When your ship is lost you wake up in this pod. Fly it to a station and dock, then buy or order your next ship.",
+      "当你的飞船被毁，你会在这个舱里醒来。驾驶它前往空间站停靠，然后购买或订购下一艘飞船。"
+    ],
+    [
+      "It has no shield. Armour and hull stop only {plate} damage, so keep away from every fight.",
+      "它没有护盾。装甲和船体只能承受 {plate} 点伤害，所以任何战斗都要躲远点。"
+    ],
+    [
+      "This small recycling drone works alone or under your own hands. It asks for no crew and very little money, and lives on what others leave behind.",
+      "这架小型回收无人机可独自作业，也可由你亲手操控。它不需要船员，花费极低，靠别人遗弃的东西为生。"
+    ],
+    [
+      "It burns no energy cells. Its container is small, so it often leaves the wreck to sell what it has cut.",
+      "它不消耗能量电池。它的货箱很小，因此经常离开残骸去出售切下的材料。"
+    ],
+    [
+      "Takes wrecks apart",
+      "拆解残骸"
+    ],
+    [
+      "With Automation, Auto recycle it looks for wrecks and cuts them up where they lie, more slowly than a Reclaimer. At the helm you guide its torch yourself, and that is faster.",
+      "开启“自动化”中的“自动回收”后，它会寻找残骸并就地切割，速度比 Packrat 回收型 慢。接管驾驶时你可以亲自操控切割炬，这样更快。"
+    ],
+    [
+      "It flies by itself: no captain to hire, no wages, no lives at risk.",
+      "它自主飞行：无需雇舰长，无需发薪，也没有人员风险。"
+    ],
+    [
+      "Broad shoulders and a heavy bow give this cruiser its outline. Solace designed it to hunt other destroyers.",
+      "宽阔的肩部和沉重的舰首勾勒出这艘巡洋舰的轮廓。它是慰藉专为猎杀其他驱逐舰而设计的。"
+    ],
+    [
+      "Launches heavy missiles",
+      "发射重型导弹"
+    ],
+    [
+      "Its launchers fire heavy missiles by themselves. They fly slowly, but one hit breaks armour.",
+      "它的发射器会自行发射重型导弹。导弹飞得慢，但一击即可击碎装甲。"
+    ],
+    [
+      "Picks its fights",
+      "掌握交战主动权"
+    ],
+    [
+      "It is faster than most human ships of its class and reaches {boost} m/s on the afterburner. It can choose when a fight starts, and leave when it goes badly.",
+      "它比大多数同级的人类舰船快，开启加力可达 {boost} m/s。何时开打由它决定，形势不妙也能抽身离开。"
+    ],
+    [
+      "Rows of armoured blocks and a long railgun mark this versatile escort. It keeps pace with freighters and holds a place in the battle line.",
+      "成排的装甲块和一门长磁轨炮是这艘多用途护航舰的标志。它能跟上货船的步伐，也能在战列中占据一席。"
+    ],
+    [
+      "Hunts fighters",
+      "猎杀战斗机"
+    ],
+    [
+      "It turns {turn} degrees a second and stays behind almost any fighter. Get on the enemy's tail and stay there.",
+      "它每秒转向 {turn} 度，几乎能咬住任何战斗机的尾巴。绕到敌人身后，然后死死咬住。"
+    ],
+    [
+      "Gets away",
+      "脱身能手"
+    ],
+    [
+      "It is faster than most human ships of its class and reaches {boost} m/s on the afterburner. When someone attacks, run for the nearest station.",
+      "它比大多数同级的人类舰船快，开启加力可达 {boost} m/s。一旦遇袭，就直奔最近的空间站。"
+    ],
+    [
+      "A long pointed bow hides the railgun of this fast corvette. Only its lighter sister, the Dawnlance, outruns it in Helion service.",
+      "尖长的舰首藏着这艘快速轻护舰的磁轨炮。在赫利昂现役中，只有更轻的姊妹舰 Dawnlance 比它快。"
+    ],
+    [
+      "When a shipment cannot wait for the next convoy, the Dawnshield sails alone. This armed freighter carries about two thirds of a Caravan's load.",
+      "当一批货物等不及下一支船队时，Dawnshield 便独自启航。这艘武装货船的载货量约为 Caravan 的三分之二。"
+    ],
+    [
+      "This broad support frigate gives up some of its big guns for more light turrets. Helion gives it the strongest shield in its frigate fleet.",
+      "这艘宽体支援护卫舰舍弃了部分重炮，换来更多轻型炮塔。赫利昂为它配备了本国护卫舰队中最强的护盾。"
+    ],
+    [
+      "The Sunstreak can turn with the frigates it accompanies. It is the fastest destroyer there is, and it pays for that with thin armour.",
+      "Sunstreak 能跟上所护航护卫舰的转向。它是现有最快的驱逐舰，代价是装甲单薄。"
+    ],
+    [
+      "Six holds open through a dozen loading doors. Helion's slowest freighter carries considerably more than a Caravan in one trip.",
+      "六个货舱共有十二扇装卸门。赫利昂最慢的货船一趟运载的货物远多于 Caravan。"
+    ],
+    [
+      "A rugged salvage frame carries the clan's boarding parties and their cargo. It is the best armed small transport you can buy.",
+      "坚固的打捞船骨架里搭载着氏族的登舰队和他们的货物。它是你能买到的武装最好的小型运输船。"
+    ],
+    [
+      "It needs a crew of {least}.",
+      "它需要 {least} 名船员。"
+    ],
+    [
+      "Stepped belts of armour give this battleship its bulk. Ten engines span the stern to move all that weight.",
+      "阶梯状的装甲带赋予这艘战列舰庞大的身躯。十台引擎横贯舰尾，推动着这份重量。"
+    ],
+    [
+      "Launches torpedoes and missiles",
+      "发射鱼雷和导弹"
+    ],
+    [
+      "Its launchers fire torpedoes and guided missiles by themselves. The torpedoes are for big ships, the missiles for whatever comes nearer.",
+      "它的发射器会自行发射鱼雷和制导导弹。鱼雷用于大型飞船，导弹用于靠得更近的目标。"
+    ],
+    [
+      "Two long railguns lie between the booms of this patrol frigate. Long patrols can keep it away from port for months.",
+      "这艘巡逻护卫舰的两根悬臂之间装有两门长磁轨炮。长时间巡逻可让它数月不回港。"
+    ],
+    [
+      "A sealed case hangs where the mining equipment used to be. This fast, crewless drone carries small parcels between stations.",
+      "原先安放采矿设备的位置挂着一只密封箱。这架快速的无人机在空间站之间运送小包裹。"
+    ],
+    [
+      "Trades small loads by itself",
+      "小额自动贸易"
+    ],
+    [
+      "Give it Automation, Auto trade: it looks for loads of up to {container} m³ and keeps going between the stations without your help.",
+      "给它下达“自动化”的“自动交易”指令：它会寻找最多 {container} m³ 的货物，无需你插手，不停往返于空间站之间。"
+    ],
+    [
+      "This repair drone carries hull panels and spare parts to damaged ships. It stops its work when hostiles approach.",
+      "这架维修无人机把船体面板和备件送到受损飞船处。敌人靠近时，它会停止工作。"
+    ],
+    [
+      "Repairs use up hull panels and spacecraft parts from its hold. When it runs out, it flies to buy more, at your expense.",
+      "维修会消耗货舱中的船体面板和航天器部件。用完后，它会飞去购买，费用由你承担。"
+    ],
+    [
+      "Shields come back by themselves, so it does not repair them. A part that is shot off completely has to be replaced at a station.",
+      "护盾会自行恢复，因此它不维修护盾。被完全打掉的部件必须在空间站更换。"
+    ],
+    [
+      "It keeps 20 km away from enemies and stops working while they are near.",
+      "它与敌人保持 20 km 的距离，敌人在附近时停止工作。"
+    ],
+    [
+      "Repairs ships in space",
+      "在太空中维修飞船"
+    ],
+    [
+      "Select it on the map, right-click a damaged ship of yours and choose Repair it: it flies there, through gates too, and welds hull and armour. With Automation, Auto repair it looks after your ships in its sector by itself. It is slower than a Phantan, but it costs very little.",
+      "在地图上选中它，右键点击你受损的飞船并选择“维修”：它会飞过去，即使要穿越星门，然后焊补船体和装甲。开启“自动化”中的“自动维修”后，它会自行照看所在星区内你的飞船。它比 Phantan 慢，但花费很少。"
+    ],
+    [
+      "Keeps a fleet in repair",
+      "维护舰队"
+    ],
+    [
+      "Let it join a fleet in the role Repair the fleet. It flies with the others and mends the worst damage first. When armed enemies come near, it waits behind the fleet, out of their reach.",
+      "让它以“维修舰队”的角色加入舰队。它随其他飞船一同飞行，优先修补损伤最重的部位。当武装敌人靠近时，它会退到舰队后方，避开敌人的射程。"
+    ],
+    [
+      "It has no weapons and stays behind the ship it serves.",
+      "它没有武器，始终待在所服务飞船的后方。"
+    ],
+    [
+      "Refills missiles in space",
+      "在太空中补充导弹"
+    ],
+    [
+      "Select it, right-click a ship of yours and choose resupply: it flies with that ship and refills missiles, torpedoes and flares for the whole fleet. It carries up to {supplymissiles} missiles and {supplytorpedoes} torpedoes, and buys more when it is empty.",
+      "选中它，右键点击你的一艘飞船并选择“为其舰队补给”：它会跟随那艘船，为整支舰队补充导弹、鱼雷和干扰弹。它最多携带 {supplymissiles} 枚导弹和 {supplytorpedoes} 枚鱼雷，用完后会自行购买。"
+    ],
+    [
+      "The Bloomhaven is the fastest of Meridian's battleships. Its light hull depends on a strong shield.",
+      "Bloomhaven 是子午线战列舰中最快的。它轻薄的舰体依靠强大的护盾。"
+    ],
+    [
+      "Seven cargo bays line each side of the Evergrove. This shielded freighter carries about as much as a Mule with a smaller minimum crew.",
+      "Evergrove 两侧各排列着七个货舱。这艘带护盾的货船载货量与 Mule 相当，所需船员却更少。"
+    ],
+    [
+      "Meridian fitted its heaviest fighter with one of the strongest shields a fighter can carry. Behind it the hull is surprisingly light.",
+      "子午线为其最重的战斗机装上了战斗机所能携带的最强护盾之一。护盾之下的机体却轻得出人意料。"
+    ],
+    [
+      "A kilometre of layered armour surrounds the open bay in its bow. It is the slowest human warship of all, built to arrive and to stay.",
+      "长达一公里的层叠装甲环绕着舰首敞开的大舱。它是所有人类战舰中最慢的，使命就是抵达，然后坚守不退。"
+    ],
+    [
+      "A gantry spans the former container deck. Two articulated cranes assemble station frames and lift modules into place.",
+      "龙门架横跨昔日的货箱甲板。两台关节式吊车组装空间站框架，并把模块吊装到位。"
+    ],
+    [
+      "Two unequal hulls grow together in this dreadnought. Torpedoes, heavy missiles and the largest turrets there are make it a nightmare for other capital ships.",
+      "这艘无畏舰由两个大小不一的舰体合而为一。鱼雷、重型导弹和现有最大的炮塔使它成为其他主力舰的噩梦。"
+    ],
+    [
+      "Tows ships",
+      "牵引飞船"
+    ],
+    [
+      "Right-click a ship of yours, or a disabled one, and choose Tow it: to the nearest repair dock, or to your own ship. When you fly the tug yourself, target the ship within 3 km and press {key:TowToggle}. It pulls up to {tow} t. Frigates, large transports and anything bigger are too heavy.",
+      "右键点击你的某艘飞船或一艘瘫痪的飞船，选择“牵引它”：可拖往最近的维修船坞，或拖到你自己的飞船处。当你亲自驾驶拖船时，在 3 km 内锁定目标船只并按 {key:TowToggle}。它最多可拖 {tow} t。护卫舰、大型运输船以及更大的舰船都太重，无法牵引。"
+    ],
+    [
+      "Brings in wrecks",
+      "拖回残骸"
+    ],
+    [
+      "With Automation, Auto recycle it looks for wrecks and tows them to a processor. A station of another faction pays you for the wreck, your own keeps the materials. It takes wrecks of up to {tow} t.",
+      "开启“自动化”中的“自动回收”后，它会寻找残骸并拖往处理厂。其他势力的空间站会为残骸付钱给你，你自己的空间站则把材料留下。它最多可拖走 {tow} t 的残骸。"
+    ],
+    [
+      "Sends out mining drones",
+      "派出采矿无人机"
+    ],
+    [
+      "Its {drones} drones cut the rock and bring the ore back to its hold of {solid} m³. With Automation, Auto mining it does so by itself. You can also take over any drone and fly it.",
+      "它的 {drones} 架无人机切割岩石，并把矿石带回容量 {solid} m³ 的货舱。开启“自动化”中的“自动采矿”后，它会自行作业。你也可以接管任意一架无人机亲自驾驶。"
+    ],
+    [
+      "Cutting burns energy cells from its hold, so always keep some aboard.",
+      "切割会消耗货舱中的能量电池，因此务必随船携带一些。"
+    ],
+    [
+      "With Automation, Auto recycle it looks for wrecks and cuts them up. The wreck of a drone, a fighter or a small transport goes into its open hold, a larger one is taken apart where it lies. Several of them can work on one wreck.",
+      "开启“自动化”中的“自动回收”后，它会寻找残骸并切割。无人机、战斗机或小型运输船的残骸会收进它的开放式货舱，更大的残骸则就地拆解。多艘回收船可以同时处理同一具残骸。"
+    ],
+    [
+      "The whole bow is a throat lined with six rings of teeth. The Gullet draws a wreck in, and a minute later only scrap is left of it.",
+      "Gullet 的整个舰首就是一张布满六圈利齿的巨口。残骸被吸入后，只需一分钟便化为废铁。"
+    ],
+    [
+      "Only a quarter of the materials reaches its hold, and what it grinds up teaches you no blueprint. When the materials matter, send a Reclaimer.",
+      "只能回收四分之一的材料，也无法通过粉碎获得蓝图。若要尽可能多地回收材料，请派出 Packrat 回收型。"
+    ],
+    [
+      "Large transports, frigates and anything bigger do not fit into its throat. It burns no energy cells.",
+      "无法处理大型运输船、护卫舰及更大型舰船的残骸。作业无需消耗能量电池。"
+    ],
+    [
+      "Grinds up whole wrecks",
+      "整体粉碎残骸"
+    ],
+    [
+      "With Automation, Auto grind it looks for wrecks, draws each one into its throat and grinds it up. Everything up to a corvette's size fits, and even a corvette is gone in under two minutes. At the helm, target a wreck within 2 km and press {key:Tractor}.",
+      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入轻护舰及以下舰船的残骸。粉碎一艘轻护舰的残骸用时不到两分钟。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
+    ],
+    [
+      "Takes dead void beasts too",
+      "可处理虚空巨兽尸体"
+    ],
+    [
+      "It also grinds up the body of a Void Drifter. What is left are pearls, glands and tissue, worth about a quarter of what a Trade HUB pays for a whole body. On Auto grind it takes them to a Collector by itself.",
+      "粉碎虚空漂流者的尸体可获得珍珠、腺体和组织，总价值约为贸易枢纽收购完整尸体价格的四分之一。开启自动粉碎后，舰船会自行将这些货物送往收藏家处。"
+    ],
+    [
+      "The machines copied a human wreck grinder and put a furnace behind its teeth. It is slower and weaker than even the Ripgut, but it turns the dead of both sides into new drones.",
+      "机械部队仿照人类的残骸粉碎船，在利齿后方加装了熔炉。它比 Ripgut 更慢、更脆弱，却能将交战双方的残骸化为制造新无人机的原料。"
+    ],
+    [
+      "Less than a fifth of the wreck's worth comes out as alloy and cells, and it teaches you no blueprint. When you want the parts themselves, send a Reclaimer.",
+      "熔炼所得的合金与电池价值不足残骸原值的五分之一，也无法借此获得蓝图。若想回收零件，请派出 Packrat 回收型。"
+    ],
+    [
+      "Melts whole wrecks into alloy",
+      "整艘残骸熔成合金"
+    ],
+    [
+      "With Automation, Auto grind it looks for wrecks, draws each one into its throat and melts it down. Everything up to a corvette's size fits, and dead void beasts too. What comes aboard is structural alloy and energy cells, whatever the wreck was made of. At the helm, target a wreck within 2 km and press {key:Tractor}.",
+      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入轻护舰及以下舰船的残骸。它还能熔炼虚空巨兽的尸体。无论残骸由何种材料构成，熔炼后装入货舱的都是结构合金和能量电池。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
+    ],
+    [
+      "The clans built their own Gullet from stolen drawings and salvaged plate. It is slower and weaker than the original, and just as hungry.",
+      "氏族用偷来的图纸和回收的装甲板仿制了 Gullet。它速度更慢，防护更弱，胃口却一点也不小。"
+    ],
+    [
+      "With Automation, Auto grind it looks for wrecks, draws each one into its throat and grinds it up. Everything up to a corvette's size fits, and a corvette takes it less than three minutes. At the helm, target a wreck within 2 km and press {key:Tractor}.",
+      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入轻护舰及以下舰船的残骸。粉碎一艘轻护舰的残骸用时不到三分钟。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
+    ],
+    [
+      "A shipyard lends it to pilots who have lost everything. It has no crew berths and takes no orders on the map.",
+      "造船厂会把它借给失去一切的飞行员。它没有船员铺位，也不接受地图指令。"
+    ],
+    [
+      "Mines ore by hand",
+      "手动开采矿石"
+    ],
+    [
+      "Take the helm, fly close to a rock and cut it with the laser. It brings half of what other miners get out of a rock, and it does not work without you.",
+      "接管驾驶，飞近岩石，用激光切割。它从一块岩石中采得的量只有其他采矿船的一半，而且没有你就无法工作。"
+    ],
+    [
+      "A welding crane on its back turns this long freighter into a mobile workshop. No other ship puts hull and armour right as fast.",
+      "背上的焊接吊臂把这艘长型货船变成了移动工场。没有哪艘船能像它这样快地修复船体和装甲。"
+    ],
+    [
+      "It repairs only with a captain aboard, and never while you fly it yourself.",
+      "只有舰长在船上时它才会维修，而你亲自驾驶时绝不会。"
+    ],
+    [
+      "Select it on the map, right-click a damaged ship of yours and choose Repair it: it flies there, through gates too, and welds hull and armour. With Automation, Auto repair it looks after your ships in its sector by itself. No other ship repairs faster.",
+      "在地图上选中它，右键点击你受损的飞船并选择“维修”：它会飞过去，即使要穿越星门，然后焊补船体和装甲。开启“自动化”中的“自动维修”后，它会自行照看所在星区内你的飞船。没有哪艘船修得比它更快。"
+    ],
+    [
+      "A cannon turret and point-defence lasers keep missiles and single fighters away. It is no warship: do not send it to attack.",
+      "加农炮塔和点防御激光能挡住导弹和落单的战斗机。它不是战舰：不要派它去进攻。"
+    ],
+    [
+      "The white and blue rescue tug pulls damaged ships clear with a grapple under its bow, and welds them on the spot. It is the ship to have when a fight went badly.",
+      "这艘白蓝相间的救援拖船用舰首下方的抓钩把受损飞船拖出险境，并就地焊补。战斗失利时，它正是你需要的船。"
+    ],
+    [
+      "It repairs and takes orders only with a captain aboard, and never while you fly it yourself. Towing works at your own helm too.",
+      "只有舰长在船上时，它才会维修和接受命令，而你亲自驾驶时则绝不会。即使你自己掌舵，也能进行牵引。"
+    ],
+    [
+      "Select it on the map, right-click a damaged ship of yours and choose Repair it: it flies there, through gates too, and welds hull and armour. With Automation, Auto repair it looks after your ships in its sector by itself. It works faster than a repair drone, but slower than a Phantan.",
+      "在地图上选中它，右键点击你受损的飞船并选择“维修”：它会飞过去，即使要穿越星门，然后焊补船体和装甲。开启“自动化”中的“自动维修”后，它会自行照看所在星区内你的飞船。它比维修无人机快，但比 Phantan 慢。"
+    ],
+    [
+      "Takes crews aboard",
+      "接收船员"
+    ],
+    [
+      "It has berths for {crew} people, more than it needs itself. When you lose a corvette or a larger ship, some of the crew may get away in escape pods. Select the pod on the map, right-click the tug and choose Crew transfer: as many come aboard as there are free berths.",
+      "它有可容纳 {crew} 人的铺位，超过自身所需。当你失去一艘轻护舰或更大的飞船时，部分船员可能乘逃生舱脱险。在地图上选中逃生舱，右键点击拖船并选择“船员转运”：有多少空铺位，就接上多少人。"
+    ],
+    [
+      "Two armoured outriggers carry the engines of the Redwake. It is the largest hull the clans' yards still turn out.",
+      "两个装甲外伸架承载着 Redwake 的引擎。它是氏族船厂至今仍在建造的最大舰船。"
+    ],
+    [
+      "It needs at least {least} people aboard to work.",
+      "船上至少需要 {least} 人才能工作。"
+    ],
+    [
+      "One of a kind",
+      "举世无双"
+    ],
+    [
+      "There is only one Dreadwake. No shipyard builds it, and no blueprint of it exists. The only way to own it is to leave it adrift in battle and board it. Once it is destroyed, it is gone for good.",
+      "Dreadwake 只有一艘。没有造船厂建造它，也不存在它的蓝图。拥有它的唯一办法，是在战斗中使其瘫痪漂流后登舰夺取。一旦被摧毁，就永远消失了。"
+    ],
+    [
+      "This long, low frigate is one of the fastest of its class. It slips through a screen of escorts before heavier ships can turn.",
+      "这艘又长又低的护卫舰是同级中最快的之一。在更重的舰船来得及转向之前，它便已穿过护卫屏障。"
+    ],
+    [
+      "Freelance pilots favour this twin-engine fighter for long contracts. It is lighter and nimbler than most heavy fighters, and easy to patch up between jobs.",
+      "自由飞行员喜欢用这种双引擎战斗机接长期合同。它比大多数重型战斗机更轻巧灵活，任务间隙也容易修补。"
+    ],
+    [
+      "No shipyard sells it. Very rarely a badly damaged one is left adrift instead of blowing up: go there, take it, and it flies for you. Once you have learnt its blueprint, your own shipyard can build it too.",
+      "没有造船厂出售它。极少数情况下，重创的舰体不会爆炸，而是漂流在太空中：前往那里接管它，它便为你所用。一旦掌握它的蓝图，你自己的造船厂也能建造。"
+    ],
+    [
+      "Eight engines struggle with the weight of this destroyer's bronze plates. Even among the clans' destroyers its guns are feared.",
+      "八台引擎吃力地推动着这艘驱逐舰沉重的青铜色装甲板。即便在氏族驱逐舰中，它的火炮也令人畏惧。"
+    ],
+    [
+      "Burns what lies before its bow",
+      "烧毁舰首前方的一切"
+    ],
+    [
+      "Plasma guns built into the hull: {bow}. Most of its firepower points straight ahead. When you meet one, stay beside it or behind it.",
+      "舰体内置等离子炮：{bow}。它的大部分火力指向正前方。遇到它时，请停留在其侧面或后方。"
+    ],
+    [
+      "Comes only through strong rifts",
+      "只从强裂隙中出现"
+    ],
+    [
+      "Frigates come through rifts of level 4 and above, one at a time and with a swarm around them. A Rift Nest hatches them too.",
+      "护卫舰从 4 级及以上的裂隙出现，一次一艘，周围伴有虫群。“裂隙巢穴”也会孵化它们。"
+    ],
+    [
+      "What its weapons do",
+      "武器性能"
+    ],
+    [
+      "Its fire does {vsshield} damage a second to a shield and {vsarmour} to armour. Do not stay near it once your shield is gone.",
+      "它的火力每秒对护盾造成 {vsshield} 点伤害，对装甲造成 {vsarmour} 点。护盾一旦没了，就别在它附近逗留。"
+    ],
+    [
+      "How to fight it",
+      "如何对付它"
+    ],
+    [
+      "Its shield is weak, its shell is thick: bring weapons that are good against armour. Its beams reach {range} km, so do not go in alone.",
+      "它护盾薄弱，甲壳厚实：带上对装甲有效的武器。它的光束可达 {range} km，不要单独上前。"
+    ],
+    [
+      "Shell and body stop {plate} damage, the shield only {shield}. Weapons that do more to armour pay off here.",
+      "甲壳和躯体可承受 {plate} 点伤害，护盾只有 {shield} 点。对付它，对装甲伤害高的武器更划算。"
+    ],
+    [
+      "Its wreck is worth something",
+      "它的残骸有价值"
+    ],
+    [
+      "The wreck is too large to tow, but a Reclaimer can take it apart for materials where it lies.",
+      "残骸太大，无法拖走，但 Packrat 回收型 可以就地将其拆解成材料。"
+    ],
+    [
+      "Can be captured, very rarely",
+      "可被俘获，但极为罕见"
+    ],
+    [
+      "Once in a long while a badly wounded one is left adrift. Take it, and it flies for you without a captain or a crew. No shipyard sells it.",
+      "隔很久才会有一只身受重伤，漂流在太空中。接管它，它就会为你飞行，不需要舰长，也不需要船员。没有造船厂出售它。"
+    ],
+    [
+      "Thick plates pile up in a hump behind the blunt beak. No other Brood fighter is quite as slow.",
+      "厚重的甲片在钝喙之后堆成驼峰。没有哪种虫群战斗机比它更慢。"
+    ],
+    [
+      "Comes with the larger swarms",
+      "随较大的虫群出现"
+    ],
+    [
+      "It flies with the swarms that rifts of level 3 and above let through. A Rift Nest hatches it too.",
+      "它随 3 级及以上裂隙放出的虫群飞行。“裂隙巢穴”也会孵化它。"
+    ],
+    [
+      "It has almost no shield, and alone it does not last long. The danger is their number: stay near ships with point-defence turrets, and do not chase one into the swarm.",
+      "它几乎没有护盾，单独一架撑不了多久。危险在于数量：待在配有点防御炮塔的飞船附近，不要追着一架闯进虫群。"
+    ],
+    [
+      "A tug can tow its wreck to a processor, and a Reclaimer can take it apart for materials, like the wreck of any other ship.",
+      "和其他飞船的残骸一样，拖船可以把它拖往处理厂，Packrat 回收型 也能将其拆解成材料。"
+    ],
+    [
+      "Leads the swarm",
+      "率领虫群"
+    ],
+    [
+      "A rift of level 1 or 2 may bring one corvette, from level 3 on there is always at least one. A Rift Nest hatches it too.",
+      "1 级或 2 级裂隙可能带来一艘轻护舰，从 3 级起则必定至少有一艘。“裂隙巢穴”也会孵化它。"
+    ],
+    [
+      "Comes through the great rift",
+      "穿过巨型裂隙而来"
+    ],
+    [
+      "Only the great rift of level 6 brings a capital ship, and a Rift Nest with it. You are warned 20 minutes before it opens. A Nest that stands can hatch another.",
+      "只有 6 级巨型裂隙会带来主力舰，同时带来一个“裂隙巢穴”。它开启前 20 分钟你会收到警告。只要巢穴尚存，就可能再孵化一艘。"
+    ],
+    [
+      "Comes through rifts, in numbers",
+      "成群穿过裂隙而来"
+    ],
+    [
+      "A small rift can open anywhere and lets one to three of these fighters through. Every larger rift brings a swarm of them.",
+      "小型裂隙可以在任何地方开启，放出一到三架这种战斗机。更大的裂隙则会带来一整群。"
+    ],
+    [
+      "Comes only through the strongest rifts",
+      "只从最强的裂隙中出现"
+    ],
+    [
+      "Every rift of level 5 brings one destroyer, with a swarm around it. A Rift Nest can hatch one too.",
+      "每个 5 级裂隙都会带来一艘驱逐舰，周围伴有虫群。“裂隙巢穴”也可能孵化一艘。"
+    ],
+    [
+      "Its slender hull and narrow bow give this assault frigate the profile of a dagger. It keeps firing long after its thin shield is gone.",
+      "纤细的舰体和狭窄的舰首让这艘突击护卫舰像一柄匕首。薄弱的护盾耗尽后，它仍能长时间开火。"
+    ],
+    [
+      "Some rifts of level 5 bring a battleship, about three in ten. A Rift Nest can hatch one too.",
+      "大约三成的 5 级裂隙会带来一艘战列舰。“裂隙巢穴”也可能孵化一艘。"
+    ],
+    [
+      "A single tower above and a spike below break the line of this battleship's slender hull. No other Brood battleship carries as many light beams.",
+      "上方一座孤塔、下方一根尖刺，打破了这艘战列舰修长的舰体线条。没有哪艘虫群战列舰携带如此多的轻型光束武器。"
+    ],
+    [
+      "Two launch lanes run from the open hangar of this flagship to its bow. In your fleet it fights with its guns alone, and it has room for thousands of people.",
+      "这艘旗舰的敞开式机库有两条起飞通道直通舰首。在舰队中，它只凭火炮作战，可容纳数千人。"
+    ],
+    [
+      "Launches hunter missiles",
+      "发射猎手导弹"
+    ],
+    [
+      "Its launchers fire hunter missiles by themselves. They are light, fast and hard to shake off, made against fighters.",
+      "它的发射器会自行发射猎手导弹。这种导弹轻巧、迅速且难以甩脱，专为对付战斗机而设计。"
+    ],
+    [
+      "White armour wraps this compact transport. Traders book it for small consignments of medicine and bullion on dangerous routes.",
+      "白色装甲包裹着这艘紧凑的运输船。商人在危险航线上托运小批药品和金锭时会预订它。"
+    ],
+    [
+      "The wide canopy gives the pilot a sweeping view. A strong shield and solid armour make the Tempest a good ship to survive in.",
+      "宽大的座舱盖让飞行员视野开阔。强力的护盾和坚实的装甲，让 Tempest 的飞行员更容易活着回来。"
+    ],
+    [
+      "Rows of cells along its sides often carry energy for the great powers. Independent haulers can fill them with any other container freight.",
+      "两侧成排的舱格常为各大势力运送能源。独立货运商也可以用它装任何其他集装货物。"
+    ],
+    [
+      "The Trident takes its name from the three points of its bow. Two railguns and a rack of torpedoes make it a hunter of large ships.",
+      "Trident 得名于舰首的三个尖端。两门磁轨炮和一组鱼雷让它成为大型飞船的猎手。"
+    ],
+    [
+      "A deep flight deck splits the bow of this assault carrier in two. In your fleet it fights with its own guns, and it is the lightest and cheapest flagship of the human yards.",
+      "这艘突击航母的舰首被一条深深的飞行甲板一分为二。在舰队中它凭自身火炮作战，是人类造船厂最轻、最便宜的旗舰。"
+    ],
+    [
+      "The Union built the Vanguard to combine battleship firepower with cruiser speed. Two of the largest railguns lie along its bow.",
+      "联盟建造 Vanguard，是为了把战列舰的火力与巡洋舰的速度结合起来。舰首沿线架着两门最大的磁轨炮。"
+    ],
+    [
+      "Four armoured pods hang from the spine of this container barge. It carries more than a Mule and takes longer to deliver it.",
+      "四个装甲吊舱挂在这艘集装箱驳船的船脊上。它比 Mule 载货多，但运送耗时更久。"
+    ],
+    [
+      "Varda gave its siege battleship lighter armour and extraordinary firepower. No other human battleship deals as much damage.",
+      "瓦尔达为其攻城战列舰配备了较轻的装甲和非凡的火力。没有其他人类战列舰能造成这么多伤害。"
+    ],
+    [
+      "When a system changes hands, the Garrison brings in the new troops. Its decks have room for their supplies as well.",
+      "当星系易主时，Garrison 运来新的部队。它的甲板也有空间装载他们的补给。"
+    ],
+    [
+      "Varda built the Ironhammer to shield the rest of the line. It is the toughest and slowest destroyer of the Dominion.",
+      "瓦尔达建造 Ironhammer 是为了掩护战列中的其他舰只。它是全瓦尔达最坚韧、也最慢的驱逐舰。"
+    ],
+    [
+      "This freighter carries a warship's share of light turrets along its heavy flanks. It takes slightly less than a Caravan and is slower.",
+      "这艘货船沉重的两侧装有堪比战舰数量的轻型炮塔。它的载货量略少于 Caravan，速度也更慢。"
+    ],
+    [
+      "Four crane arms span the gap between its hulls. Varda relies on this well-armed builder to raise stations in contested sectors.",
+      "四条吊臂横跨两个船体之间的空隙。瓦尔达依靠这艘武装精良的建造船，在争夺激烈的星区建起空间站。"
+    ],
+    [
+      "Two long booms carry the engines clear of the Reaver's hull. This heavy fighter delivers more firepower than the smaller Vindicator.",
+      "两根长悬臂把引擎撑离 Reaver 的机体。这架重型战斗机的火力强于较小的 Vindicator。"
+    ],
+    [
+      "A peaceful wanderer",
+      "温和的漫游者"
+    ],
+    [
+      "Herds of Void Drifters swim through quiet sectors. They never attack. When one is shot at, it flees.",
+      "成群的 虚空漂流者 在宁静的星区游弋。它们从不攻击。遭到射击时，它会逃走。"
+    ],
+    [
+      "Trade hubs pay for its body",
+      "贸易枢纽收购它的躯体"
+    ],
+    [
+      "A dead one stays in one piece: tow it to a Trade HUB. The rarer the animal, the more the hub pays. If the body is shot to pieces, only a crate of tissue is left.",
+      "它死后躯体会保持完整：把它拖到贸易枢纽。个体越稀有，枢纽出价越高。如果躯体被打得粉碎，就只剩一箱组织。"
+    ],
+    [
+      "Shell and body stop {plate} damage, and it has no shield. Weapons that do more to armour pay off here.",
+      "甲壳和躯体可承受 {plate} 点伤害，而且它没有护盾。对付它，对装甲伤害高的武器更划算。"
+    ],
+    [
+      "The mother of the pack",
+      "兽群之母"
+    ],
+    [
+      "Matriarchs are rare. With a male of any Voidkin kind she brings young into the world, and they set out at once to attack another sector. In a galaxy with the Voidkin Migration she leads whole swarms.",
+      "主母十分罕见。只要有任一种类的虚空族雄体，她就能产下幼崽，幼崽随即出发攻击另一个星区。在开启“虚空族迁徙”的银河中，她会率领庞大的兽群。"
+    ],
+    [
+      "It has no shield, and its green fire reaches only {range} km. Shoot from further away and keep your distance. Rarer animals are larger and tougher, and their fire reaches further.",
+      "它没有护盾，绿色火焰的射程只有 {range} km。从更远处射击并保持距离。越稀有的个体体型越大、越坚韧，火焰射程也越远。"
+    ],
+    [
+      "Leaves valuable crates",
+      "留下珍贵的货箱"
+    ],
+    [
+      "When it dies it leaves crates of organic goods. The rarer the animal, the better the crates.",
+      "它死后会留下装有有机货物的货箱。个体越稀有，货箱里的东西越好。"
+    ],
+    [
+      "Hunts in packs",
+      "成群猎食"
+    ],
+    [
+      "It is born in sectors nobody owns, and it attacks every ship that is not Voidkin. In a galaxy with the Voidkin Migration they come in swarms and attack stations too.",
+      "它诞生于无主星区，会攻击一切非虚空族的飞船。在开启“虚空族迁徙”的银河中，它们成群结队，连空间站也不放过。"
+    ],
+    [
+      "This heavyweight of the Red Meridian fleet looks like a flying strongroom. Pilots trade a quick turn for staying power.",
+      "赤子午线舰队的这架重量级战机，看起来像一座会飞的金库。飞行员牺牲了转向速度，换来持久作战的能力。"
+    ],
+    [
+      "     ... and {0} more",
+      "     ……另有 {0} 项"
+    ],
+    [
+      "Auto-disconnect after 3 min",
+      "3 分钟后自动断开"
+    ],
+    [
+      "BRAIN",
+      "大脑"
+    ],
+    [
+      "Disconnect",
+      "断开连接"
+    ],
+    [
+      "Disconnect a Helper or Companion if its AI program sends no signal for 3 minutes. You can stay silent. The program must be running to answer.",
+      "如果助手或同伴的 AI 程序连续 3 分钟未发送信号，系统会自动断开连接。你可以保持沉默，但程序必须运行才能回应。"
+    ],
+    [
+      "Disconnect this AI and keep the companion on your crew. You can invite it back later.",
+      "断开此 AI 的连接，同伴仍会留在船员队伍中。你可以稍后再邀请它回来。"
+    ],
+    [
+      "I have framed it on your screen",
+      "我已在你的屏幕上框出目标"
+    ],
+    [
+      "Install or update the game tools for Claude chats. If you have an older extension, click Add to Claude app again. Version 1.4.0 and later send a signal to keep the connection open. On the Code tab, a new session only needs the invitation.",
+      "安装或更新 Claude 对话所需的游戏工具。如果使用的是旧版扩展，请再次点击“添加到 Claude 应用”。从 1.4.0 版起，扩展会发送信号以保持连接。在 Code 选项卡中，新会话只需收到邀请即可连接。"
+    ],
+    [
+      "Looking at your screen...",
+      "正在查看你的屏幕……"
+    ],
+    [
+      "Ships queue to land: build another Fighter Dock",
+      "舰船正排队降落，请增建战斗机停泊口"
+    ],
+    [
+      "The dock is paid from the station's own account and built like any module: traders bring its materials, a builder ship assembles it. It adds a hall with four pads and a connector.",
+      "战斗机停泊口包含一座机库、四个停机位和一个对接口。费用从空间站账户扣除。与其他模块一样，材料由商船运送，组装由建造船负责。"
+    ],
+    [
+      "This place is kept for a deposit ({0}): found the Outpost away from it",
+      "此处为矿藏（{0}）预留，请在远离矿藏的位置建立前哨站"
+    ],
+    [
+      "{0} big ships wait for a connector on average - click: queue one at a free connector",
+      "平均有{0}艘大型舰船等待对接。点击即可在空闲对接口安排增建战斗机停泊口。"
+    ],
+    [
+      "{0} craft wait before each hall on average - click: queue one at a free connector",
+      "每座机库前平均有{0}架飞行器等待降落。点击即可在空闲对接口安排增建战斗机停泊口。"
+    ],
+    [
+      "Offer peace",
+      "提出议和"
+    ],
+    [
+      "Peace offered",
+      "已提出议和"
+    ],
+    [
+      "Peace offer sent",
+      "已发出议和提案"
+    ],
+    [
+      "Peace offer received, Captain.",
+      "舰长，收到议和提案。"
+    ],
+    [
+      "{0} offers you peace",
+      "{0} 向你提出议和"
+    ],
+    [
+      "PEACE OFFER",
+      "议和提案"
+    ],
+    [
+      "Peace treaty with %s",
+      "与%s签订的和约"
+    ],
+    [
+      "The price of peace with %s",
+      "与%s议和的代价"
+    ],
+    [
+      "Their terms for peace",
+      "对方的议和条件"
+    ],
+    [
+      "An offer of peace",
+      "议和提案"
+    ],
+    [
+      "Peace, with nothing asked",
+      "无条件议和"
+    ],
+    [
+      "Ask for peace",
+      "请求议和"
+    ],
+    [
+      "Sign a treaty of peace",
+      "签订和约"
+    ],
+    [
+      "Ask for peace on the Diplomacy page",
+      "在外交页面请求议和"
+    ],
+    [
+      "Peace and war",
+      "战争与和平"
+    ],
+    [
+      "Broker a peace",
+      "斡旋促和"
+    ],
+    [
+      "News: %s and %s make peace.",
+      "新闻：%s与%s达成和解。"
+    ],
+    [
+      "News: %s declare war on %s.",
+      "新闻：%s向%s宣战。"
+    ],
+    [
+      "The great powers' wars, peace treaties and alliances. A war ends in a treaty: the winner keeps what it took and the loser pays reparations. Allies defend each other and strike the common enemy together.",
+      "查看各大势力之间的战争、和约与同盟。双方签订和约后，胜方保留占领的领土，败方支付赔款。盟友会相互支援，联手进攻共同的敌人。"
+    ],
+    [
+      "Military briefing: %s and %s have signed a secret pact against %s. They strike in about %d minutes.",
+      "军事简报：%s与%s已签订密约，目标是%s，预计约%d分钟后发动进攻。"
+    ],
+    [
+      "News: %s's spies uncover a secret pact - %s and %s were preparing to strike together.",
+      "新闻：%s的间谍揭露了一项密约，%s与%s正准备联手出击。"
+    ],
+    [
+      "Secret pact with the {0} against the {1} - they mean to strike in about {2} minutes.",
+      "已与{0}签订针对{1}的密约，预计约{2}分钟后发动进攻。"
+    ],
+    [
+      "A secret pact: %s and %s will strike %s together, in about %d hours. Nobody else knows. %s would pay for this.",
+      "密约情报：%s与%s将联手进攻%s，预计约%d小时后动手。此事尚无人知晓。%s愿出钱购买这条情报。"
+    ],
+    [
+      "Too big for the grinder: it swallows wrecks up to a corvette's size",
+      "残骸过大，粉碎机最多只能处理轻护舰大小的残骸"
+    ],
+    [
+      "Flies to the wrecks within its range, draws each one into its throat and grinds it up - ships up to a corvette's size, and void carcasses. It is quick and burns no energy cells, but only a quarter of what a Reclaimer would get reaches its holds. A carcass leaves void goods worth about a quarter of its price. It sells what it got by the settings below.",
+      "自动飞往作业范围内的残骸，逐一吸入巨口粉碎。可处理轻护舰及以下舰船的残骸和虚空生物尸体。作业速度快，无需消耗能量电池，但材料回收量仅为 Packrat 回收型的四分之一。处理尸体所得虚空货物的价值约为完整尸体售价的四分之一。所得货物将按下方设置出售。"
+    ],
+    [
+      "The nearest of either: ships' wrecks up to a corvette's size, and the carcasses of Void Drifters.",
+      "就近处理轻护舰及以下舰船的残骸或虚空漂流者的尸体。"
+    ],
+    [
+      "2,000 tonnes and up: medium transports and corvettes. Fewer jobs, more from each. Carcasses are not weighed.",
+      "2,000 吨及以上，包括中型运输船和轻护舰。作业次数较少，单次收益较高。尸体不受重量限制。"
+    ],
+    [
+      "Pay %s",
+      "支付%s"
+    ],
+    [
+      "Take their %s",
+      "收下对方的%s"
+    ],
+    [
+      "Hand over %s",
+      "移交%s"
+    ],
+    [
+      "Hand over the station %s",
+      "移交空间站%s"
+    ],
+    [
+      "Hand over the sector %s",
+      "割让星区%s"
+    ],
+    [
+      "Destroy %d ships of %s, for %s",
+      "摧毁%d艘隶属%s的舰船，报酬为%s"
+    ],
+    [
+      "Destroy %d ships of %s",
+      "摧毁%d艘隶属%s的舰船"
+    ],
+    [
+      "Go to war with %s",
+      "向%s宣战"
+    ],
+    [
+      "Take your warships out of their sectors within 30 minutes",
+      "在30分钟内将你的战舰撤出对方星区"
+    ],
+    [
+      "End your alliance with %s",
+      "解除与%s的同盟关系"
+    ],
+    [
+      "Sign an alliance against %s",
+      "结盟对抗%s"
+    ],
+    [
+      "Sign an alliance",
+      "缔结同盟"
+    ],
+    [
+      "No, or no answer: they will be angry, and may declare war.",
+      "拒绝或不答复会激怒对方，对方可能向你宣战。"
+    ],
+    [
+      "No, or no answer: the alliance may end.",
+      "拒绝或不答复可能导致同盟破裂。"
+    ],
+    [
+      "No, or no answer: every human power declares war on you.",
+      "拒绝或不答复将导致所有人类势力向你宣战。"
+    ],
+    [
+      "No: everything stays as it is.",
+      "拒绝后维持现状。"
+    ],
+    [
+      "Not a ship you can give away",
+      "无法移交这艘舰船"
+    ],
+    [
+      "It is busy: let it finish first",
+      "该舰正在执行任务，请等它完成任务"
+    ],
+    [
+      "%s now flies for %s.",
+      "%s现已为%s效力。"
+    ],
+    [
+      "%s now belongs to %s.",
+      "%s现已归%s所有。"
+    ],
+    [
+      "Not a sector of your faction",
+      "此星区不属于你的势力"
+    ],
+    [
+      "Your last sector",
+      "这是你最后一个星区"
+    ],
+    [
+      "News: %s hands %s over to %s.",
+      "新闻：%s将%s移交给了%s。"
+    ],
+    [
+      "News: %s buy %s from %s.",
+      "新闻：%s购得了%s，卖方为%s。"
+    ],
+    [
+      "News: %s breaks with the Rhakhar.",
+      "新闻：%s与拉卡尔决裂。"
+    ],
+    [
+      "News: the human powers declare %s the enemy of mankind. Every one of them is at war with the friend of the Rhakhar.",
+      "新闻：人类各势力一致宣布%s为人类公敌，并向这位拉卡尔之友宣战。"
+    ],
+    [
+      "They hear of your talks with the Rhakhar",
+      "他们已得知你与拉卡尔举行了会谈"
+    ],
+    [
+      "Break with the Rhakhar first",
+      "先与拉卡尔决裂"
+    ],
+    [
+      "They would refuse: your talks with the Rhakhar",
+      "对方会拒绝，因为你曾与拉卡尔会谈"
+    ],
+    [
+      "The Rhakhar sent your envoy back without a word.",
+      "拉卡尔一言不发地遣返了你的使节。"
+    ],
+    [
+      "The Rhakhar answer. That is rare.",
+      "拉卡尔罕见地作出了回应。"
+    ],
+    [
+      "You have broken with the Rhakhar.",
+      "你已与拉卡尔决裂。"
+    ],
+    [
+      "Break with the Rhakhar",
+      "与拉卡尔决裂"
+    ],
+    [
+      "Rhakhar ships pass you by and do not fire. People ask why. We ask it too, as a friend. End it.",
+      "拉卡尔的战舰与你擦肩而过，竟然一炮未发。大家都在问为什么。作为朋友，我们也想知道。别再跟他们来往了。"
+    ],
+    [
+      "The Rhakhar burn our stations and carry our people away, and you trade words with them. Break with them now, or stand with them against all of us.",
+      "拉卡尔焚毁我们的空间站，掳走我们的同胞，你却还在跟他们谈判。要么立刻与他们决裂，要么站到他们那边，与我们所有人为敌。"
+    ],
+    [
+      "Every human power has signed it. You are the enemy of mankind: no port, no mercy, no truce. Break with the Rhakhar, and then ask each of us for peace.",
+      "人类各势力均已签署宣言。你已是人类公敌。各港口将拒绝你停靠，我们绝不留情，也绝不停战。先与拉卡尔决裂，再逐一向我们求和。"
+    ],
+    [
+      "Friend of the Rhakhar",
+      "拉卡尔之友"
+    ],
+    [
+      "Every human power is at war with you. Break with the Rhakhar, then make peace with each of them.",
+      "人类各势力都在与你交战。先与拉卡尔决裂，再逐一议和。"
+    ],
+    [
+      "broke with the Rhakhar",
+      "与拉卡尔决裂"
+    ],
+    [
+      "You did not listen to them",
+      "你没有听取他们的意见"
+    ],
+    [
+      "They have two wars of their own",
+      "他们已在两线作战"
+    ],
+    [
+      "A power to reckon with",
+      "不容小觑的势力"
+    ],
+    [
+      "News: %s and %s sign an alliance.",
+      "新闻：%s与%s结成同盟。"
+    ],
+    [
+      "You serve in a fleet: its diplomacy is yours",
+      "服役期间，你的外交立场与舰队一致"
+    ],
+    [
+      "Their terms wait for your answer",
+      "对方正等你答复所提条件"
+    ],
+    [
+      "They would refuse: relation 30 needed, or a common enemy",
+      "对方会拒绝，除非关系达到30或双方有共同的敌人"
+    ],
+    [
+      "They would refuse: relation 5 needed",
+      "对方会拒绝，关系需达到5"
+    ],
+    [
+      "They would sign: a common enemy, %s. Their fleets help to defend you, and they may call on you.",
+      "对方愿意签约，共同的敌人是%s。盟军舰队将协助防守，也可能向你求援。"
+    ],
+    [
+      "They would sign. Their fleets help to defend you, and they may call on you.",
+      "对方愿意签约。盟军舰队将协助防守，也可能向你求援。"
+    ],
+    [
+      "They are weak enough to pay. Relation -12.",
+      "对方实力薄弱，会缴纳贡金。关系-12。"
+    ],
+    [
+      "They would refuse: relation 20 needed",
+      "对方会拒绝，关系需达到20"
+    ],
+    [
+      "They hunt you again, and the human powers take note.",
+      "他们将恢复对你的追杀，人类各势力也会注意到这一变化。"
+    ],
+    [
+      "Your ally calls",
+      "盟友请求支援"
+    ],
+    [
+      "The Hegemony names its price",
+      "拉卡尔霸权开出了条件"
+    ],
+    [
+      "We hear of your friends",
+      "我们听说了你那些朋友的事"
+    ],
+    [
+      "The guns have only begun to speak. Ask again when you have bled.",
+      "战端才刚开启。等你们吃够了苦头，再来谈吧。"
+    ],
+    [
+      "You have grown too strong beside us. We want proof that you mean no harm: one of these, in time.",
+      "你在我们边境附近的势力已过于强大。请在期限内满足以下任一条件，以证明你对我们并无敌意。"
+    ],
+    [
+      "We have asked long enough. From this hour on our fleets speak for us.",
+      "我们已经给了你足够的时间。从现在起，让舰队替我们说话。"
+    ],
+    [
+      "%s are at war with us. You signed an alliance. Where do you stand?",
+      "%s正与我们交战。你我签过盟约，如今你站在哪一边？"
+    ],
+    [
+      "Krahh. The small one speaks. The Hegemony does not take credits. Bring us steel, or bring us blood.",
+      "哼，小家伙终于开口了。拉卡尔霸权不收信用点。要么献上钢铁，要么献上鲜血。"
+    ],
+    [
+      "Strength: %d %% of an average great power",
+      "军力相当于各大势力平均水平的%d %%"
+    ],
+    [
+      "You serve in a fleet: its wars and its peace are yours, until you leave it.",
+      "你正在舰队中服役。离队前，你将与舰队保持相同的交战与和平状态。"
+    ],
+    [
+      "Nobody declares war on one company, and peace is cheap. Your own faction opens treaties, alliances and wars.",
+      "没有势力会向一家独立公司宣战，议和的代价也很低。建立自己的势力后，你才能缔约、结盟或宣战。"
+    ],
+    [
+      "The powers write to you, but none declares war on so small a faction.",
+      "各大势力会给你来信，但还不至于向规模这么小的势力宣战。"
+    ],
+    [
+      "The powers weigh you. Those that fear you make demands, and may go to war.",
+      "各大势力正在评估你的实力。对你心存忌惮的势力可能提出外交要求，甚至向你宣战。"
+    ],
+    [
+      "Ready for war",
+      "已做好开战准备"
+    ],
+    [
+      "%d NEW",
+      "%d封新信"
+    ],
+    [
+      "%s have no fleets strong enough for %s.",
+      "%s没有实力足以驰援%s的舰队。"
+    ],
+    [
+      "Our ships are in %s already. They fight at your side.",
+      "我方战舰已在%s，正与你并肩作战。"
+    ],
+    [
+      "We lost too many ships in %s. What is left of the fleet comes home.",
+      "我们在%s损失惨重，余部正在返航。"
+    ],
+    [
+      "Our fleet did not get through to %s. It turns back.",
+      "我方舰队未能抵达%s，正在返航。"
+    ],
+    [
+      "Our work in %s is done. The fleet comes home.",
+      "我们在%s的任务已完成，舰队正在返航。"
+    ],
+    [
+      "Your works that use water and biomass run 8 % faster",
+      "使用水和生物质的工厂生产速度提高8 %"
+    ],
+    [
+      "Trade agreement, %s left: +6 %% on everything sold to them",
+      "贸易协定剩余%s，向对方出售商品的收入提高6 %%"
+    ],
+    [
+      "Mining rights in %s, %s left: +10 %% for your miners",
+      "在%s的采矿权剩余%s，你的采矿船产量提高10 %%"
+    ],
+    [
+      "They would refuse: relation %d needed",
+      "对方会拒绝，关系需达到%d"
+    ],
+    [
+      "Their fleet flies for you already",
+      "对方舰队已出动支援你"
+    ],
+    [
+      "Their nearest fleet flies there and stays for 45 minutes.",
+      "对方将派最近的舰队前往该星区，驻留45分钟。"
+    ],
+    [
+      "Up to four of their squadrons fight there beside yours. The sector stays yours to take.",
+      "对方最多派出四个中队与你并肩作战。该星区仍可由你占领。"
+    ],
+    [
+      "Bring a transport of theirs home safe. Then choose: money, or richer mining in a sector of theirs for 6 hours.",
+      "护送对方的一艘运输船安全返航。报酬二选一，可领取现金，或在对方的一个星区享受6小时采矿增产。"
+    ],
+    [
+      "Another power protects you already",
+      "你已受到其他势力的保护"
+    ],
+    [
+      "News: %s and %s make peace. %s brought them to one table.",
+      "新闻：%s与%s达成和解。促成双方谈判的是%s。"
+    ],
+    [
+      "No secret pact. They want %s next. Their strength: %d %% of an average great power.",
+      "未签订密约。下一个目标是%s。军力相当于各大势力平均水平的%d %%。"
+    ],
+    [
+      "No secret pact, and no plans of conquest. Their strength: %d %% of an average great power.",
+      "未签订密约，也没有征服计划。军力相当于各大势力平均水平的%d %%。"
+    ],
+    [
+      "Ask for a fleet",
+      "请求舰队支援"
+    ],
+    [
+      "Wrecks and carcasses",
+      "舰船残骸与虚空生物尸体"
+    ],
+    [
+      "%s ground up: %d void goods aboard",
+      "%s已粉碎，%d件虚空货物已装船"
+    ],
+    [
+      "Ships' wrecks only: it leaves the carcasses for a tug - a whole one sells at a Trade HUB for four times as much.",
+      "只处理舰船残骸，尸体留给拖船。贸易枢纽收购完整尸体的价格是粉碎所得货物价值的四倍。"
+    ],
+    [
+      "Only the carcasses of Void Drifters: it leaves the wrecks to your Reclaimers, which get four times as much out of them.",
+      "只处理虚空漂流者的尸体，将舰船残骸留给 Packrat 回收型。它从残骸中回收的材料是粉碎船的四倍。"
+    ],
+    [
+      "When the ship sells what it ground up. Its void goods go to a Collector: a dozen pieces at a time, or when there is nothing left to grind.",
+      "设置出售粉碎产物的时机。每攒够12件虚空货物，或附近已无可粉碎的目标时，舰船就会将货物送往收藏家处。"
+    ],
+    [
+      "A great power has fallen, but not its archives. I carried out what I could, and nobody asks for your standing any more.",
+      "一个大势力倒下了，档案却留了下来。我把能带的都带出来了。如今也没人再过问你的声望了。"
+    ],
+    [
+      "They keep out of every sector that saw a fight in the last 10 minutes, your own too. The longest waits.",
+      "避开过去10分钟内发生过战斗的所有星区，包括己方星区。此规则下等待时间最长。"
+    ],
+    [
+      "Fights do not hold them up: they fly through them and may be shot down.",
+      "即使沿途发生战斗也照常通行，舰船可能被击毁。"
+    ],
+    [
+      "Your own sectors stay open unless the enemy is stronger there; others open once the enemy's warships are gone. After about 3 minutes of waiting they take the least dangerous way.",
+      "己方星区仅在敌军占优时禁行，其他星区须等敌方战舰撤离后方可通行。等待约3分钟后，舰船会选择风险最低的航线。"
+    ],
+    [
+      "Traders and miners: {0}. No fight or hostile space holds any of them up.",
+      "商船和采矿船共{0}艘，均未因战斗或敌对星区受阻。"
+    ],
+    [
+      "Waiting for fights to end: {0} of {1} traders and miners  ·  {2}",
+      "正在等待战斗结束的商船和采矿船：{0}/{1} 艘  ·  {2}"
+    ],
+    [
+      "Cut off by hostile space: {0} of {1} - no rule sends them through it.",
+      "航线被敌对星区阻断：{0}/{1} 艘。无论选择哪种通行规则，舰船都不会穿越敌对星区。"
+    ],
+    [
+      "No way clear of hostile space ({0})",
+      "无法绕开敌对星区（{0}）"
+    ],
+    [
+      "No way clear of hostile space",
+      "无法绕开敌对星区"
+    ],
+    [
+      "Waiting: fighting on its way",
+      "等待通行，航线上发生战斗"
+    ],
+    [
+      "Waiting: fighting in {0}  ·  about {1} min",
+      "等待通行，{0}正在交战  ·  约{1}分钟"
+    ],
+    [
+      "The faction's rule - {0}",
+      "势力通行规则 · {0}"
+    ],
+    [
+      "As the faction's traders and miners: set on the CEO tab of the faction's page.",
+      "与所属势力的商船和采矿船采用相同规则。可在势力页面的 CEO 选项卡中设置。"
+    ],
+    [
+      "You rob for a living. Then rob %s: we pay for every ship, and our patrols look the other way. Whoever asks, this letter was never written.",
+      "你靠劫掠为生，那就去袭击%s。每击毁一艘船，我们都付钱。我们的巡逻队会睁一只眼闭一只眼。无论谁问起，这封信都不曾存在。"
+    ],
+    [
+      "Officially nobody wrote this. %s are at war with us, and you are good at what you do. Go after their ships: we pay for each of them, and our patrols do not see you.",
+      "对外，这封信从未存在过。%s正与我们交战，而你是这行的好手。去猎杀他们的舰船，每击毁一艘，我们都付钱。我们的巡逻队会当作没看见。"
+    ],
+    [
+      "The letter has run out. From now on our patrols see you again.",
+      "私掠许可证已到期。从现在起，我们的巡逻队不会再对你网开一面。"
+    ],
+    [
+      "Take the letter: 8 hours against %s",
+      "接受私掠许可，有效期8小时，目标为%s"
+    ],
+    [
+      "The letter has run out. You did your work, and we do not hunt those who did. Our markets are closed to you again.",
+      "私掠许可证已到期。你完成了委托，我们不会追捕你。不过，市场将再次对你关闭。"
+    ],
+    [
+      "Shot down for them: %d of the %d that prolong it. They paid %s",
+      "已击毁%d艘，续期需击毁%d艘。已获报酬%s"
+    ],
+    [
+      "They pay pirates at these people's cost. The truth is worth %s to them, and relation +12. Those two may learn who talked.",
+      "他们雇用海盗劫掠这一方。向受害方揭露真相可获得%s，关系+12。雇主和海盗可能查出是谁泄露了消息。"
+    ],
+    [
+      "You have another power's letter",
+      "你已持有其他势力签发的私掠许可证"
+    ],
+    [
+      "8 hours: their patrols leave you alone, their stations trade with you, and they pay for every enemy ship you shoot down. Destroy one of theirs, and it is over.",
+      "许可有效期为8小时。期间对方的巡逻队不会干涉你的行动，空间站也会与你交易。每击毁一艘敌舰，你都能获得报酬。一旦击毁签发方的舰船，许可立即失效。"
+    ],
+    [
+      "A secret deal: %s pay the %s to rob %s. Nobody else knows. %s would pay for this.",
+      "密约：%s雇用%s劫掠%s。此事尚无人知晓，%s愿出钱购买这条情报。"
+    ],
+    [
+      "A secret deal: %s pay the %s to leave them alone, and %s are robbed instead. Nobody else knows. %s would pay for this.",
+      "密约：%s向%s付钱买平安，劫掠目标因此改为%s。此事尚无人知晓，%s愿出钱购买这条情报。"
+    ],
+    [
+      "The letter is yours. %s do not see you for 8 hours.",
+      "私掠许可证已签发。接下来8小时内，%s会对你的行动网开一面。"
+    ],
+    [
+      "%d ships shot down for %s: your letter of marque will be prolonged.",
+      "你已击毁%d艘舰船，完成了%s的续期要求。私掠许可证将获延期。"
+    ],
+    [
+      "The enemy of your enemy",
+      "敌人的敌人就是朋友"
+    ],
+    [
+      "at a connector",
+      "在对接口处"
     ]
   ]
 }

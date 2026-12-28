@@ -1930,5 +1930,26 @@
     "Role": "6e7e256f61c7196579acc604",
     "Manufacturer": "047e2e5453cdc8b074dd6683",
     "Description": "f96a2e70b0684f60c30b1441"
+  },
+  "Gullet": {
+    "DisplayName": "26252db82af7691d9460c139",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "7d39f7fc0800b487dbb7b0b6",
+    "Manufacturer": "39c69c87964fe694de7ce383",
+    "Description": "f54bb1d3407021b5d3ae47b8"
+  },
+  "AxiomGrinder": {
+    "DisplayName": "f4eb72a6d9703d8072aecebc",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "76f0c41f2b4e6663ed2bfba8",
+    "Manufacturer": "9550000918e17bd208852e2e",
+    "Description": "9c5ecabad71ec8f0683a975d"
+  },
+  "Ripgut": {
+    "DisplayName": "6f46cbecf205583521c924df",
+    "ClassName": "6a41cc20222f3a2c0b31d5ad",
+    "Role": "d6d257a966dfecaba80b766f",
+    "Manufacturer": "4bacc9fbc015330fe6606707",
+    "Description": "ee61fb9483e8de3f7a339381"
   }
 }

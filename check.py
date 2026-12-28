@@ -53,12 +53,19 @@ def main():
         if not merged.get(key) or unexpected_text(merged[key],allowed):
             errors.append(('舰船文本',ship,key[:40]))
     indexed = read(root/'library-fields.json')
-    for ship,key in wiki.items():
+    for ship,entry in wiki.items():
         if ship not in indexed:
             errors.append(('新增 Wiki 舰型，请运行 library.py 核对',ship))
-        if key not in seen:
-            errors.append(('Wiki 原文尚未由汉化包复核',ship,key[:50]))
-        verify(ship,key)
+        if isinstance(entry, str):
+            verify(ship,entry)
+        else:
+            verify(ship,entry['summary'])
+            fields = [entry['summary'], *entry['notes']]
+            for use in entry['uses']:
+                fields.extend([use['title'], use['text']])
+            for key in fields:
+                if not seen.get(key):
+                    errors.append(('图鉴缺译',ship,key[:50]))
         if not ids.get(ship):
             errors.append(('缺少保险译名',ship))
     for row in classes:

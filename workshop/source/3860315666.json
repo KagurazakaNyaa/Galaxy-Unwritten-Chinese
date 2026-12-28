@@ -161,5 +161,8 @@
   "Starforged Swiftstrike": "Starforged Swiftstrike",
   "Starforged Venomwing": "Starforged Venomwing",
   "Starforged Warbringer": "Starforged Warbringer",
-  "Starforged Wreckhound": "Starforged Wreckhound"
+  "Starforged Wreckhound": "Starforged Wreckhound",
+  "[LEGACY - BUG] Starforge OreMaster Mining Laser": "[旧版故障] 星铸 采矿大师采矿激光器",
+  "[LEGACY - BUG] Starforge Strip Miner": "[旧版故障] 星铸 露天采矿器",
+  "Not functional for mining. Do not buy or fit. Replace with the standard Mining Laser. / Nicht funktionsfaehig. Nicht kaufen oder einbauen. Standard-Bergbaulaser benutzen.": "无法采矿。请勿购买或装配，请改用标准采矿激光器。"
 }
