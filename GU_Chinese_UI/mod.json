@@ -2,7 +2,7 @@
   "id": "gu.community.chinese.ui",
   "name": "Galaxy Unwritten 中文界面增强",
   "description": "修订简体中文界面、舰船图鉴、装备、任务和提示。仅在简体中文下替换译文。",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "author": "GU 中文社区",
   "format": 2,
   "game_version": "1.0.9",
