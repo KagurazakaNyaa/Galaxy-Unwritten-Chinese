@@ -128,7 +128,7 @@
     ],
     [
       "Kade-Orrin's three-headed dog: the bow splits into three blunt armoured heads, each with a heavy railgun at its tip. A layered pale hull with orange stripes carries a stepped superstructure with domed hatches, and two huge ring engines sit on outriggers. It hits once, hard, and is gone before the answer comes.",
-      "凯德·奥林的三头犬：船首分为三个钝圆的装甲头部，每个头部尖端都有一门重型磁轨炮。带橙色条纹的浅色多层船体承载着带圆顶舱口的阶梯式上层建筑，两台巨大的环形引擎架在外伸支架上。一击即中，在对方还击之前就已远去。"
+      "Kade-Orrin Arsenal的三头犬：船首分为三个钝圆的装甲头部，每个头部尖端都有一门重型磁轨炮。带橙色条纹的浅色多层船体承载着带圆顶舱口的阶梯式上层建筑，两台巨大的环形引擎架在外伸支架上。一击即中，在对方还击之前就已远去。"
     ],
     [
       "The Rift Brood",
@@ -156,7 +156,7 @@
     ],
     [
       "Code name BRUTE. A humped shell of thick plates over a blunt beak - the slowest of the Brood's fighters and the one that takes the most killing.",
-      "代号“BRUTE”。钝喙上方是厚重型装甲板构成的隆起外壳——虫群战斗机中最慢、也最难击杀的一种。"
+      "代号“BRUTE”。钝喙上方是厚重装甲板构成的隆起外壳——虫群战斗机中最慢、也最难击杀的一种。"
     ],
     [
       "Brood Gunship",
@@ -540,7 +540,7 @@
     ],
     [
       "All traffic, this is control: a rift anomaly is forming in the sector. Brood signatures behind it.",
-      "全体交通，这里是管制中心：星区内正在形成裂隙异常点。其后有虫群信号。"
+      "全体舰船注意，这里是管制中心：星区内正在形成裂隙异常点，其后检测到虫群信号。"
     ],
     [
       "Warning to all ships - red lightning on long-range scan. The Brood are tearing a way through.",
@@ -624,7 +624,7 @@
     ],
     [
       "Team deathmatch in the asteroid belt above the planet, blue against red. Each team has an Outpost, a Phantan service ship, a Halberd frigate, a freighter convoy (Strongbox, Mule) and two Magpie mining drones - from 6 vs 6 also an Amarath destroyer and the big Tradewind and Mammoth freighters. Big ships score extra points. Fighters respawn after five seconds, or set Lives to One life: no respawns, the last team standing wins. M opens the tactical map. Pick a big ship to command it beside the team's warships: you steer it and fire its front guns, the turrets fight by your orders (G).",
-      "在行星上空的小行星带中进行团队死斗，蓝队对红队。每队拥有一座前哨站、一艘 Phantan 勤务船、一艘 Halberd 护卫舰、一支货船船队（Strongbox、Mule）和两架 Magpie 采矿无人机——6 对 6 起还有一艘 Amarath 驱逐舰以及大型货船 Tradewind 和 Mammoth。击毁大型飞船可得额外分数。战斗机五秒后重生；也可将“生命”设为“一条命”：不再重生，最后存活的队伍获胜。按 M 打开战术地图。选择大型飞船即可在本队战舰旁指挥它：由你驾驶并发射前炮，炮塔按你的命令作战 (G)。"
+      "在行星上空的小行星带中进行团队死斗，蓝队对红队。每队拥有一座前哨站、一艘 Phantan 勤务船、一艘 Halberd 护卫舰、一支货船船队（Strongbox、Mule）和两架 Magpie 采矿无人机——6 对 6 起还有一艘 Amarath 驱逐舰以及大型货船 Tradewind 和 Mammoth。击毁大型飞船可得额外分数。战斗机五秒后重生；也可将“生命”设为“一条命”：不再重生，最后存活的队伍获胜。按 M 打开战术地图。选择大型飞船即可在本队战舰旁指挥它：由你驾驶并发射前炮，炮塔按你的命令作战 （G）。"
     ],
     [
       "{0} {0}|plural(one=SHIP,other=SHIPS)",
@@ -960,7 +960,7 @@
     ],
     [
       "its fleet: {0} {0}|plural(one=ship,other=ships) - pick the role",
-      "其舰队：{0} {0}|plural(one=艘飞船,other=艘飞船) - 选择角色"
+      "其舰队：{0} {0}|plural(one=艘飞船,other=艘飞船) - 选择职能"
     ],
     [
       "its {0} {0}|plural(one=ship holds its place,other=ships hold their places)",
@@ -1092,7 +1092,7 @@
     ],
     [
       "A Packrat rebuilt around its trade: behind an armoured salvage head, a hazard-striped shredder maw with toothed rollers and a recycling-beam projector, three hydraulic jaws to hold a wreck, two plasma-cutter arms to carve it and a tractor emitter slung under the chin. The beam draws a drone's, a fighter's or a small transport's wreck into the open well, where it is taken apart as the ship flies on; anything bigger it cuts up where it lies, nose to the hull, alone or with other Reclaimers.",
-      "这艘 Packrat 专为打捞而改装。装甲打捞头后方是带警示条纹的粉碎口，内设齿辊和回收光束投射器。三只液压钳固定残骸，两条等离子切割臂负责分解，船首下方还挂着牵引光束发生器。无人机、战斗机和小型运输船的残骸可直接拉入开放式作业舱，边航行边拆解。遇到更大的残骸，它会将船首抵住目标，就地独自作业或与其他 回收船 协作。"
+      "这艘 Packrat 专为打捞而改装。装甲打捞头后方是带警示条纹的粉碎口，内设齿辊和回收光束投射器。三只液压钳固定残骸，两条等离子切割臂负责分解，船首下方还挂着牵引光束发生器。无人机、战斗机和小型运输船的残骸可直接拉入开放式作业舱，边航行边拆解。遇到更大的残骸，它会将船首抵住目标，就地独自作业或与其他回收船协作。"
     ],
     [
       "A long ivory blade with sand-gold bands: a narrow foredeck ending in a three-pronged bow, wings swept back around a raised command deck, three drive bells between the tail fins. The Helion Concord's corvette outruns and out-turns every other power's, and the railgun in its bow reaches further than a patrol boat's guns - but its plating and shield are thin, and it carries no cannon turret, only point-defence lasers: it must point its bow at what it fights. Only the Helion Concord's yards build it.",
@@ -1224,7 +1224,7 @@
     ],
     [
       "News: a Brood strike of %d sets out from the Rift Nest in %s against %s%s.",
-      "新闻：一支 %d 的虫群突击队从 %s 的裂隙巢穴出发，攻击 %s%s。"
+      "新闻：一支 %d 艘的虫群突击队从 %s 的裂隙巢穴出发，攻击 %s%s。"
     ],
     [
       "The first Brood rift is forming in %s%s - level %s, it opens in %s. More will follow.",
@@ -1248,7 +1248,7 @@
     ],
     [
       "Team deathmatch in the asteroid belt above the planet. Fighters respawn after five seconds, or set Lives to One life: no respawns, the last team standing wins. Big ships score extra points. M opens the tactical map.\n\nPick a big ship to command it beside the team's warships: you steer it and fire its front guns, the turrets fight by your orders (G).\n\nSwitch The two sides to Custom fleets to count every hull of both sides yourself.",
-      "在行星上方的小行星带进行团队死斗。战斗机五秒后重生，或将生命设为“一条命”：不重生，最后存活的队伍获胜。大型舰额外得分。按M打开战术地图。\n\n选择一艘大型舰，与队伍的战舰并肩指挥：你驾驶它并发射前置火炮，炮塔按你的命令作战(G)。\n\n把“双方”切换为“自定义舰队”，即可亲自分配双方的每一艘舰体。"
+      "在行星上方的小行星带进行团队死斗。战斗机五秒后重生，或将生命设为“一条命”：不重生，最后存活的队伍获胜。大型舰额外得分。按 M打开战术地图。\n\n选择一艘大型舰，与队伍的战舰并肩指挥：你驾驶它并发射前置火炮，炮塔按你的命令作战（G）。\n\n把“双方”切换为“自定义舰队”，即可亲自分配双方的每一艘舰体。"
     ],
     [
       "WATCH: THE AI FLIES IT, YOU SWITCH BETWEEN THE SHIPS",
@@ -1460,7 +1460,7 @@
     ],
     [
       "No: a new galaxy does not create it. Two great powers stay on at least; the Axiom and the Ashen Reavers cannot be switched off.",
-      "否：新星系不会创建它。至少有两个大国保持开启;Axiom 和 Ashen Reavers 不能关闭。"
+      "否：新星系不会创建它。至少有两个大国保持开启；Axiom 和 Ashen Reavers 不能关闭。"
     ],
     [
       "What its command says on the radio when it turns on the player (text, no voice). Empty: the game's own lines for its five powers, a common one for a mod's.",
@@ -1484,7 +1484,7 @@
     ],
     [
       "A scenario runs alone, picked on the main menu's Scenarios page: its title, its saves, its New Game (docs/scenarios.md)",
-      "剧本独立运行，在主菜单的剧本页选择：它自己的标题、存档和新游戏(docs/scenarios.md)"
+      "剧本独立运行，在主菜单的剧本页选择：它自己的标题、存档和新游戏（docs/scenarios.md）"
     ],
     [
       "one line, or two with | between",
@@ -1500,7 +1500,7 @@
     ],
     [
       "No: no mission boards, jobs or chains - only the missions of the scripts (game.mission)",
-      "否：没有任务板、委托或任务链 - 只有脚本里的任务(game.mission)"
+      "否：没有任务板、委托或任务链 - 只有脚本里的任务（game.mission）"
     ],
     [
       "New Game: the galaxy's settings",
@@ -1592,15 +1592,15 @@
     ],
     [
       "%s goes over to %s in a crew pod: there in about %.0f min. If the pod is shot down, nobody in it lives.",
-      "%1$s乘船员舱前往%2$s,约%3$.0f分钟后抵达。若船员舱被击落，舱内所有人都会死亡。"
+      "%1$s 乘船员舱前往 %2$s，约 %3$.0f 分钟后抵达。若船员舱被击落，舱内所有人都会死亡。"
     ],
     [
       "%d of your people go over to %s in a crew pod: there in about %.0f min. If the pod is shot down, nobody in it lives.",
-      "%1$d名船员乘船员舱前往%2$s,约%3$.0f分钟后抵达。若船员舱被击落，舱内所有人都会死亡。"
+      "%1$d 名船员乘船员舱前往 %2$s，约 %3$.0f 分钟后抵达。若船员舱被击落，舱内所有人都会死亡。"
     ],
     [
       "%d of your people go over to %s in %d crew pods: there in about %.0f min. If a pod is shot down, nobody in it lives.",
-      "%1$d名船员乘%3$d个船员舱前往%2$s,约%4$.0f分钟后抵达。若船员舱被击落，舱内所有人都会死亡。"
+      "%1$d 名船员乘 %3$d 个船员舱前往 %2$s，约 %4$.0f 分钟后抵达。若船员舱被击落，舱内所有人都会死亡。"
     ],
     [
       "You fly it: take another ship first",
@@ -1624,11 +1624,11 @@
     ],
     [
       "%d of the crew of %s got away in an escape pod, making for %s; %d went down with the ship.",
-      "%2$s的%1$d名船员乘逃生舱逃生，正前往%3$s;%4$d人随飞船沉没。"
+      "%2$s 的 %1$d 名船员乘逃生舱逃生，正前往 %3$s；%4$d 人随飞船沉没。"
     ],
     [
       "%d of the crew of %s got away in %d escape pods, making for %s; %d went down with the ship.",
-      "%2$s的%1$d名船员乘%3$d个逃生舱逃生，正前往%4$s;%5$d人随飞船沉没。"
+      "%2$s 的 %1$d 名船员乘 %3$d 个逃生舱逃生，正前往 %4$s；%5$d 人随飞船沉没。"
     ],
     [
       "Nobody of the crew of %s reached the escape pods: %d went down with the ship.",
@@ -1648,7 +1648,7 @@
     ],
     [
       "%s waits in the store at %s: the courier drone cannot take it to your ship (%s).",
-      "%1$s存放在%2$s的仓库：快递无人机无法送往你的飞船(%3$s)。"
+      "%1$s 存放在 %2$s 的仓库：快递无人机无法送往你的飞船（%3$s）。"
     ],
     [
       "Once built, a courier drone takes it out to %s.",
@@ -1656,19 +1656,19 @@
     ],
     [
       "Captain %s flies from %s to %s in a crew pod: there in about %.0f min (%s). If the pod is shot down, he dies.",
-      "船长%1$s乘船员舱从%2$s前往%3$s,约%4$.0f分钟后抵达(%5$s)。若船员舱被击落，他将死亡。"
+      "船长 %1$s 乘船员舱从 %2$s 前往 %3$s，约 %4$.0f 分钟后抵达（%5$s）。若船员舱被击落，他将死亡。"
     ],
     [
       "No room aboard {0}: {1} m3 needed, {2} m3 free",
-      "{0}上空间不足：需要{1} m3,剩余{2} m3"
+      "{0} 上空间不足：需要 {1} m3，剩余 {2} m3"
     ],
     [
       "One thing sent from %s to %s by courier drone: there in about %.0f min. If the drone is shot down, it is lost.",
-      "已由快递无人机将1件物品从%s送往%s,约%.0f分钟后抵达。若无人机被击落，物品将丢失。"
+      "已由快递无人机将 1 件物品从 %s 送往 %s，约 %.0f 分钟后抵达。若无人机被击落，物品将丢失。"
     ],
     [
       "%d things sent from %s to %s by courier drone: there in about %.0f min. If the drone is shot down, the load is lost.",
-      "已由快递无人机将%1$d件物品从%2$s送往%3$s,约%4$.0f分钟后抵达。若无人机被击落，载荷将丢失。"
+      "已由快递无人机将 %1$d 件物品从 %2$s 送往 %3$s，约 %4$.0f 分钟后抵达。若无人机被击落，载荷将丢失。"
     ],
     [
       "%s was lost: the shuttle took its load back to %s.",
@@ -1676,11 +1676,11 @@
     ],
     [
       "One module from %s to %s by courier drone: there in about %.0f min. If the drone is shot down, it is lost.",
-      "已由快递无人机将1个模块从%s送往%s,约%.0f分钟后抵达。若无人机被击落，模块将丢失。"
+      "已由快递无人机将 1 个模块从 %s 送往 %s，约 %.0f 分钟后抵达。若无人机被击落，模块将丢失。"
     ],
     [
       "%d modules from %s to %s by courier drone: there in about %.0f min. If the drone is shot down, the load is lost.",
-      "已由快递无人机将%1$d个模块从%2$s送往%3$s,约%4$.0f分钟后抵达。若无人机被击落，载荷将丢失。"
+      "已由快递无人机将 %1$d 个模块从 %2$s 送往 %3$s，约 %4$.0f 分钟后抵达。若无人机被击落，载荷将丢失。"
     ],
     [
       "Ordered: once built, a courier drone brings it to your ship - shot down on the way, it is lost",
@@ -1892,7 +1892,7 @@
     ],
     [
       "A flight stick and throttle (any stick Windows lists under game controllers, up to four at once): give its axes to the controls below and bind its buttons. The hat strafes unless you bind it. Beta: tell us which stick you use and what is missing.",
-      "飞行摇杆与油门杆（支持 Windows 游戏控制器中列出的任意摇杆，最多同时四个）：在下方分配摇杆轴并绑定按钮。帽子开关未绑定时默认用于平移。测试版：欢迎反馈你使用的型号及缺少的功能。"
+      "飞行摇杆与油门杆（支持 Windows 游戏控制器中列出的任意摇杆，最多同时四个）：在下方分配摇杆轴并绑定按钮。苦力帽未绑定时默认用于平移。测试版：欢迎反馈你使用的型号及缺少的功能。"
     ],
     [
       "No stick found - plug it in, then click here to look again",
@@ -1924,11 +1924,11 @@
     ],
     [
       "1: the turn follows the stick in a straight line. Higher: finer near the middle for aiming, full turn at the edge.",
-      "1:转向与摇杆成线性关系。越高，中间附近越精细，便于瞄准，到边缘时全速转向。"
+      "1：转向与摇杆成线性关系。越高，中间附近越精细，便于瞄准，到边缘时全速转向。"
     ],
     [
       "Click (or press Enter), then press the stick's button or push its hat. Delete clears the binding, Esc cancels. A button already used moves to this action.",
-      "点击（或按 Enter），然后按下摇杆按钮或拨动帽子开关。Delete 清除绑定，Esc 取消。已被占用的按钮会改绑到此动作。"
+      "点击（或按 Enter），然后按下摇杆按钮或拨动苦力帽。Delete 清除绑定，Esc 取消。已被占用的按钮会改绑到此动作。"
     ],
     [
       "Stick button: {0}",
@@ -2212,11 +2212,11 @@
     ],
     [
       "the game closed before Blender was done with %s",
-      "游戏在Blender完成前结束，并且%s结束了"
+      "游戏在 Blender 处理完 %s 前就关闭了"
     ],
     [
       "Blender took longer than %d minutes with %s and was stopped",
-      "Blender 使用%2$s 时，花费了超过 %1$d 分钟，并且被停止"
+      "Blender 处理 %2$s 超过 %1$d 分钟，已中止"
     ],
     [
       "no free name for %s in %s",
@@ -2236,7 +2236,7 @@
     ],
     [
       "Blender is turning %s into a .glb - the new ship opens when it is done",
-      "Blender 将%s转变为.glb - 新船打开时，它是完成的"
+      "Blender 正在将 %s 转换为 .glb，完成后将自动打开新飞船"
     ],
     [
       "A Blender file (.blend) can be imported too: Blender (your own, it runs in the background) writes it out as a .glb with its modifiers applied - the mod keeps the .glb, the .blend stays where it is. Importing the same .blend again updates its .glb.",
@@ -2276,7 +2276,7 @@
     ],
     [
       "{0} has left: its ships go on with their last orders",
-      "{0} 已离开：其船只继续他们的最后命令"
+      "{0} 已离开，其指挥的舰船将继续执行最后一道命令"
     ],
     [
       "Sandbox: tactical map",
@@ -2288,7 +2288,7 @@
     ],
     [
       "Sandbox: speak to your AI companion, second key",
-      "沙盒：与你的AI伴侣交谈，第二键"
+      "沙盒：与 AI 伙伴对话（备用键）"
     ],
     [
       "LIVE GAME",
@@ -2464,11 +2464,11 @@
     ],
     [
       "You lead this fleet yourself: entrust its ships one by one, or give the lead to another ship",
-      "你自己领导这个舰队：一一委托它的船只，或给另一艘船的领导"
+      "你正亲自率领这支舰队：请逐艘委派舰船，或将领队权交给其他飞船"
     ],
     [
       "Your faction's ships go with the CEO's post",
-      "你的势力的船只与CEO的职位一起去"
+      "你势力的舰船随首席执行官职务一并移交"
     ],
     [
       "That sounds like {0}: give it another name, so that each knows when you mean it",
@@ -2476,11 +2476,11 @@
     ],
     [
       "You can have {0} AI companions at once",
-      "你可以同时拥有{0}个AI伴侣"
+      "你最多可同时拥有 {0} 位 AI 伙伴"
     ],
     [
       "Entrust the whole company instead",
-      "相反，委托整个公司"
+      "改为委托整家公司"
     ],
     [
       "Found your faction first: claim a sector with an Outpost",
@@ -2488,15 +2488,15 @@
     ],
     [
       "{0} joins your crew: invite an AI for it",
-      "{0} 加入你的队伍：邀请一个AI来加入"
+      "{0} 已加入你的队伍：请为其邀请一位 AI"
     ],
     [
       "{0} is gone: its ships go on with their last orders",
-      "{0} 已经过去：它的船只继续执行最后的命令"
+      "{0} 已离队，其指挥的舰船将继续执行最后一道命令"
     ],
     [
       "{0} leads every ship of your company that nobody else leads, but the one you fly",
-      "{0} 领导你公司的每艘船，没有人领导，但你飞的那个"
+      "{0} 将指挥你公司中所有无人指挥的舰船（你的座舰除外）"
     ],
     [
       "{0} answers your questions about the game",
@@ -2512,7 +2512,7 @@
     ],
     [
       "News: a %s raiding party is home from %s: %d ships of %s destroyed, %d lost.",
-      "新闻：%s 袭击队是从 %s 回家：%d 船舶的 %s 被摧毁，%d 丢失。"
+      "新闻：%s 袭击队已从 %s 返航：击毁 %d 艘 %s 舰船，己方损失 %d 艘。"
     ],
     [
       "Raid on %s",
@@ -2544,15 +2544,15 @@
     ],
     [
       "Fleet ship: you cannot appoint a captain. Fly manually or request landing clearance for the final approach.",
-      "舰队船只：你不能指定船长。飞行手动或请求最终接近着陆许可。"
+      "舰队舰船无法任命船长。请手动驾驶，或申请降落许可以自动进场。"
     ],
     [
       "Remote control only. Request landing clearance to use automatic approach.",
-      "仅遥控器。请求使用自动进场的着陆许可。"
+      "仅限远程控制。请申请降落许可，以使用自动进场。"
     ],
     [
       "waiting at %s: free a berth to take aboard",
-      "%s 等待：空位可登船"
+      "正在 %s 等候：腾出空余床位后即可登舰"
     ],
     [
       "waiting at %s",
@@ -2564,7 +2564,7 @@
     ],
     [
       "News: the %s are building a new shipyard in %s - their yards cannot keep up with the orders.",
-      "新闻：在%s正在建设一个新的造船厂%s - 他们的造船厂无法跟上订单。"
+      "新闻：%s 正在 %s 建造新的造船厂——现有船厂已来不及完成订单。"
     ],
     [
       "Only the great powers' fleets take pilots into service",
@@ -3464,11 +3464,11 @@
     ],
     [
       "They would sign: a common enemy, %s",
-      "他们会签署：一个共同的敌人，%s"
+      "对方愿意签约：双方有共同敌人 %s"
     ],
     [
       "They would sign: good relations (%+d)",
-      "他们会签署：良好的关系 (%+d)"
+      "对方愿意签约：关系良好（%+d）"
     ],
     [
       "They would refuse: no common enemy, relations %+d (20 needed)",
@@ -3544,7 +3544,7 @@
     ],
     [
       "Dock here in another ship to receive the cargo, or unload it first",
-      "停靠在这里的另一艘船接收货物，或先卸载"
+      "请驾驶另一艘飞船停靠本站以接收货物，或先卸载货物"
     ],
     [
       "Make room in your current ship for this cargo or unload it first",
@@ -3560,7 +3560,7 @@
     ],
     [
       "The offer fell. Request a new quote.",
-      "这个报价下降。请求新报价。"
+      "报价已下跌，请重新询价。"
     ],
     [
       "Sold %s at %s for %s.",
@@ -3568,11 +3568,11 @@
     ],
     [
       "Transferred %d cargo units to your ship.",
-      "将 %d 货物单位转移到你的船上。"
+      "已将 %d 单位货物转移至你的飞船。"
     ],
     [
       "%s no longer repairs modules for you. Payment refunded.",
-      "%s 将不再为你修复模块。退还了付款。"
+      "%s 已不再为你维修模块，费用已退还。"
     ],
     [
       "%s: nobody aboard needs the gear from %s any more, the money is back.",
@@ -3644,7 +3644,7 @@
     ],
     [
       "Left %s %s at your station %s.",
-      "左侧 %s %s 在你的空间站 %s."
+      "已将 %s %s 留在你的空间站 %s。"
     ],
     [
       "Following to another sector",
@@ -3656,7 +3656,7 @@
     ],
     [
       "%s launched at %s. Ready in about %.0f min.",
-      "%s 在%s发射。准备在大约%.0f分钟。"
+      "%s 已在 %s 动工，预计约 %.0f 分钟后完工。"
     ],
     [
       "Course marked: {0}",
@@ -3756,15 +3756,15 @@
     ],
     [
       "Speaking is switched off: the AI page of the menu switches it on, under Voice. Type it instead",
-      "语音关闭：菜单的 AI 页面在 Voice 下打开了语音。请输入它"
+      "语音输入已关闭，可在菜单的 AI 页面“语音”下开启。请改为打字输入"
     ],
     [
       "Speaking needs the speech pack in the game's Speech folder: type it instead",
-      "说话需要游戏的\"Speech\"文件夹中的语音包：键入它"
+      "语音输入需要游戏 Speech 目录中的语音包，请改为打字输入"
     ],
     [
       "I could not make that out - say it again, or tap the key and type it",
-      "我不明白 - 再次说出它，或点按键并键入它"
+      "没听清——请再说一遍，或轻按快捷键改为打字输入"
     ],
     [
       "It could not be written down: {0}",
@@ -3772,11 +3772,11 @@
     ],
     [
       "{0} is not here now and reads this on coming back",
-      "{0} 现在不在这里，回来时读到这里"
+      "{0} 当前不在，回来后会看到这条消息"
     ],
     [
       "Nobody is here now: they read this when they come",
-      "现在没有人在这里：他们读这一点，当他们来"
+      "当前无人在线，他们回来后会看到这条消息"
     ],
     [
       "Armed %s  ·  Soldiers %s  ·  Veterans %s",
@@ -3892,7 +3892,7 @@
     ],
     [
       "Its crew  ·  %d of %s picked  ·  The slider takes the best fighters first, a click picks one",
-      "船员  ·  %d 的 %s 已选中  ·  滑块首先采取最好的战士，点击选择一个"
+      "舰上船员  ·  已选 %d / %s  ·  滑块优先挑选最强战斗人员，点击可单选"
     ],
     [
       "Lv %d",
@@ -3936,7 +3936,7 @@
     ],
     [
       "What everybody is hired with: no bonus",
-      "所有人都被雇用的：没有奖金"
+      "新雇船员的默认基础值，无额外加成"
     ],
     [
       "Rock walls divide the field. Raiders keep arriving during the escort.",
@@ -3944,11 +3944,11 @@
     ],
     [
       "Rock walls divide the field. Use the gaps to reach the objectives.",
-      "岩石墙分割了场地。使用差距，以达到目标。"
+      "岩壁分割了战场，请穿过缺口前往目标。"
     ],
     [
       "Earn %s more XP flying any ship to unlock this class.",
-      "飞行任何飞船获得%s多XP点，解锁此职业。"
+      "驾驶任意飞船再获得 %s 经验即可解锁此舰级。"
     ],
     [
       "Your paint and logos are shared in Onslaught. Hide other players’ designs in HUD settings. Up to {0} logos, each at most {1}% of the hull’s longest side.",
@@ -3996,7 +3996,7 @@
     ],
     [
       "End the training? Its ships leave, its mission is lost, and you are free to go.",
-      "结束训练？他的船离开，它的任务失去了，你是自由去。"
+      "要结束训练吗？训练舰队将撤离，当前训练任务将取消，之后你可自由行动。"
     ],
     [
       "Click a ship of yours",
@@ -4012,7 +4012,7 @@
     ],
     [
       "CLICK: CALL IT OFF",
-      "点击：关闭"
+      "点击：取消行动"
     ],
     [
       "IN STOCK  ·  PRICE: TRADING LICENSE NEEDED",
@@ -4020,7 +4020,7 @@
     ],
     [
       "WANTED  ·  PRICE: TRADING LICENSE NEEDED",
-      "招募中  ·  价格：需要交易许可证"
+      "收购中  ·  价格：需要交易许可证"
     ],
     [
       "A Packrat tows wrecks. A Gleaner drone or a Packrat Reclaimer dismantles them.",
@@ -4032,27 +4032,27 @@
     ],
     [
       "No captain aboard - fly there and dock yourself",
-      "没有船长 - 飞到那里，并停靠自己"
+      "船上没有船长——请亲自飞过去停靠"
     ],
     [
       "reserved here, your captain flies over and takes them aboard",
-      "你的船长会飞过来，把他们带上船"
+      "已在此预留，你的船长会飞过去接他们上船"
     ],
     [
       "reserved here, your captain flies over and does it",
-      "你的船长飞过来，就这样做了"
+      "已在此预留，你的船长会飞过去办理"
     ],
     [
       "reserved here, your captain takes the helm, flies over and takes them aboard",
-      "你的船长会掌舵，飞过去，把他们带上船"
+      "已在此预留，你的船长会接管驾驶、飞过去接他们上船"
     ],
     [
       "reserved here, your captain takes the helm, flies over and does it",
-      "你的船长拿起舵，飞过去，然后做"
+      "已在此预留，你的船长会接管驾驶、飞过去办理"
     ],
     [
       "Crew missing: {0} of {1} aboard",
-      "机组人员失踪：{0} 的 {1} 船上"
+      "船员不足：舰上仅有 {0} / {1} 人"
     ],
     [
       "Stopped: its orders wait for Continue",
@@ -4088,23 +4088,23 @@
     ],
     [
       "Builder ship on its way: {0}",
-      "建造者船在路上：{0}"
+      "工程船正在赶来：{0}"
     ],
     [
       "The building starts when it is at the site",
-      "建筑物开始时，它是在现场"
+      "工程船抵达工地后即开始建造"
     ],
     [
       "Send your builder: {0}",
-      "发送你的建筑师：{0}"
+      "派遣你的工程船：{0}"
     ],
     [
       "Scroll for one unit, Shift for ten or Ctrl for a hundred. Right-click to reset.",
-      "滚动一个单位，Shift 十或 Ctrl 一百。右键单击以重置。"
+      "滚轮调整 1 单位，按住 Shift 调整 10 单位，按住 Ctrl 调整 100 单位。右键重置。"
     ],
     [
       "The yard can replace late standard modules at no extra charge and cancel their orders. Other late items go to the yard's store.",
-      "造船厂可以在不增加额外费用的情况下替换晚期标准模块并取消订单。其他迟到的物品都要去造船厂的商店。"
+      "造船厂可免费替换逾期未到的标准模块并取消原订单，其余逾期物品会转入造船厂仓库。"
     ],
     [
       "Its captain flies it. Regular orders: {0}.",
@@ -4116,7 +4116,7 @@
     ],
     [
       "You serve in the {0} fleet: no Outpost's board is yours. Your orders are on the Command page.",
-      "你在 {0} 舰队服役：任何前哨的船只都不是你的。你的命令在命令页面上。"
+      "你正在 {0} 舰队服役，不能接取前哨站任务板的委托。你的命令请前往“指挥”页查看。"
     ],
     [
       "Take it out (into the hold)",
@@ -4136,7 +4136,7 @@
     ],
     [
       "Type units and press Enter. Negative sells. Gap sells only missing construction supplies.",
-      "输入单位并按 Enter。负面的销售。 Gap只卖缺少的建筑用品。"
+      "输入数量并按 Enter。输入负数表示卖出。“补缺”仅出售缺少的建造物资。"
     ],
     [
       "Type a ware's name and pick it: the stations that buy it and sell it are listed, best price first, and marked on the map. Enter picks the first one.",
@@ -4184,7 +4184,7 @@
     ],
     [
       "Stock %d   ·   For sale %d   ·   Already reserved by you %d   ·   %.3f m³ each",
-      "原装 %d   ·   出售 %d   ·   已由你预订 %d   ·   %.3f m³ 每艘"
+      "库存 %d   ·   可售 %d   ·   你已预留 %d   ·   每单位 %.3f m³"
     ],
     [
       "Command seat of the %s fleet. Open the Command page (J) and take the helm of any of its warships your rank allows - or buy a ship of your own.",
@@ -4192,7 +4192,7 @@
     ],
     [
       "On EVA. Board your ship to transfer control.",
-      "舱外活动中。登上你的船，转移控制。"
+      "舱外活动中。请返回飞船后再移交控制权。"
     ],
     [
       "%d crew berths  ·  %d passenger berths",
@@ -4212,11 +4212,11 @@
     ],
     [
       "in space: its own hold",
-      "在空间：自己的持有"
+      "位于太空中：自身货舱"
     ],
     [
       "Click the ship of yours that gets it - right click: cancel",
-      "点击你的船，得到它 - 右键点击：取消"
+      "点击要接收的己方飞船，右键取消"
     ],
     [
       "On its way by shuttle from %s: here in %s",
@@ -4232,7 +4232,7 @@
     ],
     [
       "Copied. Paste it into an AI: it joins by itself as {0}.",
-      "收到。将它粘贴到 AI 中：它会自动加入为 {0}。"
+      "已复制。将其粘贴到 AI 中，它便会以 {0} 的身份自动加入。"
     ],
     [
       "One more companion, with the next free callsign. You can give it any name.",
@@ -4248,11 +4248,11 @@
     ],
     [
       "Any name: it listens to it when you speak or type. Click and write a new one.",
-      "任何名称：它听它，当你说话或键入。点击并写一个新的。"
+      "可随意命名：你语音或打字呼唤此名时它会响应。点击可改名。"
     ],
     [
       "Its voice on the radio: click to hear it.",
-      "收音机上的声音：点击听听。"
+      "无线电语音：点击试听。"
     ],
     [
       "Copies a short invitation. Paste it into an AI that can run commands on this computer, like Claude Code or Codex, and it joins by itself.",
@@ -4260,23 +4260,23 @@
     ],
     [
       "Once only, for a chat of the Claude app: adds the game's tools to it. A new session on the app's Code tab does not need this: the invitation is enough there.",
-      "只需一次，用于 Claude 应用程序的聊天：将游戏工具添加到它。应用程序的\"代码\"选项卡上的新会话不需要此设置：邀请就足够了。"
+      "仅需配置一次，用于 Claude 应用的对话：为其添加游戏工具。在应用的 Code 选项卡中新建会话则不需要此步骤，直接粘贴邀请即可。"
     ],
     [
       "The Claude app asks to install it. Then click Copy invitation and paste it into a chat there.",
-      "Claude 应用程序要求安装它。然后点击复制邀请 并将其粘贴到聊天中。"
+      "Claude 应用会提示安装该扩展。完成后点击“复制邀请”，粘贴到对话中即可。"
     ],
     [
       "The file is shown in its folder. In the Claude app: Settings, Extensions, Advanced settings, Install Extension, and pick it. Quicker without it: paste the invitation into a new session on the app's Code tab.",
-      "文件在其文件夹中显示。在Claude应用程序中：设置，扩展，高级设置，安装扩展，并选择它。没有它就更快：将邀请粘贴到应用的\"代码\"标签上的新会话中。"
+      "已在文件夹中定位该文件。请在 Claude 应用中依次打开“设置 > 扩展 > 高级设置 > 安装扩展”并选择该文件。也可省去此步骤，直接在应用的 Code 选项卡中新建会话并粘贴邀请。"
     ],
     [
       "It leaves your crew. The ships it led are yours again and go on with their last orders.",
-      "离开你的船员。由它带领的船只再次归你们所有，并继续执行他们最后的命令。"
+      "该伙伴将离开你的队伍。它所指挥的舰船归还给你，并继续执行最后一道命令。"
     ],
     [
       "Paste it into an AI: a new session on the Claude app's Code tab, Claude Code or Codex.",
-      "将其粘贴到 AI 中：应用程序的 Claude Code 标签、Claude Code 或 Codex 上的新会话。"
+      "将其粘贴到 AI 中：可在 Claude 应用的 Code 选项卡、Claude Code 或 Codex 中新建会话。"
     ],
     [
       "{0} leads it already, with its fleet or the whole company",
@@ -4304,7 +4304,7 @@
     ],
     [
       "You type to them. Nothing is kept in the memory.",
-      "你打给他们。没有什么在记忆中保留。"
+      "通过打字向伙伴下令，不占用语音识别内存。"
     ],
     [
       "The small speech model: quick and light, for any computer.",
@@ -4312,7 +4312,7 @@
     ],
     [
       "The large speech model: it hears better, for a strong computer.",
-      "大型语音模型：它听得更好，为一个强大的计算机。"
+      "大型语音模型：识别更准确，适合配置较高的电脑。"
     ],
     [
       "Let AIs such as Claude play beside you. Each has its own name, voice and ships, hears what you say or type, answers on the radio and does it. You fly; they never touch your ship, sell one, send money or start a war.",
@@ -4448,7 +4448,7 @@
     ],
     [
       "To everyone, or begin with a name",
-      "给每个人，或开始一个名字"
+      "发给所有伙伴，或在开头加上名字指定对象"
     ],
     [
       "Answers your questions",
@@ -4480,7 +4480,7 @@
     ],
     [
       "The strike's wing: its card in the mission log",
-      "罢工的翼：它的卡在任务日志"
+      "突击编队：可在任务日志中查看其卡片"
     ],
     [
       "You carry out no order now. Take one of fleet command's:",
@@ -4488,11 +4488,11 @@
     ],
     [
       "Nothing waits for you now. Fleet command sends orders every ten minutes - at once when the enemy is seen.",
-      "现在没有什么在等着你了。舰队指挥部每十分钟发出一次命令 - 当敌人出现的时候。"
+      "目前暂无待命任务。舰队司令部每十分钟下达一次命令，发现敌情时会立即发布。"
     ],
     [
       "Contracts of your own: the mission log",
-      "合同的你自己的：任务日志"
+      "你自己的合同请查看任务日志"
     ],
     [
       "The faction's fleets",
@@ -4512,7 +4512,7 @@
     ],
     [
       "Drag: turn  ·  Wheel: zoom  ·  Double-click: reset",
-      "拖动：转动  ·  轮子：缩放  ·  双击：重置"
+      "拖动：旋转  ·  滚轮：缩放  ·  双击：重置"
     ],
     [
       "Joint attack on %s · %d fleets gather at %s, then strike together",
@@ -4540,7 +4540,7 @@
     ],
     [
       "Order accepted - fly it in this ship, the biggest your rank allows",
-      "命令已接受 - 在这艘船上飞行，最大的你的等级允许"
+      "命令已接受——驾驶这艘你当前军衔允许的最大舰船执行任务"
     ],
     [
       "Order accepted - guidance set",
@@ -5124,7 +5124,7 @@
     ],
     [
       "Copied. Paste it into your AI: it takes over as soon as a pilot is away.",
-      "收到。将它粘贴到你的AI:它会在飞行员离开后立即接管。"
+      "已复制。将其粘贴到你的 AI 中，飞行员离开后它便会立即接管。"
     ],
     [
       "Ally with them to see where they are",
@@ -5144,11 +5144,11 @@
     ],
     [
       "Another running game on this computer takes the AI pilots: close it, then switch this on again.",
-      "另一个运行在这台电脑上的游戏会使用AI飞行员：关闭它，然后再次打开。"
+      "本机上另一个正在运行的游戏实例占用了 AI 飞行员功能：请先关闭它，再重新开启此项。"
     ],
     [
       "While you are away, an AI takes orders from",
-      "当你离开时，AI 会从"
+      "你离开期间，AI 听从以下对象的命令"
     ],
     [
       "They give them in the chat. You have the helm again as soon as you are back.",
@@ -5156,7 +5156,7 @@
     ],
     [
       "The AI pilots read this chat: write them what to do.",
-      "AI飞行员读取这段聊天：写给他们什么要做。"
+      "AI 飞行员会读取此聊天栏：直接输入指令告诉它们要做什么。"
     ],
     [
       "Faction #%d · Earlier waiting orders here: %d",
@@ -5540,7 +5540,7 @@
     ],
     [
       "Swept armoured wings and a hooked bow give this warship the outline of its namesake. Solace designed it to hunt other destroyers.",
-      "后掠式装甲翼和钩状舰首让这艘战舰形如其名。慰藉设计它的目的就是猎杀其他驱逐舰。"
+      "后掠式装甲翼和钩状舰首让这艘战舰形如其名。Solace Dynamics设计它的目的就是猎杀其他驱逐舰。"
     ],
     [
       "The axe-shaped fins gave this escort its silhouette. It can keep pace with freighters and hold a place in the battle line.",
@@ -5564,7 +5564,7 @@
     ],
     [
       "A travelling crane lifts modules from the aft hull. This builder reaches the site quickly but carries less than a Mule Constructor.",
-      "移动式起重机从船尾吊起模块。这艘工程船能迅速赶到施工现场，但载货量不及 Mule 工程船。"
+      "移动式起重机从船尾吊起模块。这艘工程船能迅速赶到施工现场，但载货量不及 Mule 工程型。"
     ],
     [
       "The pilot sits between two ore bins in a glass cockpit. This agile mining ship handles tight turns among asteroids with ease.",
@@ -5704,7 +5704,7 @@
     ],
     [
       "Skyhold's export fighter is a familiar sight in frontier militias. Its broad wings and armoured nose make for a fast, forgiving ride.",
-      "天堡的外销型战斗机常见于边境民兵部队。宽大的机翼和装甲机首使它飞得快，也容易驾驭。"
+      "Skyhold Aeronautics的外销型战斗机常见于边境民兵部队。宽大的机翼和装甲机首使它飞得快，也容易驾驭。"
     ],
     [
       "The Lancer packs a missile boat's payload into a fighter frame. It keeps the agility pilots expect from a much lighter craft.",
@@ -5864,7 +5864,7 @@
     ],
     [
       "The early Constructor can still assemble station frames and modules. Its ageing drives take longer to reach the next building site.",
-      "早期型工程型仍能组装空间站框架和模块，只是引擎老化，赶往下一处工地要花更长时间。"
+      "早期型 Mule 工程型仍能组装空间站框架和模块，只是引擎老化，赶往下一处工地要花更长时间。"
     ],
     [
       "A rotating lounge ring distinguishes the regional liner from its freighter sibling. The aft holds still carry baggage and mail.",
@@ -5872,7 +5872,7 @@
     ],
     [
       "Three bridges link the unequal hulls of the Obsidian flagship. Amber windows trace the length of its larger command hull.",
-      "黑曜石旗舰大小不一的舰体由三座廊桥相连。琥珀色舷窗沿着较大的指挥舰体一路延伸。"
+      "Obsidian Combine 旗舰大小不一的舰体由三座廊桥相连。琥珀色舷窗沿着较大的指挥舰体一路延伸。"
     ],
     [
       "Three glazed decks, a pool and a domed lounge make this liner a holiday destination. Its shield is the passengers' only protection.",
@@ -6156,7 +6156,7 @@
     ],
     [
       "Halcyon's heavy mining drone stores ore in two large stern pods. Its much larger hold lets it work a rock longer than a Magpie.",
-      "翡翠鸟的重型采矿无人机将矿石存放在尾部的两个大型吊舱内。远超 Magpie 的舱容让它能在同一颗小行星上开采更久。"
+      "Halcyon Mining Co.的重型采矿无人机将矿石存放在尾部的两个大型吊舱内。远超 Magpie 的舱容让它能在同一颗小行星上开采更久。"
     ],
     [
       "Pressure tanks replace the Termite's ore bins on this gas collector. It skims hydrogen and helium clouds for the refineries.",
@@ -6288,7 +6288,7 @@
     ],
     [
       "Bastion built the Vault for cargo few insurers will cover. Two sealed pods ride on either side of the armoured hull.",
-      "堡垒专为少有保险商愿意承保的货物设计了 Vault。装甲船体两侧各有两个密封舱。"
+      "Bastion Freightworks专为少有保险商愿意承保的货物设计了 Vault。装甲船体两侧各有两个密封舱。"
     ],
     [
       "Light pulses beneath the skin of this gentle wanderer. When startled it can outpace most fighters, and rare specimens fetch a fortune at trade hubs.",
@@ -6308,7 +6308,7 @@
     ],
     [
       "Red stripes on black plating mark this heavyweight of the Red Meridian fleet. Pilots trade a quick turn for staying power.",
-      "黑色装甲上的红色条纹是Red Meridian 舰队这款重型战机的标志。飞行员以转向速度换取持久作战能力。"
+      "黑色装甲上的红色条纹是 Red Meridian 舰队这款重型战机的标志。飞行员以转向速度换取持久作战能力。"
     ],
     [
       "A bunk beneath the cargo rack makes long solo trips possible. Twin shield projectors help this versatile fighter bring small consignments home.",
@@ -6328,19 +6328,19 @@
     ],
     [
       "the upload folder cannot be inside the mod (or the other way round)",
-      "上传文件夹不能在mod中（或者相反）"
+      "上传文件夹不能位于模组目录内（反之亦然）"
     ],
     [
       "Steam did not answer - check your connection and try again",
-      "Steam 没有回答 - 检查你的连接并重试"
+      "Steam 无响应——请检查网络连接后重试"
     ],
     [
       "there is no connection to Steam - check your internet connection",
-      "没有连接到Steam - 检查你的互联网连接"
+      "未连接到 Steam——请检查网络连接"
     ],
     [
       "Steam refused a value - shorten the title or description, check the tags and the preview picture",
-      "Steam 拒绝一个值 - 缩短标题或描述，检查标签和预览图片"
+      "Steam 拒绝了某项参数——请缩短标题或简介，并检查标签与预览图"
     ],
     [
       "the item or one of its files was not found - it may have been deleted on the Workshop",
@@ -6348,7 +6348,7 @@
     ],
     [
       "access denied - the item belongs to another account, or a file could not be read",
-      "访问被拒绝 - 该项目属于另一个帐户，或文件无法读取"
+      "访问被拒绝——该项目属于其他账户，或有文件无法读取"
     ],
     [
       "this Steam account has a VAC or game ban and may not upload to the Workshop",
@@ -6372,7 +6372,7 @@
     ],
     [
       "a call to Steam failed - is the Steam client still running?",
-      "Steam 对话框的设置 - Steam 客户端是否仍在运行？"
+      "调用 Steam 失败——Steam 客户端是否仍在运行？"
     ],
     [
       "a limited Steam account (one that has not bought anything yet) cannot upload to the Workshop",
@@ -6436,7 +6436,7 @@
     ],
     [
       "Steam did not take the upload - is the Steam client still running?",
-      "Steam 没有采取上传 - Steam 客户端是否仍在运行？"
+      "Steam 未接受上传——Steam 客户端是否仍在运行？"
     ],
     [
       "Preparing %s for the Workshop...",
@@ -6456,7 +6456,7 @@
     ],
     [
       "Item %llu could not be linked as required: %s. ",
-      "项目%llu无法按要求链接：%s。 "
+      "无法将项目 %llu 关联为前置依赖：%s。 "
     ],
     [
       "%s is uploaded - accept the Workshop agreement on its page (Steam overlay) to make it visible",
@@ -6628,7 +6628,7 @@
     ],
     [
       "The player's standing with a faction moved by 0.1 or more since the last event of that faction (small steps gather).",
-      "玩家在某个势力的声望（-100 至 100）。使用势力 ID（如 \"Helion\"）或编号指定势力。"
+      "玩家在某个势力的声望自上次该势力事件以来变化至少 0.1 时触发（小幅变化会累积）。"
     ],
     [
       "The player bought wares at the docked station's market.",
@@ -6736,7 +6736,7 @@
     ],
     [
       "The mod's mission fails (an offer is just taken off its board).",
-      "模组的任务失败（一个提议被从其板上移除）。"
+      "令该模组任务失败（若仍在任务板上，则仅将其撤下）。"
     ],
     [
       "The objective line of the step now (the HUD's mission line, the briefing).",
@@ -6748,7 +6748,7 @@
     ],
     [
       "Two great powers make peace. The same limit as declare_war.",
-      "两个大国缔造和平。与declare_war相同的限制。"
+      "让两个大势力议和。调用限制与 declare_war 相同。"
     ],
     [
       "A sector goes to a faction (not a capital, not the player's side - nor to it); its stations stay whose they are. The same limit as declare_war.",
@@ -6764,11 +6764,11 @@
     ],
     [
       "Onslaught only: a banner line on everybody's screen. The same limit as game.message.",
-      "Onslaught 仅限：在每个人的屏幕上显示一条横幅线。与game.message相同的限制。"
+      "仅限 Onslaught：在所有玩家屏幕上显示一条横幅提示。调用限制与 game.message 相同。"
     ],
     [
       "Onslaught only: takes a mark off the field.",
-      "Onslaught 仅：从场外取得标记。"
+      "仅限 Onslaught：移除战场上的一个标记。"
     ],
     [
       "Onslaught only, a mod's own mission on a base without a clock of its own: a clock on everybody's HUD (10 - 3600 s; 0 takes it off). \"clock_over\" follows when it runs out - what that means is the script's to say.",
@@ -6788,7 +6788,7 @@
     ],
     [
       "Hit and run  ·  pass, break, again",
-      "一击脱离  ·  再次，再次，再次"
+      "一击脱离  ·  掠袭、脱离、再来"
     ],
     [
       "No free berth. You can decide later.",
@@ -6800,7 +6800,7 @@
     ],
     [
       "Cannot open picture. Use a PNG or JPG up to 16 MB and 16 MP.",
-      "无法打开图片。使用 PNG 或 JPG 到 16 MB 和 16 MP。"
+      "无法打开图片。请使用不超过 16 MB 且不超过 1600 万像素的 PNG 或 JPG 图片。"
     ],
     [
       "Unable to save. Try again.",
@@ -6816,7 +6816,7 @@
     ],
     [
       "A new drone comes. Target it and keep it in front of you until the lock closes, then press [%s] to fire a missile.",
-      "一个新的无人机来了。瞄准它，并将其保持在你面前直到锁关闭，然后按[%s]发射导弹。"
+      "新的无人机出现了。选中它并保持在正前方，等锁定环闭合后按 [%s] 发射导弹。"
     ],
     [
       "A practice drone waits ahead. Press [%s] to target the nearest enemy. Its marker shows you where it is.",
@@ -6836,7 +6836,7 @@
     ],
     [
       "Cannot add a gate here. Check the map limits and table files.",
-      "无法在此处添加门。检查地图限制和表格文件。"
+      "无法在此处添加星门，请检查地图上限和数据表文件。"
     ],
     [
       "Click ENTER on the ship card to take the helm.",
@@ -6844,7 +6844,7 @@
     ],
     [
       "Click Find ships. The scan marks the ships you may fly.",
-      "点击查找船只。扫描标记的船只，你可以飞。"
+      "点击“查找飞船”，扫描会标出你可驾驶的舰船。"
     ],
     [
       "Click your training fighter, %s.",
@@ -6868,11 +6868,11 @@
     ],
     [
       "Gate added. Map switched to partial. Save with Ctrl+S.",
-      "盖特补充说。地图切换到部分。用Ctrl+S保存。"
+      "已添加星门。地图已切换为局部模式，按 Ctrl+S 保存。"
     ],
     [
       "Gate added. Save with Ctrl+S.",
-      "盖特补充说。用Ctrl+S保存。"
+      "已添加星门。按 Ctrl+S 保存。"
     ],
     [
       "Hold %s to boost.",
@@ -7020,11 +7020,11 @@
     ],
     [
       "This drone runs. Aim at the small lead circle in front of it, not at the drone itself, and shoot it down.",
-      "这个无人机运行。对准前面的小铅圈，而不是无人机本身，然后击落它。"
+      "这架无人机会移动。请瞄准它前方的提前量指示圈，不要直接瞄准无人机本身，将其击落。"
     ],
     [
       "Time to fly. Press [%s] to undock.",
-      "飞行时间。按 [%s] 取消挂钩。"
+      "该起飞了。按 [%s] 离港。"
     ],
     [
       "Turn towards the drone and hold [%s] to fire your guns. Shoot it down.",
@@ -7032,11 +7032,11 @@
     ],
     [
       "Under 10 dreadful, 100 an ace",
-      "10岁以下可怕的，100一个A"
+      "低于 10 极差，100 为王牌"
     ],
     [
       "Warning. A rift has opened.",
-      "警告。一个裂缝已经打开了。"
+      "警告：一道裂隙已开启。"
     ],
     [
       "Welcome aboard, miner. The station's flight officer will show you the basics, one step at a time: missions, docking, the mining laser, guns, the map and your captain. Your reward: a military armour plate. ESC, then End tutorial ends it any time.",
@@ -7108,7 +7108,7 @@
     ],
     [
       "CLICK: FORTIFY",
-      "点击：加强"
+      "点击：加固防御"
     ],
     [
       "CLICK: DEFEND",
@@ -9248,11 +9248,11 @@
     ],
     [
       "Halcyon's big unmanned digger: a flat armoured spine, open ore-handling frame and paired rear storage pods, with sealed avionics and a flush mining emitter in its armoured face. It chews through a rock for days, unarmed: it relies on the fleet it works for.",
-      "翡翠鸟的大型无人采矿船：扁平的装甲舰脊、开放式矿石处理框架和成对的后部储舱，装甲面板上嵌有密封航电和齐平的采矿发射器。它能连续数天啃食一块岩石，无武装：全靠所属舰队保护。"
+      "Halcyon Mining Co.的大型无人采矿船：扁平的装甲舰脊、开放式矿石处理框架和成对的后部储舱，装甲面板上嵌有密封航电和齐平的采矿发射器。它能连续数天啃食一块岩石，无武装：全靠所属舰队保护。"
     ],
     [
       "Halcyon's mining barge rebuilt to skim gas clouds: a gas intake where the mining emitter was, pressure tanks in place of the ore pods. It works the hydrogen and helium fields and brings the gas to the refineries, unarmed.",
-      "改装用于掠取气体云的翡翠鸟采矿驳船：原来的采矿发射器换成了进气口，矿石舱换成了压力罐。它在氢气和氦气区域作业，把气体运往精炼厂，无武装。"
+      "改装用于掠取气体云的Halcyon Mining Co. 采矿驳船：原来的采矿发射器换成了进气口，矿石舱换成了压力罐。它在氢气和氦气区域作业，把气体运往精炼厂，无武装。"
     ],
     [
       "A sage-grey strike fighter with red trim: two long mass-driver needles under its beak, an autocannon on each wingtip and a six-tube rocket pod under each wing. Red Meridian built it to kill big ships - it is quicker than the Warden but not as tough.",
@@ -9292,7 +9292,7 @@
     ],
     [
       "Halcyon's answer to every station that needs one module by tonight: a Magpie with its mining gear stripped out, sealed autonomous avionics instead of a cockpit and a courier case clamped where the laser hung. Crewless, quick and unarmed.",
-      "为满足空间站紧急调运模块的需求，翡翠鸟矿业拆除了 Magpie 的采矿设备，以密封的自动航电系统取代驾驶舱，在原激光器位置安装快递箱。这款无人机速度快，没有武装。"
+      "为满足空间站紧急调运模块的需求，Halcyon Mining Co.拆除了 Magpie 的采矿设备，以密封的自动航电系统取代驾驶舱，在原激光器位置安装快递箱。这款无人机速度快，没有武装。"
     ],
     [
       "A regional courier for station modules and equipment, built on the Aurora hauler. An open, braced two-tier rack of sealed, UID-tagged module crates replaces the container deck behind a stepped armoured prow, and a knuckle-boom loader crane on the roof moves crates without station help.",
@@ -9416,7 +9416,7 @@
     ],
     [
       "Warning to all traffic - Rhakhar gate energy on the scope. We have minutes before it opens.",
-      "全体交通注意——雷达上出现 Rhakhar 星门能量。距离开启只剩几分钟。"
+      "全体舰船注意——雷达侦测到 Rhakhar 星门能量，再过几分钟就会开启。"
     ],
     [
       "Control to all ships: anomaly detected. Rhakhar warships will come through. Defences, stand by.",
@@ -9444,15 +9444,15 @@
     ],
     [
       "Off: software lighting (cheapest). On: Lumen lighting and reflections traced on the GPU's ray tracing cores. Ultra: reflections are fully lit at every hit as well - other ships, stations and asteroids mirror accurately on the hulls (costs the most).\n\nNeeds a graphics card with ray tracing (without one the lighting stays software). Reflections are only traced with Reflections on High or above, and bounce light only with Global illumination on Medium or above.",
-      "关：软件光照（开销最低）。开：流明光照和反射在 GPU 的光线追踪核心上计算。极致：反射在每个命中点也会完全照亮——其他飞船、空间站和小行星会准确地映在船体上（开销最高）。\n\n需要支持光线追踪的显卡（没有的话光照仍为软件方式）。只有在反射设为高或以上时才追踪反射，在全局光照设为中或以上时才追踪反弹光。"
+      "关：软件光照（开销最低）。开：使用 GPU 光线追踪核心计算 Lumen 光照与反射。极致：每次命中点的反射也会完整着色——其他飞船、空间站和小行星会准确映在船体上（开销最高）。\n\n需要支持光线追踪的显卡（否则仍采用软件光照）。仅当反射设为“高”及以上时启用光追反射，全局光照设为“中”及以上时启用光追间接光。"
     ],
     [
       "Lumen bounce light quality.",
-      "流明反弹光的质量。"
+      "Lumen 间接光质量。"
     ],
     [
       "Lumen reflections on the ship hulls.",
-      "飞船船体上的流明反射。"
+      "飞船船体上的 Lumen 反射。"
     ],
     [
       "Bastion",
@@ -9572,7 +9572,7 @@
     ],
     [
       "News: an Axiom Forge has been seen surveying %s - the machines are spreading.",
-      "快讯：有人看到 Axiom 的 Forge 正在勘测 %s——机械正在扩散。"
+      "新闻：有人看到 Axiom 的 Forge 正在勘测 %s——机械正在扩散。"
     ],
     [
       "News: a Rhakhar builder has been seen marking out a war hall in %s - the clans are spreading.",
@@ -10060,7 +10060,7 @@
     ],
     [
       "Experience: enemies destroyed, by their size (a fighter 190-450, a corvette 1,100, a destroyer 2,600, a battleship 6,000; 40 % for a kill of your other ships), missions, mining (by the ore's worth; rare finds 100), what you sell by hand (0.3 % of the sale), salvage, every new sector (600).",
-      "经验：击毁敌人，按其大小计（战斗机 190-450，护卫艇 1,100，驱逐舰 2,600，战列舰 6,000；击毁你的其他飞船获得 40 %）、任务、采矿（按矿石价值；稀有发现 100）、手动出售（售价的 0.3 %）、打捞、每个新星区（600）。"
+      "经验来源：击毁敌人（按体型计：战斗机 190–450、护卫艇 1,100、驱逐舰 2,600、战列舰 6,000；你方其他飞船击毁敌人时你获得 40% 经验）、任务、采矿（按矿石价值计；稀有发现 100）、手动出售（售价的 0.3%）、打捞、探索每个新星区（600）。"
     ],
     [
       "Corvettes, frigates",
@@ -10072,7 +10072,7 @@
     ],
     [
       "a corvette and %d fighters",
-      "一艘护卫艇和 %d 战斗机"
+      "一艘护卫艇和 %d 架战斗机"
     ],
     [
       "Bloodtalon",
@@ -10316,7 +10316,7 @@
     ],
     [
       "Renato Space's pearl-silver cruise liner. A raked yacht hull with round portholes and the company's dark livery visor at the bow carries three glazed passenger decks that step back like a cruise ship's, with balconies, sun terraces, a pool and the glass dome of the sky lounge; lifeboats hang in davits along both flanks, and a red-banded funnel, two nacelles and a cruciform tail sit aft. It carries no weapons at all - it relies on its shield, its schedule and its lawyers.",
-      "雷纳托航天的珍珠银色巡航邮轮。后倾的游艇船体上开着圆形舷窗，船首是公司深色涂装的面罩，承载着三层像游轮一样逐级后退的玻璃客舱甲板，配有阳台、日光平台、泳池和空中休息室的玻璃穹顶；救生艇挂在两侧船舷的吊艇架上，船尾是一根红色条纹的烟囱、两个引擎舱和十字形尾翼。它未配备武器——全靠护盾、时刻表和律师。"
+      "Renato Space Inc.的珍珠银色巡航邮轮。后倾的游艇船体上开着圆形舷窗，船首是公司深色涂装的面罩，承载着三层像游轮一样逐级后退的玻璃客舱甲板，配有阳台、日光平台、泳池和空中休息室的玻璃穹顶；救生艇挂在两侧船舷的吊艇架上，船尾是一根红色条纹的烟囱、两个引擎舱和十字形尾翼。它未配备武器——全靠护盾、时刻表和律师。"
     ],
     [
       "The drone a shipyard's rescue service lends a pilot who has lost everything, flown over a remote link from the yard: no cabin, nobody aboard, a small ore hopper and a worn mining laser that cuts half of what a real miner does. Slow, unshielded, unarmed - but it is a start: mine, sell the ore, buy a ship.",
@@ -10868,7 +10868,7 @@
     ],
     [
       "It carries {missiles} homing missiles. Lock on, fire from a distance and turn away. Buy new ones at a station that sells missiles, or have a Magpie Supply refill them in space.",
-      "它携带 {missiles} 枚追踪导弹。锁定目标，远距离发射后转向脱离。可在出售导弹的空间站购买新导弹，或让 Magpie Supply 在太空中为其补充。"
+      "它携带 {missiles} 枚追踪导弹。锁定目标，远距离发射后转向脱离。可在出售导弹的空间站购买新导弹，或让 Magpie 补给型 在太空中为其补充。"
     ],
     [
       "Strips shields",
@@ -10960,7 +10960,7 @@
     ],
     [
       "Broad shoulders and a heavy bow give this cruiser its outline. Solace designed it to hunt other destroyers.",
-      "宽阔的肩部和沉重的舰首勾勒出这艘巡洋舰的轮廓。它是慰藉专为猎杀其他驱逐舰而设计的。"
+      "宽阔的肩部和沉重的舰首勾勒出这艘巡洋舰的轮廓。它是Solace Dynamics专为猎杀其他驱逐舰而设计的。"
     ],
     [
       "Launches heavy missiles",
@@ -11472,7 +11472,7 @@
     ],
     [
       "Herds of Void Drifters swim through quiet sectors. They never attack. When one is shot at, it flees.",
-      "成群的 虚空漂流者 在宁静的星区游弋。它们从不攻击。遭到射击时，它会逃走。"
+      "成群的虚空漂流者在宁静的星区游弋。它们从不攻击。遭到射击时，它会逃走。"
     ],
     [
       "Trade hubs pay for its body",
@@ -11536,11 +11536,11 @@
     ],
     [
       "Disconnect a Helper or Companion if its AI program sends no signal for 3 minutes. You can stay silent. The program must be running to answer.",
-      "如果助手或同伴的 AI 程序连续 3 分钟未发送信号，系统会自动断开连接。你可以保持沉默，但程序必须运行才能回应。"
+      "如果助手或伙伴的 AI 程序连续 3 分钟未发送信号，系统会自动断开连接。你可以保持沉默，但程序必须运行才能回应。"
     ],
     [
       "Disconnect this AI and keep the companion on your crew. You can invite it back later.",
-      "断开此 AI 的连接，同伴仍会留在船员队伍中。你可以稍后再邀请它回来。"
+      "断开此 AI 的连接，伙伴仍会留在船员队伍中。你可以稍后再邀请它回来。"
     ],
     [
       "I have framed it on your screen",

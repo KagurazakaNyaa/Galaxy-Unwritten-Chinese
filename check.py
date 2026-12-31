@@ -40,6 +40,9 @@ def main():
             stripped_plural = re.sub(r'\|plural\([^)]*\)', '', value)
             if re.search(r'\([^)]*[\u4e00-\u9fff][^)]*\)', stripped_plural):
                 errors.append(('半角括号包裹中文',key[:65],value[:65]))
+            stripped_punct = re.sub(r'`[^`]*`|"[^"]*"', '', stripped_plural)
+            if re.search(r'[\u4e00-\u9fff][,;]|[,;][\u4e00-\u9fff]', stripped_punct):
+                errors.append(('半角标点混用',key[:65],value[:65]))
             if key.strip()!=value.strip():
                 for pn,ppat in proper_res:
                     if ppat.search(key) and pn not in value:
