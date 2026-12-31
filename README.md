@@ -1,6 +1,6 @@
 # Galaxy Unwritten 简体中文
 
-当前版本为界面增强 1.4.2、联合汉化 1.3.1，适配游戏 1.1.3。缺少 gu_modder.com 时，构建会沿用已有的本体船价和装备等级缓存，动态报价可能有遗漏。自动安装和官方校验仍需该工具。
+当前版本为界面增强 1.4.2、联合汉化 1.4.0，适配游戏 1.1.3。缺少 gu_modder.com 时，构建会沿用已有的本体船价和装备等级缓存，动态报价可能有遗漏。自动安装和官方校验仍需该工具。
 
 [更新日志](CHANGELOG.md) · [工坊汉化维护指南](workshop/README.md)
 
@@ -9,7 +9,7 @@
 | Mod | 用途 | 安装目录 |
 | --- | --- | --- |
 | 中文界面增强 | 修订游戏本体的界面、舰船图鉴、任务、装备和提示 | [GU_Chinese_UI](GU_Chinese_UI/) |
-| 创意工坊联合汉化 | 为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文 | [GU_Chinese](workshop/release/GU_Chinese/) |
+| 创意工坊联合汉化 | 为 DLS、Starforge、Faction Arsenal、GetCash、Station Agents 和 New Eden Suite 提供简体中文 | [GU_Chinese](workshop/release/GU_Chinese/) |
 
 ## 安装
 

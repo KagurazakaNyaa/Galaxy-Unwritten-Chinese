@@ -76,6 +76,7 @@ def main():
             errors.append(('保险译名不一致',row['id']))
     workshop=data.parents[4]/'workshop/content/5489350'
     mod_count=0
+    ship_names=read(root/'ships.json')
     for source in (root/'workshop/source').glob('*.json'):
         path=workshop/source.stem/'Data/Sandbox/ship_classes.json'
         if not path.exists():
@@ -85,7 +86,16 @@ def main():
             row['name'] for row in rows if row.get('name') and row['name'] not in ('DLS Mining Drone','Unknown Titan Behemoth'))
         for row in rows:
             name=row.get('name','').strip()
-            if name and name not in ('DLS Mining Drone','Unknown Titan Behemoth') and merged.get(name)!=name:
+            expected=name
+            if source.stem=='3860398622':
+                # Liveries reuse the base game's localized model and append the faction.
+                livery=re.fullmatch(r'(.+) \((Orion|Helion|Varda|Meridian|Caldera)\)',name)
+                if livery:
+                    model,faction=livery.groups()
+                    expected=f'{ship_names.get(model,model)}（{faction}）'
+                elif name.endswith(' Corvette'):
+                    expected=name+'（轻护舰）'
+            if name and name not in ('DLS Mining Drone','Unknown Titan Behemoth') and merged.get(name)!=expected:
                 errors.append(('工坊舰名未保留',name))
             mod_count+=1
             for field in ('name','role','manufacturer','description'):

@@ -8,7 +8,7 @@ def generate(w,game,src,read,write):
    if result[k]!=v:raise ValueError(k)
    return
   counts[group]+=1;result[k]=v
- a='3860569088';b='3860913097';t='3860316957'
+ a='3860569088';b='3860913097'
  def lua(i,f):return (w/i/'Scripts'/f).read_text('utf-8-sig')
  if (w/a/'mod.json').exists():
   data=lua(a,'01_data.lua')
@@ -30,12 +30,6 @@ def generate(w,game,src,read,write):
   quotas.update(int(q*1.25) for q in list(quotas))
   for q in quotas:
    for n in {0,q//2,q}:add('sales',f'Sold: {n} / {q} Cr',f'销售额：{n} / {q} 信用点')
- if (w/t/'mod.json').exists():
-  names=read(src/(t+'.json'))
-  for prefix in re.findall('prefix = "(.*?)"',lua(t,'titans.lua')):
-   for n in range(1,101):
-    tag='- I II III IV V VI VII VIII IX X'.split()[n] if n<=10 else str(n)
-    add('titans',prefix+' '+tag,names[prefix]+' '+tag)
  if (w/b/'mod.json').exists():
   ne=lua(b,'01_ne_data.lua');z=read(src/(b+'.json'))
   for cost,label in re.findall(r'cost = (\d+),\s+label = "([^"]+)"',ne)+[(re.search(r'CLONE_BACKUP_COST = (\d+)',ne)[1],'Activate Clone Backup (protects implants once)')]:
@@ -65,7 +59,7 @@ def generate(w,game,src,read,write):
      for en,zh in [('Received','获得'),('Dropped','掉落')]:
       for nm in {name,z[name]}:add('gear',f'{en}: {nm} ({item}).',f'{zh}：{z[name]}（{item}）。')
   prices={k:v[0] for k,v in refs['ships'].items()}
-  for i in ('3858888819','3860315666',t):
+  for i in ('3858888819','3860315666','3860398622'):
    p=w/i/'Data/Sandbox/ships.json'
    if p.exists():
     for r in read(p):

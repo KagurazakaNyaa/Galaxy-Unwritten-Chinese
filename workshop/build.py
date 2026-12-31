@@ -49,6 +49,13 @@ for file in sorted(src.glob('*.json')):
  i=file.stem
  d=w/i
  if not (d/'mod.json').exists():
+  # Keep standalone GetCash messages available even without a local subscription.
+  if i=='3860409863':
+   ids.append('GetCash')
+   for k,z in read(file).items():
+    if k in base or k in other:continue
+    if not z or tokens(k)!=tokens(z) or out.setdefault(k,z)!=z:errors.append([i,k,z])
+   continue
   print('Missing, skipped:',i)
   continue
  meta=read(d/'mod.json')
@@ -64,6 +71,12 @@ for file in sorted(src.glob('*.json')):
   elif p.suffix=='.lua':
    for no,line in enumerate(p.read_text('utf-8-sig').splitlines(),1):
     if line.lstrip().startswith('--'):continue
+    # The catalogue stores seven fields per row. Only the second is a display name.
+    if p.name=='FA_Catalogue41.lua' and '{"' in line:
+     row=re.findall(r'"([^"]*)"',line)
+     if len(row)==7 and row[6].startswith(row[0].lower()+' '):
+      if ' ' in row[1] or row[1] in dic:keys.add(row[1])
+      continue
     if '..' in line.replace('...','') and '"' in line:dynamic.append([i,p.name,no,line.strip()])
     for m in re.finditer(r'''(["'])(.*?)(?<!\\)\1''',line):
      s=m[2]
@@ -99,7 +112,7 @@ write(root/'report.json',report)
 write(root/'pending.json',pending)
 print('Pairs:',len(out),'Pending:',sum(map(len,pending.values())),'Conflicts:',len(conflicts),'Errors:',len(errors))
 if errors or pending or not out:raise SystemExit('Check report.json and pending.json. Build stopped.')
-manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.3.1',author='GU 中文社区',description='为 DLS、Starforge、Faction Titans、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.0.9',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
+manifest=dict(id='gu.community.chinese',name='Galaxy Unwritten 创意工坊联合汉化',version='1.4.0',author='GU 中文社区',description='为 DLS、Starforge、Faction Arsenal、GetCash、Station Agents 和 New Eden Suite 提供简体中文。仅需启用所用的原模组。',format=2,game_version='1.1.3',enabled=True,order=9999,requires=[],load_after=ids,tags=[])
 loc=dict(culture='zh-Hans',name='简体中文',pairs=sorted(out.items()))
 files={'mod.json':manifest,'Localization/zh-Hans.json':loc}
 for name,data in files.items():write(release/name,data)
