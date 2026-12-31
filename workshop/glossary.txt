@@ -1,6 +1,6 @@
 Credits 信用点
 Loyalty Points / LP 忠诚点
-New Eden Merits 新伊甸功勋
+New Eden Merits New Eden 功勋
 Agent 代理人
 Standing 声望
 DED Escalation DED 远征
@@ -10,6 +10,8 @@ Faction 势力
 Rare / Epic / Legendary 稀有 / 史诗 / 传奇
 Deadspace 死亡空间
 Officer 军官
-Jita 吉他
-Starforge Industries 星铸工业
-DLS Industries DLS 工业集团
+Jita Jita
+Starforge Industries Starforge Industries
+DLS Industries DLS Industries
+DLS Industrial Federation DLS Industrial Federation
+DLS Prime DLS Prime

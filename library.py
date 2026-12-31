@@ -15,7 +15,10 @@ def digest(text):
 def ship_words(values):
     return set(re.findall(r'[A-Za-z]+', ' '.join(values)))
 
+proper_names = json.loads((root/'proper-names.json').read_text('utf8'))
+proper_pattern = re.compile(r'(?<![A-Za-z])(?:' + '|'.join(map(re.escape, sorted(proper_names, key=len, reverse=True))) + r')(?![A-Za-z])')
 def unexpected_text(value, allowed):
+    value = proper_pattern.sub(' ', value)
     value = value.replace(' m3 ', ' ').replace(' X 形', ' 形')
     return bool(ship_words([value]) - allowed or re.search(r'[\u2160-\u217f�]',value))
 
@@ -32,9 +35,9 @@ def audit(merged, errors):
             value = merged[key]
             if not value.strip() or unexpected_text(value, allowed):
                 errors.append(('图鉴未识别英文或缺字',ship,field,value[:52]))
-    for name in ('Helion Concord','Meridian Union','Orion Free Worlds','Caldera Syndicate','Varda Dominion'):
-        if not re.search(r'[一-龥]',merged.get(name,'')):
-            errors.append(('势力词典缺少中文',name))
+    for name in proper_names:
+        if name in merged and merged[name] != name:
+            errors.append(('专名未保留',name,merged[name]))
     for folder in (root/'GU_Chinese_UI',root/'workshop/release/GU_Chinese'):
         for path in (folder/'Data').rglob('*.json'):
             errors.append(('禁止跨语言数据覆盖',str(path)))

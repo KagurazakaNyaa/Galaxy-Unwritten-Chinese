@@ -28,7 +28,7 @@
     ],
     [
       "Rift Brood",
-      "裂隙虫群"
+      "Rift Brood"
     ],
     [
       "Spinal Railgun",
@@ -132,7 +132,7 @@
     ],
     [
       "The Rift Brood",
-      "裂隙虫群"
+      "The Rift Brood"
     ],
     [
       "Brood Swarmer",
@@ -276,7 +276,7 @@
     ],
     [
       "The great rift portal of the Rift Brood: a tear in space with a white-hot core, held open by a living ring of chitin segments with lime light burning between them. Great mandibles and palps reach round from the frame; skin frills fan out behind it. While it stands, the swarms keep coming.",
-      "裂隙虫群的巨型传送门中央白热，一圈活体几丁质甲片撑开空间裂口，缝隙间透出黄绿色光芒。巨颚和触须从环上探出，后方的膜褶呈扇形展开。只要传送门尚在，虫群就会源源不断地涌入。"
+      "Rift Brood 的巨型传送门中央白热，一圈活体几丁质甲片撑开空间裂口，缝隙间透出黄绿色光芒。巨颚和触须从环上探出，后方的膜褶呈扇形展开。只要传送门尚在，虫群就会源源不断地涌入。"
     ],
     [
       "Faction Headquarters",
@@ -284,7 +284,7 @@
     ],
     [
       "Solace Dynamics keeps the griffin in the outline, not in the parts: broad armoured shoulders, a pinched waist and heavy haunches, a deep machinery trench along both flanks, and a hooked beak - an armoured hood bent down over the jaw that holds the spinal rail. Two thick swept casemate wings carry four cannon turrets, with layered armour blades folded behind them like feathers. Two heavy turrets forward, a stepped citadel under a raked crest, missile cells aft, and an engine block with the red reactor throat between two drive nacelles. It hunts destroyers.",
-      "慰藉动力把狮鹫留在了轮廓里，而不是零件上：宽阔的装甲双肩、收紧的腰身和厚重的后腿，两侧各有一道深深的机械沟槽，还有一只弯钩状的喙——一块向下弯折的装甲罩，盖住承载舰脊磁轨炮的下颚。两片厚实的后掠炮廓翼载着四门加农炮塔，层叠的装甲刃片像羽毛一样折在其后。前部两门重型炮塔，倾斜冠脊下是阶梯状堡垒，后部是导弹发射单元，引擎段的两个引擎舱之间是红色的反应堆喉口。它专猎驱逐舰。"
+      "Solace Dynamics 把狮鹫留在了轮廓里，而不是零件上：宽阔的装甲双肩、收紧的腰身和厚重的后腿，两侧各有一道深深的机械沟槽，还有一只弯钩状的喙——一块向下弯折的装甲罩，盖住承载舰脊磁轨炮的下颚。两片厚实的后掠炮廓翼载着四门加农炮塔，层叠的装甲刃片像羽毛一样折在其后。前部两门重型炮塔，倾斜冠脊下是阶梯状堡垒，后部是导弹发射单元，引擎段的两个引擎舱之间是红色的反应堆喉口。它专猎驱逐舰。"
     ],
     [
       "BEAK AND RAIL",
@@ -324,7 +324,7 @@
     ],
     [
       "Pick a module family on the left. A Rhakhar, Axiom or Rift Brood family is a standalone entry: changing a human family never reaches it, and the other way round.",
-      "在左侧选择一个模块系列。拉卡尔、公理或裂隙虫群系列是独立条目：更改人类系列不会影响它们，反之亦然。"
+      "在左侧选择一个模块系列。Rhakhar、Axiom 或 Rift Brood 系列是独立条目：更改人类系列不会影响它们，反之亦然。"
     ],
     [
       "Hull Panels",
@@ -416,7 +416,7 @@
     ],
     [
       "Rift Brood creatures nest in it",
-      "裂隙虫群生物在其中筑巢"
+      "Rift Brood 生物在其中筑巢"
     ],
     [
       "A Brood rift is forming in %s. Fly there with %s's wing; the leader scans it from 3 km (%.0f s) - it may collapse, or tear open and let Brood fighters through.",
@@ -504,7 +504,7 @@
     ],
     [
       "The Rift Brood (0-1): rifts every 20-40 min (was 40-80, both over the pressure), a party of 5 moves on (was 8) and any party after 30 quiet minutes, the nests breed twice as fast, they strike at 1.0x (was 1.3x), stay while fighting, a share of their fire on stations.",
-      "裂隙虫群（0–1）：裂隙每 20 至 40 分钟出现一次（原为 40 至 80 分钟，间隔均按压力系数折算）。虫群集结至 5 只即出发（原为 8 只），平静 30 分钟后无论规模大小都会出发。巢穴繁殖速度翻倍，攻击倍率为 1.0（原为 1.3）。交战时虫群会留在原地，分出部分火力攻击空间站。"
+      "The Rift Brood（0–1）：裂隙每 20 至 40 分钟出现一次（原为 40 至 80 分钟，间隔均按压力系数折算）。虫群集结至 5 只即出发（原为 8 只），平静 30 分钟后无论规模大小都会出发。巢穴繁殖速度翻倍，攻击倍率为 1.0（原为 1.3）。交战时虫群会留在原地，分出部分火力攻击空间站。"
     ],
     [
       "News: a Brood swarm of %d moves on from %s to %s (%s).",
@@ -632,7 +632,7 @@
     ],
     [
       "The Rift Brood are here from the start: rifts, swarms and nests.",
-      "裂隙虫群从一开始就在：裂隙、虫群和巢穴。"
+      "The Rift Brood 从一开始就在：裂隙、虫群和巢穴。"
     ],
     [
       "%d jump%s out",
@@ -1096,19 +1096,19 @@
     ],
     [
       "A long ivory blade with sand-gold bands: a narrow foredeck ending in a three-pronged bow, wings swept back around a raised command deck, three drive bells between the tail fins. The Helion Concord's corvette outruns and out-turns every other power's, and the railgun in its bow reaches further than a patrol boat's guns - but its plating and shield are thin, and it carries no cannon turret, only point-defence lasers: it must point its bow at what it fights. Only the Helion Concord's yards build it.",
-      "一柄细长的象牙色利刃，配沙金色条带：狭窄的前甲板收成三叉船首，机翼后掠环绕着升高的指挥甲板，尾翼之间是三个引擎喷口。赫利昂协约的轻护舰无论速度还是转向都胜过其他强权，船首的磁轨炮射程超过巡逻艇的火炮——但装甲和护盾很薄，也没有加农炮塔，只有点防御激光：必须把船首对准对手作战。只有赫利昂协约的船坞才造它。"
+      "一柄细长的象牙色利刃，配沙金色条带：狭窄的前甲板收成三叉船首，机翼后掠环绕着升高的指挥甲板，尾翼之间是三个引擎喷口。Helion Concord 的轻护舰无论速度还是转向都胜过其他强权，船首的磁轨炮射程超过巡逻艇的火炮——但装甲和护盾很薄，也没有加农炮塔，只有点防御激光：必须把船首对准对手作战。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The heavy sister of the Brightspear: a broad ivory wedge under a stepped command tower, five drive bells across its stern and three barrels in its bow. The Helion Concord builds it for the fights its lighter corvettes must run from - a twin railgun forward, a cannon turret under the bow and the thickest plating its yards put on a corvette. It is the slowest Helion corvette and still quicker than a Cardinal. Only the Helion Concord's yards build it.",
-      "Brightspear 的重型姊妹舰：宽阔的象牙色楔形，上有阶梯式指挥塔，船尾排着五个引擎喷口，船首有三根炮管。赫利昂协约造它，是为了应对较轻的轻护舰只能逃避的战斗——前方双联磁轨炮，船首下方一座加农炮塔，还有船坞能给轻护舰装上的最厚装甲。它是最慢的赫利昂轻护舰，但仍快于 Cardinal。只有赫利昂协约的船坞才造它。"
+      "Brightspear 的重型姊妹舰：宽阔的象牙色楔形，上有阶梯式指挥塔，船尾排着五个引擎喷口，船首有三根炮管。Helion Concord 造它，是为了应对较轻的轻护舰只能逃避的战斗——前方双联磁轨炮，船首下方一座加农炮塔，还有船坞能给轻护舰装上的最厚装甲。它是最慢的 Helion 轻护舰，但仍快于 Cardinal。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "A needle of ivory between two swept sand-gold wing pods: the lightest hull the Helion Concord calls a corvette, and the fastest corvette in known space. A machinery trench runs the length of its spine to two drive bells, and a railgun lies under its bow. It scouts, runs messages and harries - nothing its size can catch it, and almost anything its size can break it: thin plating, a light shield, four point-defence lasers. Only the Helion Concord's yards build it.",
-      "一枚夹在两个后掠沙金色机翼舱之间的象牙色长针：赫利昂协约称之为轻护舰的最轻船体，也是已知空间最快的轻护舰。机械沟槽沿舰脊通向两个引擎喷口，船首下方有一门磁轨炮。它负责侦察、送信和袭扰——同级别的无人追得上它，同级别的几乎都能击毁它：装甲薄，护盾轻，四门点防御激光。只有赫利昂协约的船坞才造它。"
+      "一枚夹在两个后掠沙金色机翼舱之间的象牙色长针：Helion Concord 称之为轻护舰的最轻船体，也是已知空间最快的轻护舰。机械沟槽沿舰脊通向两个引擎喷口，船首下方有一门磁轨炮。它负责侦察、送信和袭扰——同级别的无人追得上它，同级别的几乎都能击毁它：装甲薄，护盾轻，四门点防御激光。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "A long ivory lens with a single railgun tube in its bow and a stepped command tower two thirds of the way aft: the Helion Concord's fast destroyer keeps pace with frigates and turns like one. It strikes with the railgun and one heavy turret, then leaves before a battle line can answer - its plating is the thinnest of any destroyer and its shield a set lighter than the Amarath's. Only the Helion Concord's yards build it.",
-      "一枚细长的象牙色透镜，船首有一根磁轨炮管，阶梯式指挥塔位于后三分之二处：赫利昂协约的快速驱逐舰能跟上护卫舰，转向也像护卫舰。它以磁轨炮和一座重型炮塔出击，在战列线回应之前离开——它的装甲是所有驱逐舰中最薄的，护盾比 Amarath 低一档。只有赫利昂协约的船坞才造它。"
+      "一枚细长的象牙色透镜，船首有一根磁轨炮管，阶梯式指挥塔位于后三分之二处：Helion Concord 的快速驱逐舰能跟上护卫舰，转向也像护卫舰。它以磁轨炮和一座重型炮塔出击，在战列线回应之前离开——它的装甲是所有驱逐舰中最薄的，护盾比 Amarath 低一档。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "RAILGUN BOW",
@@ -1116,87 +1116,87 @@
     ],
     [
       "A broad ivory shield of a ship: a wide, flat foredeck, a mushroom deck under the command tower and a railgun in the mouth of its bow. The Goldwarden is the Helion Concord's answer to a battle line - the thickest plating its yards build and the heaviest shield a Helion destroyer carries, at the price of the speed its sisters live by. It still outruns an Amarath, but it carries only a third of her heavy guns. Only the Helion Concord's yards build it.",
-      "一面宽阔的象牙色盾牌般的飞船：宽而平的前甲板，指挥塔下是蘑菇形甲板，船首口部装有一门磁轨炮。Goldwarden 是赫利昂协约对战列线的回答——船坞所能造的最厚装甲，赫利昂驱逐舰所载的最重护盾，代价是姊妹舰赖以生存的速度。它仍然快于 Amarath，但重炮只有她的三分之一。只有赫利昂协约的船坞才造它。"
+      "一面宽阔的象牙色盾牌般的飞船：宽而平的前甲板，指挥塔下是蘑菇形甲板，船首口部装有一门磁轨炮。Goldwarden 是 Helion Concord 对战列线的回答——船坞所能造的最厚装甲，Helion 驱逐舰所载的最重护盾，代价是姊妹舰赖以生存的速度。它仍然快于 Amarath，但重炮只有她的三分之一。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The destroyer the Coronal family is named for: a long ivory spearhead that widens into two broad aft wings under a low command citadel, eight drive bells in its stern and two railgun tubes under its bow. It is the Helion Concord's ship of the line - three heavy turrets on its spine and shoulders and the twin railgun give it the hardest punch of any Helion destroyer, and it still outruns an Amarath. Its plating and shield are a step under hers. Only the Helion Concord's yards build it.",
-      "Coronal 系列得名的驱逐舰：长长的象牙色矛头，在低矮的指挥堡垒下展开成两片宽阔的后翼，船尾有八个引擎喷口，船首下方是两根磁轨炮管。它是赫利昂协约的主力舰——舰脊和两肩上的三座重型炮塔加双联磁轨炮，使它成为火力最强的赫利昂驱逐舰，而且仍快于 Amarath。它的装甲和护盾比她低一档。只有赫利昂协约的船坞才造它。"
+      "Coronal 系列得名的驱逐舰：长长的象牙色矛头，在低矮的指挥堡垒下展开成两片宽阔的后翼，船尾有八个引擎喷口，船首下方是两根磁轨炮管。它是 Helion Concord 的主力舰——舰脊和两肩上的三座重型炮塔加双联磁轨炮，使它成为火力最强的 Helion 驱逐舰，而且仍快于 Amarath。它的装甲和护盾比她低一档。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The battleship the Helion Concord sends when a fleet calls for help: a long ivory hull with a sand-gold trench down its foredeck, a stepped citadel aft and six drive bells that make it the fastest battleship in known space. Three heavy turrets stand along its spine and two railgun tubes lie under its bow. It pays for that speed in guns: fourteen turrets where a Juggernaut carries twenty-one, a lighter shield, and no torpedoes. Only the Helion Concord's yards build it.",
-      "舰队求援时赫利昂协约派出的战列舰：长长的象牙色船体，前甲板有一道沙金色沟槽，后部是阶梯式堡垒，六个引擎喷口使它成为已知空间最快的战列舰。三座重型炮塔沿舰脊排开，船首下方是两根磁轨炮管。速度的代价是火炮：十四座炮塔，而 Juggernaut 载有二十一座，护盾更轻，也没有鱼雷。只有赫利昂协约的船坞才造它。"
+      "舰队求援时 Helion Concord 派出的战列舰：长长的象牙色船体，前甲板有一道沙金色沟槽，后部是阶梯式堡垒，六个引擎喷口使它成为已知空间最快的战列舰。三座重型炮塔沿舰脊排开，船首下方是两根磁轨炮管。速度的代价是火炮：十四座炮塔，而 Juggernaut 载有二十一座，护盾更轻，也没有鱼雷。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The battleship the Zenith family is named for: a broad ivory hull that narrows to a forked bow, stepped decks rising to a command citadel far aft and eight drive mouths in its stern. It is the Helion Concord's line of battle - five heavy turrets on its foredeck and midship plates, a twin railgun under the fork - and it is still a fifth quicker than a Juggernaut. It carries no torpedoes and fewer secondary guns than she does. Only the Helion Concord's yards build it.",
-      "Zenith 系列得名的战列舰：宽阔的象牙色船体收成分叉船首，阶梯式甲板一路升到远在后部的指挥堡垒，船尾有八个引擎口。它是赫利昂协约的战列线——前甲板和舰体中部装甲上有五座重型炮塔，分叉之下是双联磁轨炮——速度仍比 Juggernaut 快五分之一。它没有鱼雷，副炮也比她少。只有赫利昂协约的船坞才造它。"
+      "Zenith 系列得名的战列舰：宽阔的象牙色船体收成分叉船首，阶梯式甲板一路升到远在后部的指挥堡垒，船尾有八个引擎口。它是 Helion Concord 的战列线——前甲板和舰体中部装甲上有五座重型炮塔，分叉之下是双联磁轨炮——速度仍比 Juggernaut 快五分之一。它没有鱼雷，副炮也比她少。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The heaviest warship the Helion Concord builds short of a flagship: a long ivory hull with a sand-gold spine, a command citadel over broad aft wings and a round stern ringed with drive bells. Six heavy turrets sit in level pockets cut into its sloping deck, and one great railgun lies under its bow. It is the slowest Helion battleship and the best protected, its shield a module above a Juggernaut's - though it carries no torpedoes. Only the Helion Concord's yards build it.",
-      "赫利昂协约除旗舰外建造的最重战舰：长长的象牙色船体，沙金色舰脊，宽阔后翼之上是指挥堡垒，圆形船尾环绕着引擎喷口。六座重型炮塔位于倾斜甲板上切出的平整凹槽中，船首下方是一门巨型磁轨炮。它是最慢的赫利昂战列舰，也是防护最好的，护盾比 Juggernaut 高一级——不过它没有鱼雷。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 除旗舰外建造的最重战舰：长长的象牙色船体，沙金色舰脊，宽阔后翼之上是指挥堡垒，圆形船尾环绕着引擎喷口。六座重型炮塔位于倾斜甲板上切出的平整凹槽中，船首下方是一门巨型磁轨炮。它是最慢的 Helion 战列舰，也是防护最好的，护盾比 Juggernaut 高一级——不过它没有鱼雷。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The Helion Concord's dreadnought and the heart of its battle fleet: two kilometres of ivory plate, a long trench down its foredeck, terraced decks rising to a command tower and broad aft wings over six drive mouths. Eight heavy turrets line its spine and wings and a twin railgun lies in the pod under its bow. It is a flagship built to fight in the line rather than to carry fighters, and even it is quicker than the battleships of the other powers. Only the Helion Concord's yards build it.",
-      "赫利昂协约的无畏舰，战斗舰队的核心：两公里长的象牙色装甲板，前甲板一道长沟槽，梯田式甲板升向指挥塔，宽阔后翼之下是六个引擎口。八座重型炮塔排列在舰脊和机翼上，船首下方的舱体里是双联磁轨炮。这是一艘为列阵作战而造、而非搭载战斗机的旗舰，即便如此，它也快于其他强权的战列舰。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的无畏舰，战斗舰队的核心：两公里长的象牙色装甲板，前甲板一道长沟槽，梯田式甲板升向指挥塔，宽阔后翼之下是六个引擎口。八座重型炮塔排列在舰脊和机翼上，船首下方的舱体里是双联磁轨炮。这是一艘为列阵作战而造、而非搭载战斗机的旗舰，即便如此，它也快于其他强权的战列舰。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The Helion Concord's armoured flagship: a great ivory shell with sand-gold blazes that sweeps back from a slim bow into two vast armoured wings over the drive gondola, a command tower between them. It is the one Helion ship built to stand and take fire - the thickest plating its yards have ever laid, a full flagship shield - and the slowest ship in its fleet for it. Six heavy turrets and a single railgun are fewer guns than a Solstice carries. Only the Helion Concord's yards build it.",
-      "赫利昂协约的装甲旗舰：带沙金色标记的巨大象牙色外壳，从纤细的船首向后扫成两片巨大的装甲翼，覆在引擎吊舱之上，两翼之间是指挥塔。这是唯一一艘为硬抗炮火而造的赫利昂飞船——船坞铺设过的最厚装甲，完整的旗舰护盾——因此也是舰队中最慢的。六座重型炮塔加一门磁轨炮，火炮比 Solstice 少。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的装甲旗舰：带沙金色标记的巨大象牙色外壳，从纤细的船首向后扫成两片巨大的装甲翼，覆在引擎吊舱之上，两翼之间是指挥塔。这是唯一一艘为硬抗炮火而造的 Helion 飞船——船坞铺设过的最厚装甲，完整的旗舰护盾——因此也是舰队中最慢的。六座重型炮塔加一门磁轨炮，火炮比 Solstice 少。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The Helion Concord's armed freighter: a broad ivory hull pinched at the waist like an hourglass, four round gun plates down its spine and a twin barrel under the chin. It hauls a good deal less than a Mule and it is no warship - the plating is a freighter's - but a cannon, five point-defence lasers and a light railgun make a raider think twice, and the Concord sends it where it will not spare an escort. Only the Helion Concord's yards build it.",
-      "赫利昂协约的武装货船：宽阔的象牙色船体，腰部像沙漏一样收窄，舰脊有四块圆形炮位板，下颌下是一对炮管。它的运量远不如 Mule，也算不上战舰——装甲是货船的水平——但一门加农炮、五门点防御激光和一门轻型磁轨炮，足以让袭击者三思，协约把它派往无法抽调护航的地方。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的武装货船：宽阔的象牙色船体，腰部像沙漏一样收窄，舰脊有四块圆形炮位板，下颌下是一对炮管。它的运量远不如 Mule，也算不上战舰——装甲是货船的水平——但一门加农炮、五门点防御激光和一门轻型磁轨炮，足以让袭击者三思，协约把它派往无法抽调护航的地方。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The Helion Concord's armed heavy freighter: a long ivory hull of stepped cargo lobes along a dark machinery spine, a twin barrel under the bow and eight drive bells in square housings aft. It carries well over half of what a Caravan does, a little faster, behind plating just short of the Caravan's - and three cannons, six point-defence lasers and a railgun see that it arrives. The Concord sends it where a convoy cannot be spared. Only the Helion Concord's yards build it.",
-      "赫利昂协约的武装重型货船：长长的象牙色船体，沿深色机械舰脊排着阶梯式货物舱体，船首下方是一对炮管，尾部是方形外壳里的八个引擎喷口。它的载货量远超 Caravan 的一半，速度略快，装甲只比 Caravan 略薄——三门加农炮、六门点防御激光和一门磁轨炮保证它安全抵达。协约把它派往无法抽调护航队的地方。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的武装重型货船：长长的象牙色船体，沿深色机械舰脊排着阶梯式货物舱体，船首下方是一对炮管，尾部是方形外壳里的八个引擎喷口。它的载货量远超 Caravan 的一半，速度略快，装甲只比 Caravan 略薄——三门加农炮、六门点防御激光和一门磁轨炮保证它安全抵达。协约把它派往无法抽调护航队的地方。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The Varda Dominion's gun frigate: a forked graphite bow with a needle barrel on each prong, broad bordeaux fields over the hull, a squat tower and six slot drives in armoured housings. The quickest of the Dominion's frigates and still slower than most, it opens a fight with its twin railguns and finishes it with five cannons, seven point-defence lasers covering it. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的炮击护卫舰：分叉的石墨色船首，每根叉上各有一根针状炮管，船体上铺着宽阔的波尔多红区块，矮墩的塔楼，装甲外壳里有六台缝隙引擎。它是统治领最快的护卫舰，但仍慢于大多数同级——以双联磁轨炮开战，再用五门加农炮收尾，七门点防御激光为其掩护。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的炮击护卫舰：分叉的石墨色船首，每根叉上各有一根针状炮管，船体上铺着宽阔的波尔多红区块，矮墩的塔楼，装甲外壳里有六台缝隙引擎。它是统治领最快的护卫舰，但仍慢于大多数同级——以双联磁轨炮开战，再用五门加农炮收尾，七门点防御激光为其掩护。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's gun corvette: a broad graphite arrowhead with bordeaux plates on its shoulders, twin barrels under the bow and four round drives in armoured nacelles. Slower than the patrol cutters of the other powers and harder to break, it carries the punch of a much bigger ship - twin railguns, a keel cannon and six point-defence lasers. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的炮击轻护舰：宽阔的石墨色箭头，肩部有波尔多红板块，船首下方是双炮管，装甲引擎舱里有四台圆形引擎。它比其他强权的巡逻艇慢，却更难击破，火力堪比更大的飞船——双联磁轨炮、一门龙骨加农炮和六门点防御激光。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的炮击轻护舰：宽阔的石墨色箭头，肩部有波尔多红板块，船首下方是双炮管，装甲引擎舱里有四台圆形引擎。它比其他强权的巡逻艇慢，却更难击破，火力堪比更大的飞船——双联磁轨炮、一门龙骨加农炮和六门点防御激光。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's escort corvette: a graphite arrowhead on two armoured engine nacelles with blood-red plates along its shoulders and a pair of thin barrels under the bow. A little quicker than the Sable and lighter armoured, it screens the Varda line against fighters and missiles with eight point-defence lasers, and its twin railguns still hit like a frigate's. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的护航轻护舰：石墨色箭头，架在两个装甲引擎舱上，肩部有血红色板块，船首下方是一对细炮管。它比 Sable 略快，装甲更轻，以八门点防御激光为瓦尔达战列线抵御战斗机和导弹，双联磁轨炮的威力仍不亚于护卫舰。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的护航轻护舰：石墨色箭头，架在两个装甲引擎舱上，肩部有血红色板块，船首下方是一对细炮管。它比 Sable 略快，装甲更轻，以八门点防御激光为 Varda 战列线抵御战斗机和导弹，双联磁轨炮的威力仍不亚于护卫舰。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's artillery destroyer: a long graphite blade with blood-red plates down its spine, a stepped command tower amidships and nine round drives in armoured housings at its stern. Slower than the destroyers of the other powers and heavier armoured, it carries a twin spinal railgun in its bow and three heavy cannon turrets - a ship built to end a battle line's argument. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的炮击驱逐舰：长长的石墨色刀锋，舰脊上有血红色板块，舰体中部是阶梯式指挥塔，船尾装甲外壳里有九台圆形引擎。它比其他强权的驱逐舰慢，装甲更重，船首有一门双联舰脊磁轨炮和三座重型加农炮塔——为终结战列线之争而造。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的炮击驱逐舰：长长的石墨色刀锋，舰脊上有血红色板块，舰体中部是阶梯式指挥塔，船尾装甲外壳里有九台圆形引擎。它比其他强权的驱逐舰慢，装甲更重，船首有一门双联舰脊磁轨炮和三座重型加农炮塔——为终结战列线之争而造。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's armoured destroyer: a broad graphite hull pinched at the waist, blood-red plates on its bow and aft shoulders and a tall command tower amidships, driven by two great round engines in its stern. The slowest destroyer of any power and the hardest to break, it stands in the battle line and takes the blows meant for others while its heavy cannons and the twin railgun under its bow answer them. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的装甲驱逐舰：宽阔的石墨色船体，腰部收窄，船首和后肩有血红色板块，舰体中部是高高的指挥塔，由船尾两台巨大的圆形引擎推动。它是所有强权中最慢的驱逐舰，也最难击破，立于战列线中承受本该落在别人身上的打击，同时以重型加农炮和船首下的双联磁轨炮还击。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的装甲驱逐舰：宽阔的石墨色船体，腰部收窄，船首和后肩有血红色板块，舰体中部是高高的指挥塔，由船尾两台巨大的圆形引擎推动。它是所有强权中最慢的驱逐舰，也最难击破，立于战列线中承受本该落在别人身上的打击，同时以重型加农炮和船首下的双联磁轨炮还击。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's heavy battleship: a vast graphite wedge with a blood-red field running the length of its deck, a stepped citadel rising amidships and four round drives in its stern. Slower than any other power's battleship and armoured beyond them all, it carries six heavy cannon turrets and a twin railgun under its bow - the throne of the Varda battle line. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的重型战列舰：巨大的石墨色楔形，血红色区块贯穿整个甲板，舰体中部升起阶梯式堡垒，船尾有四台圆形引擎。它比任何其他强权的战列舰都慢，装甲则超过它们所有——六座重型加农炮塔，船首下方是双联磁轨炮——瓦尔达战列线的王座。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的重型战列舰：巨大的石墨色楔形，血红色区块贯穿整个甲板，舰体中部升起阶梯式堡垒，船尾有四台圆形引擎。它比任何其他强权的战列舰都慢，装甲则超过它们所有——六座重型加农炮塔，船首下方是双联磁轨炮——Varda 战列线的王座。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's line battleship: a long graphite blade with a blood-red field down its foredeck and a towering stepped citadel aft, four round drives in its flat stern. It is the battleship the Varda Admiralty builds in numbers - slower than the other powers' battleships, better armed than most, with four heavy cannons on its foredeck and a twin railgun in the needles under its bow. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的战列线战列舰：长长的石墨色刀锋，前甲板有一片血红色区块，后部是高耸的阶梯式堡垒，平整的船尾有四台圆形引擎。这是瓦尔达海军部成批建造的战列舰——比其他强权的战列舰慢，火力却强于多数，前甲板有四门重型加农炮，船首下的针状炮管里是双联磁轨炮。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的战列线战列舰：长长的石墨色刀锋，前甲板有一片血红色区块，后部是高耸的阶梯式堡垒，平整的船尾有四台圆形引擎。这是 Varda Admiralty 成批建造的战列舰——比其他强权的战列舰慢，火力却强于多数，前甲板有四门重型加农炮，船首下的针状炮管里是双联磁轨炮。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's siege battleship: a long graphite hull with blood-red chevrons down its decks, a stepped citadel aft and round drives deep in its stern. It keeps pace with other powers' battleships - the only Varda battleship that does - and trades plating for guns: six heavy cannons, six cannons and a twin railgun under its bow make it the heaviest-hitting battleship in known space. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的攻城战列舰：长长的石墨色船体，各层甲板上有血红色人字纹，后部是阶梯式堡垒，船尾深处是圆形引擎。它能跟上其他强权的战列舰——这是唯一做得到的瓦尔达战列舰——并拿装甲换火炮：六门重型加农炮、六门加农炮和船首下的双联磁轨炮，使它成为已知空间火力最强的战列舰。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的攻城战列舰：长长的石墨色船体，各层甲板上有血红色人字纹，后部是阶梯式堡垒，船尾深处是圆形引擎。它能跟上其他强权的战列舰——这是唯一做得到的 Varda 战列舰——并拿装甲换火炮：六门重型加农炮、六门加农炮和船首下的双联磁轨炮，使它成为已知空间火力最强的战列舰。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The flagship of the Varda Dominion: a two-kilometre graphite blade with blood-red fields on its bow, a towering command citadel aft and great round drives in its stern block. It carries no fighters - only guns: ten heavy cannon turrets, five cannons, a screen of point-defence lasers and a twin railgun in the needles under its bow. Where the Imperator goes, the Varda Admiralty's admiral goes with it. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的旗舰：两公里长的石墨色刀锋，船首有血红色区块，后部是高耸的指挥堡垒，尾部引擎块里是巨大的圆形引擎。它不载战斗机——只有火炮：十座重型加农炮塔、五门加农炮、一圈点防御激光和船首针状炮管里的双联磁轨炮。Imperator 所到之处，瓦尔达海军部的海军上将便在其中。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的旗舰：两公里长的石墨色刀锋，船首有血红色区块，后部是高耸的指挥堡垒，尾部引擎块里是巨大的圆形引擎。它不载战斗机——只有火炮：十座重型加农炮塔、五门加农炮、一圈点防御激光和船首针状炮管里的双联磁轨炮。Imperator 所到之处，Varda Admiralty 的海军上将便在其中。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The fortress of the Varda Dominion: a two-kilometre graphite wedge with blood-red armour over its wing roots and a towering command block amidships, fourteen round drives along its stern and wing edges. It is the slowest ship of any navy and the hardest to kill - plated beyond any other hull, with eight heavy cannon turrets and a twin railgun under its bow. The Varda Admiralty sends it where a system must not fall. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的要塞：两公里长的石墨色楔形，翼根上是血红色装甲，舰体中部是高耸的指挥块，船尾和翼缘共有十四台圆形引擎。它是所有海军中最慢的飞船，也最难击杀——装甲超过任何其他船体，八座重型加农炮塔，船首下方是双联磁轨炮。瓦尔达海军部把它派往绝不能失守的星系。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的要塞：两公里长的石墨色楔形，翼根上是血红色装甲，舰体中部是高耸的指挥块，船尾和翼缘共有十四台圆形引擎。它是所有海军中最慢的飞船，也最难击杀——装甲超过任何其他船体，八座重型加农炮塔，船首下方是双联磁轨炮。Varda Admiralty 把它派往绝不能失守的星系。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Meridian Union's shield destroyer: a broad pearl-white wedge with sage-green fields sweeping down its wings, a domed bridge ringed with oval windows and ten round drives with turquoise throats in its stern. It keeps pace with any destroyer and carries a shield few of them can break, but its hull is light and its guns are modest - a twin railgun under the bow, one heavy cannon and a screen of point-defence lasers. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的护盾驱逐舰：宽阔的珍珠白楔形，机翼上铺着鼠尾草绿区块，圆顶舰桥环绕着椭圆舷窗，船尾有十台带青绿色喷口的圆形引擎。它的速度不亚于任何驱逐舰，护盾少有对手能击破，但船体轻，火炮也有限——船首下方一门双联磁轨炮、一座重型加农炮和一圈点防御激光。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的护盾驱逐舰：宽阔的珍珠白楔形，机翼上铺着鼠尾草绿区块，圆顶舰桥环绕着椭圆舷窗，船尾有十台带青绿色喷口的圆形引擎。它的速度不亚于任何驱逐舰，护盾少有对手能击破，但船体轻，火炮也有限——船首下方一门双联磁轨炮、一座重型加农炮和一圈点防御激光。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "The Dominion's breaching fighter: thick plate, two great drives and mass drivers with autocannons in its nose. It goes where the flak is thickest and stays there.",
-      "Warhawk 是瓦尔达统治领的突防战斗机。厚重的装甲下装着两台大型引擎，机首配有质量投射器和自动炮。它能突破密集的防空火力，在敌阵中持续作战。"
+      "Warhawk 是 Varda Dominion 的突防战斗机。厚重的装甲下装着两台大型引擎，机首配有质量投射器和自动炮。它能突破密集的防空火力，在敌阵中持续作战。"
     ],
     [
       "News: a GREAT RIFT is forming in %s - Brood capital ships and a nest will come through in about %.0f minutes.",
@@ -1208,11 +1208,11 @@
     ],
     [
       "News: the Rift Brood hold %s now (it was %s's) - their nest administers it.",
-      "News：裂隙虫群现已占据 %s（原属 %s）——其巢穴负责管辖。"
+      "News：Rift Brood 现已占据 %s（原属 %s）——其巢穴负责管辖。"
     ],
     [
       "News: the Rift Brood claim %s - their nest administers it.",
-      "News：裂隙虫群宣称占领 %s——其巢穴负责管辖。"
+      "News：Rift Brood 宣称占领 %s——其巢穴负责管辖。"
     ],
     [
       "News: the Rift Nest in %s is destroyed - no more Brood will hatch there.",
@@ -1288,7 +1288,7 @@
     ],
     [
       "Pirate clans (not the Ashen Reavers), guilds, companies, the Voidkin, the Rift Brood and the Rhakhar can be",
-      "海盗氏族（Ashen Reavers 除外）、公会、公司、虚空族、裂隙虫群和拉卡尔可以被"
+      "海盗氏族（Ashen Reavers 除外）、公会、公司、Voidkin、Rift Brood 和 Rhakhar 可以被"
     ],
     [
       "Unknown faction - new factions are not supported yet, the row is skipped",
@@ -1460,7 +1460,7 @@
     ],
     [
       "No: a new galaxy does not create it. Two great powers stay on at least; the Axiom and the Ashen Reavers cannot be switched off.",
-      "否：新星系不会创建它。至少有两个大国保持开启;公理和 Ashen Reavers 不能关闭。"
+      "否：新星系不会创建它。至少有两个大国保持开启;Axiom 和 Ashen Reavers 不能关闭。"
     ],
     [
       "What its command says on the radio when it turns on the player (text, no voice). Empty: the game's own lines for its five powers, a common one for a mod's.",
@@ -1468,7 +1468,7 @@
     ],
     [
       "A new great power grows its realm in new games like the game's five (more powers: each realm a little smaller). Ship lists left empty fly the Orion Free Worlds' ships; its companies name it as their home.",
-      "新大国会像游戏的五大国一样在新游戏中扩展疆域(大国越多，每个疆域略小)。飞船列表留空时，使用猎户座自由世界的飞船;其公司将其作为总部。"
+      "新大国会像游戏的五大国一样在新游戏中扩展疆域(大国越多，每个疆域略小)。飞船列表留空时，使用 Orion Free Worlds 的飞船;其公司将其作为总部。"
     ],
     [
       "re-dress the %s",
@@ -1556,7 +1556,7 @@
     ],
     [
       "The throat organ of a hunting Voidkin: it breathes a cone of green fire for two seconds at a time. Short reach, but whatever stays in the flame burns, shields and all.",
-      "猎食型虚空族的喉部器官：每次喷出持续两秒的锥形绿色火焰。射程很短，但留在火焰中的一切都会燃烧，连护盾也不例外。"
+      "猎食型 Voidkin 的喉部器官：每次喷出持续两秒的锥形绿色火焰。射程很短，但留在火焰中的一切都会燃烧，连护盾也不例外。"
     ],
     [
       "The bell of a Void Matriarch: one great contraction pours out a torrent of green fire wider than a frigate, for three seconds. Slow to gather, ruinous to all caught in it.",
@@ -1568,7 +1568,7 @@
     ],
     [
       "News: a swarm of %d Voidkin has appeared in %s.",
-      "新闻：%2$s 出现了一群共 %1$d 只的虚空族。"
+      "新闻：%2$s 出现了一群共 %1$d 只的 Voidkin。"
     ],
     [
       "Shift + click: the same for every ship of the tab.  A one-off order runs, then the ship is back at its station's work; a new standing order takes it out of the station.",
@@ -1964,7 +1964,7 @@
     ],
     [
       "The Packrat from an older production run, as most of the galaxy still flies it: the same hull as the Orion yards build, but tired - grimy plating, chipped paint, scorched seams and patched panels. Cheaper, and a little behind the new one in everything.",
-      "银河中仍有许多第一代 Packrat 在服役。它与猎户座船厂生产的新款采用相同的船体，但装甲积垢、漆面剥落，接缝有灼痕，舱板也多次修补。它价格更低，各项性能略逊于新款。"
+      "银河中仍有许多第一代 Packrat 在服役。它与 Orion 船厂生产的新款采用相同的船体，但装甲积垢、漆面剥落，接缝有灼痕，舱板也多次修补。它价格更低，各项性能略逊于新款。"
     ],
     [
       "An older Reclaimer: the same hull and salvage head as the new one, worn down by years of cutting - grime, chipped paint and patched plates. It works as the rebuilt hull does - a small wreck into the open well, a bigger one cut up where it lies - only a little slower, and its plating is thinner.",
@@ -4316,83 +4316,83 @@
     ],
     [
       "Let AIs such as Claude play beside you. Each has its own name, voice and ships, hears what you say or type, answers on the radio and does it. You fly; they never touch your ship, sell one, send money or start a war.",
-      "让AI像Claude在你身边玩。每个都有自己的名字，声音和船只，听到你说什么或类型，回答在无线电和做它。你飞行;他们从不触碰你的船，卖一艘，寄钱或发动战争。"
+      "让 Claude 等 AI 陪你一起玩。每位伙伴都有自己的名字、声音和舰船，能通过无线电回应并执行你的语音或文字指令。你仍掌舵，伙伴不会接管你的座舰、出售舰船、转账或宣战。"
     ],
     [
       "Leads the ships and fleets you entrust to it: follows and protects you, fights, trades, mines, patrols, repairs and rearms.",
-      "领导你委托给它的船只和舰队：跟随并保护你，战斗，贸易，地雷，巡逻，维修和重新武装。"
+      "指挥你托付的舰船和舰队，可跟随护航、作战、贸易、采矿、巡逻、维修和补充弹药。"
     ],
     [
       "“RED, go back to the base! BLUE, follow me.”",
-      "回到家里，我就开始准备。跟我来，你不要碰我。 ”"
+      "“红队，返回基地！蓝队，跟我来。”"
     ],
     [
       "Take one on board, with any name you like.",
-      "带一个上船，任何你喜欢的名字。"
+      "招募一名伙伴，给它起个名字。"
     ],
     [
       "Entrust ships to it, then talk to it: by voice or in writing.",
-      "将飞船交给它指挥，再通过语音或文字与它交流。"
+      "将舰船交给伙伴指挥，用语音或文字下令。"
     ],
     [
       "When you give an order they answer on the radio in their own voice, as soon as the order is really given.",
-      "当你下令时，他们在收音机上用自己的声音回答，一旦命令真的给出。"
+      "指令正式下达后，伙伴会立即用各自的声音通过无线电回应。"
     ],
     [
       "Quick and light: about 0.4 GB of memory. It may misspell a word now and then. It works on the processor, only while it writes down what you said.",
-      "快速轻量级：约0.4 GB 内存。它可能偶尔拼错一个词。它在处理器上工作，只有当它写下你说的话。"
+      "识别速度快，约占用 0.4 GB 内存，偶尔会认错字。仅在转写语音时使用处理器。"
     ],
     [
       "Hears better: about 0.8 GB of memory, and a second or two for a sentence. It works on the processor, only while it writes down what you said.",
-      "听得更好：约0.8 GB 的记忆，和一秒或两句。它在处理器上工作，只有当它写下你说的话。"
+      "识别更准确，约占用 0.8 GB 内存，每句话需一两秒。仅在转写语音时使用处理器。"
     ],
     [
       "Switch it on to speak to them instead of typing. What you say stays on this computer.",
-      "打开它，以便与他们交谈，而不是键入。你说的话会保存在这台电脑上。"
+      "开启后可直接说话，无需打字。语音仅在本机处理。"
     ],
     [
       "Language you speak",
-      "你所说的语言"
+      "语音输入语言"
     ],
     [
       "The language the speech is written down in. Automatic tells it from the sound, but may miss on a short order.",
-      "演讲是用什么语言写下来的。自动从声音告诉它，但可能错过一个短命令。"
+      "选择语音识别语言。自动模式会根据语音判断语言，指令过短时可能误判。"
     ],
     [
       "What your companions may spend of the company's money together: goods to trade, repairs, weapons. The rest stays, whatever they do.",
-      "你的同伴们可以一起花费公司的钱：商品交易，维修，武器。剩下的留下来，不管他们做什么。"
+      "所有伙伴共用这笔公司资金，可用于进货、维修和购买武器。超出限额的资金不会被动用。"
     ],
     [
       "{0} of your {1}",
-      "{0} 你的{1}"
+      "{0}（总计 {1}）"
     ],
     [
       "Nothing: drag it to let them trade",
-      "什么都没有：拖动它让他们交易"
+      "未分配资金，拖动滑块即可允许伙伴交易"
     ],
     [
       "Answers questions about the game and shows you the way on the screen.",
-      "回答有关游戏的问题，并向你显示屏幕上的方式。"
+      "解答游戏问题，并在屏幕上为你指路。"
     ],
     [
       "Every ship nobody else leads, the ones you buy later too. Not the one you fly.",
-      "每艘船没有别人领导，那些你后来买的也。不是你飞的那个。"
+      "接管所有无人指挥的舰船，包括今后购入的舰船，但不包括你的座舰。"
     ],
     [
       "CEO of your faction",
-      "你的势力的CEO"
+      "势力首席执行官"
     ],
     [
       "{0}: builds, orders ships, sets goals, makes peace. Pays from the treasury, never below the reserve.",
-      "{0}：负责建造、订购飞船、设定目标和议和。支出从国库扣除，余额不会低于储备金。"
+      "{0} 负责建设、订购舰船、制定目标和议和。开支由国库支付，始终保留储备金。"
     ],
     [
       "On: what it plans waits for your OK on the faction's CEO page. Off: it decides alone.",
-      "开启后，计划须由你在势力的 CEO 页面批准。关闭后，由它自行决定。"
+      "开启后，计划须由你在势力的 CEO 页面批准。关闭后，CEO 自行决策。"
     ],
     [
       "Ask me before the faction's money is spent",
-      "动用势力资金前先征求我的同意"
+      "动用势力资金前先征得我的同意"
     ],
     [
       "Free",
@@ -4408,23 +4408,23 @@
     ],
     [
       "You have no ship yet besides the one you fly. Buy a second one at a shipyard, then entrust it here.",
-      "除了当前驾驶的飞船，你还没有其他飞船。请在造船厂再买一艘，然后在此委托。"
+      "你目前只有自己的座舰。去造船厂再买一艘，就能在这里委派给伙伴。"
     ],
     [
       "No ship here: another filter shows more.",
-      "此处没有飞船，试试其他筛选条件。"
+      "没有符合条件的舰船，请更换筛选条件。"
     ],
     [
       "Click ships to pick them, or a group's tick for all of it. The button at a row's end entrusts it at once.",
-      "点击飞船进行选择，也可勾选整个分组。点击行末按钮即可立即委托。"
+      "点击舰船即可选中，勾选分组可全选该组。点击行末按钮可直接委派。"
     ],
     [
       "Picked but not in this list: {0}. The buttons mean them too.",
-      "选择但不在此列表中：{0}. 按钮意味着他们太。"
+      "已选中但未列出的舰船有 {0} 艘。操作也会对它们生效。"
     ],
     [
       "None of the picked ships is on a companion's own list: take back its fleet or the whole company",
-      "没有一艘选中的船只在同伴的名单上：收回其舰队或整个连队"
+      "所选舰船均未单独委派给伙伴，请收回舰队或整家公司的指挥权"
     ],
     [
       "Entrust {0} to {1}",
@@ -4436,11 +4436,11 @@
     ],
     [
       "In flight and in the menus: hold {0} and speak, tap it to type. They all hear you; a name makes it plain whom you mean.",
-      "在飞行和菜单中：按住{0}并说话，点击它以输入。他们都听到你;一个名字清楚地表明你是指谁。"
+      "飞行或浏览菜单时，按住 {0} 说话，轻按可打字。所有伙伴都能听见，点名即可指定对象。"
     ],
     [
       "In flight and in the menus: {0} opens a line to type in. They all read it; a name makes it plain whom you mean.",
-      "在飞行中和菜单中 : {0} 打开一行以供键入。他们都读过它;一个名字让你清楚你指的是谁。"
+      "飞行或浏览菜单时，按 {0} 打开输入框。所有伙伴都能看到消息，点名即可指定对象。"
     ],
     [
       "To {0} - Enter sends it",
@@ -4456,11 +4456,11 @@
     ],
     [
       "No ship yet: entrust one to it",
-      "还没有船：委托一个给它"
+      "尚无舰船，请先委派一艘"
     ],
     [
       "It commands it from now on. Your own orders still work, and you can take it back any time.",
-      "从现在开始，它就掌控着它。你自己的命令仍然有效，你可以随时取消。"
+      "从现在起由伙伴指挥。你仍可直接下令，也可随时收回指挥权。"
     ],
     [
       "Entrust the fleet to {0}",
@@ -5284,7 +5284,7 @@
     ],
     [
       "The Aegis combines an armoured battleship hull with the lightweight systems common to Axiom machines. It runs entirely on its own.",
-      "Aegis 将战列舰的装甲舰体与公理机械常用的轻量化系统结合起来，完全自主运行。"
+      "Aegis 将战列舰的装甲舰体与 Axiom 机械常用的轻量化系统结合起来，完全自主运行。"
     ],
     [
       "The Axis handles escort duty without drawing on a fleet's crew reserves. A shipyard can finish one sooner than a Flux.",
@@ -5308,11 +5308,11 @@
     ],
     [
       "The Forge brings a battleship to Axiom construction sites. It can support the builders without a single crew member on board.",
-      "Forge 为公理的施工现场提供战列舰级支援。即使舰上空无一人，也能协助工程船作业。"
+      "Forge 为 Axiom 的施工现场提供战列舰级支援。即使舰上空无一人，也能协助工程船作业。"
     ],
     [
       "The Conveyor shuttles ore, alloy and energy cells between Axiom factories. This medium freighter can supply a construction site without a crew.",
-      "Conveyor 往返于公理各工厂，运送矿石、合金和能量电池。这艘中型货舰无需船员就能为工地补给。"
+      "Conveyor 往返于 Axiom 各工厂，运送矿石、合金和能量电池。这艘中型货舰无需船员就能为工地补给。"
     ],
     [
       "Four jointed arms feed rock and wreckage into a crusher. This small mining machine can earn its keep in an asteroid belt or a debris field.",
@@ -5328,11 +5328,11 @@
     ],
     [
       "The Monad directs a machine fleet from an onboard computing core. Even the Axiom's command ship has no need for a bridge crew.",
-      "Monad 通过舰载计算核心指挥机械舰队。即便是公理的指挥舰，也不需要舰桥人员。"
+      "Monad 通过舰载计算核心指挥机械舰队。即便是 Axiom 的指挥舰，也不需要舰桥人员。"
     ],
     [
       "Six exhausts crowd the stern of this unusually light corvette. Like the smaller Axiom drones, it needs no pilot or crew.",
-      "这艘格外轻巧的轻护舰尾部挤着六个喷口。和较小的公理无人机一样，它无需驾驶员或船员。"
+      "这艘格外轻巧的轻护舰尾部挤着六个喷口。和较小的 Axiom 无人机一样，它无需驾驶员或船员。"
     ],
     [
       "Hangars flank the computing core of this autonomous mothership. The Overseer has considerably more cargo space than the Monad command ship.",
@@ -5352,11 +5352,11 @@
     ],
     [
       "Built to harry other ships, the Quanta spends less time in the yard than either of its fellow Axiom destroyers.",
-      "Quanta 专为袭扰敌舰而生，建造周期比另外两款公理驱逐舰都短。"
+      "Quanta 专为袭扰敌舰而生，建造周期比另外两款 Axiom 驱逐舰都短。"
     ],
     [
       "The Tensor sits between the light Vector and the heavy Prime in the Axiom drone family. Twin exhausts mark its medium frame.",
-      "在公理无人机系列中，Tensor 介于轻型 Vector 和重型 Prime 之间。中型机身配有两个喷口。"
+      "在 Axiom 无人机系列中，Tensor 介于轻型 Vector 和重型 Prime 之间。中型机身配有两个喷口。"
     ],
     [
       "The long white hull of this battleship could pass for a factory. Six unevenly spaced engines move it without a single crew member aboard.",
@@ -5364,11 +5364,11 @@
     ],
     [
       "The single eye on the nose of this light drone is a sensor. Cheap production lets the Axiom field whole swarms despite its thin armour.",
-      "这架轻型无人机机首的独眼其实是传感器。虽然装甲单薄，但造价低廉，公理能一次部署整个机群。"
+      "这架轻型无人机机首的独眼其实是传感器。虽然装甲单薄，但造价低廉，Axiom 能一次部署整个机群。"
     ],
     [
       "Fourteen exhausts span the stern of the Axiom's general-purpose destroyer. Building a Zero takes longer than building a Proof or a Quanta.",
-      "公理的通用驱逐舰尾部横排着十四个喷口。Zero 的建造周期比 Proof 和 Quanta 都长。"
+      "Axiom 的通用驱逐舰尾部横排着十四个喷口。Zero 的建造周期比 Proof 和 Quanta 都长。"
     ],
     [
       "A jutting armoured jaw and an orange crest give the Basilisk its reptilian profile. Launch bays open beneath the keel.",
@@ -5380,7 +5380,7 @@
     ],
     [
       "The Adamant brings exceptional firepower to Caldera's fleet. This heavily plated flagship trails its rivals in both speed and shield strength.",
-      "Adamant 为卡尔德拉舰队带来强大火力。这艘旗舰装甲厚重，但速度和护盾强度均不及同级对手。"
+      "Adamant 为 Caldera 舰队带来强大火力。这艘旗舰装甲厚重，但速度和护盾强度均不及同级对手。"
     ],
     [
       "Short wings support the Anvil's engine pods. Its rounded hull can take repeated hits, though this medium fighter is slow to turn.",
@@ -5432,7 +5432,7 @@
     ],
     [
       "The Ironcaravan's side racks carry supplies to Caldera's foundries. Crews recognise this slow freighter by its flat, armoured deck.",
-      "Ironcaravan 靠船身两侧的货架为卡尔德拉的铸造厂运送补给。平坦的装甲甲板让船员一眼就能认出这艘慢船。"
+      "Ironcaravan 靠船身两侧的货架为 Caldera 的铸造厂运送补给。平坦的装甲甲板让船员一眼就能认出这艘慢船。"
     ],
     [
       "The Ironhide carries enough armour to rival a corvette. Even with six engines, this heavy fighter needs room to turn.",
@@ -5440,7 +5440,7 @@
     ],
     [
       "Caldera built the Ironmantle to hold the line along its ore routes. A heavy armour belt slows this frigate down.",
-      "卡尔德拉建造 Ironmantle 是为了坚守矿石航线。沉重的装甲带拖慢了这艘护卫舰的速度。"
+      "Caldera 建造 Ironmantle 是为了坚守矿石航线。沉重的装甲带拖慢了这艘护卫舰的速度。"
     ],
     [
       "Broad armour belts wrap the bow and midsection of this battleship. Even six engines struggle to move that much steel quickly.",
@@ -5472,11 +5472,11 @@
     ],
     [
       "Caldera posts the Redoubt at its mining colonies. Thick orange armour makes this slow destroyer a dependable guard for a fixed position.",
-      "卡尔德拉派 Redoubt 驻守采矿殖民地。厚重的橙色装甲让这艘慢速驱逐舰成为可靠的定点守卫。"
+      "Caldera 派 Redoubt 驻守采矿殖民地。厚重的橙色装甲让这艘慢速驱逐舰成为可靠的定点守卫。"
     ],
     [
       "Four drives make the Rivet one of Caldera's livelier patrol fighters. Heavy plating backs up an otherwise ordinary shield.",
-      "四台引擎让 Rivet 成为卡尔德拉机动性出众的巡逻战斗机之一。厚重的装甲弥补了护盾性能的平庸。"
+      "四台引擎让 Rivet 成为 Caldera 机动性出众的巡逻战斗机之一。厚重的装甲弥补了护盾性能的平庸。"
     ],
     [
       "The Scoria's diamond-shaped hull wears unusually thick armour for a light fighter. Pilots feel the weight in every turn.",
@@ -5484,7 +5484,7 @@
     ],
     [
       "This broad escort corvette travels alongside Caldera's ore haulers. Its heavy wedge of armour suits the convoy's unhurried pace.",
-      "这艘宽体轻护舰伴随卡尔德拉的矿石运输船航行。厚重的楔形装甲很适合船队不紧不慢的行进节奏。"
+      "这艘宽体轻护舰伴随 Caldera 的矿石运输船航行。厚重的楔形装甲很适合船队不紧不慢的行进节奏。"
     ],
     [
       "This broad heavy fighter carries even thicker plating than the Ironhide. Its shield and firepower are typical for the class.",
@@ -5496,11 +5496,11 @@
     ],
     [
       "Caldera's quickest fighter fits between two widely spaced engines. Even this slender ultralight falls behind faster designs from rival yards.",
-      "卡尔德拉最快的战斗机夹在两台间距很大的引擎之间。即便这款纤细的超轻型机也追不上竞争船厂的高速型号。"
+      "Caldera 最快的战斗机夹在两台间距很大的引擎之间。即便这款纤细的超轻型机也追不上竞争船厂的高速型号。"
     ],
     [
       "Caldera's ore fleets gather around this slow, heavily armoured flagship. Its two-kilometre hull carries no fighters.",
-      "卡尔德拉的矿运舰队以这艘缓慢的重甲旗舰为核心。它的舰体长达两公里，却不搭载战斗机。"
+      "Caldera 的矿运舰队以这艘缓慢的重甲旗舰为核心。它的舰体长达两公里，却不搭载战斗机。"
     ],
     [
       "A docking fork extends ahead of the cab. Magnetic clamps suspend the containers beneath the Camel's spine so the crew can drop a load in an emergency.",
@@ -5560,7 +5560,7 @@
     ],
     [
       "A ring of engines surrounds the round stern of Helion's slowest battleship. Its shield surpasses even the Juggernaut's.",
-      "一圈引擎环绕着赫利昂最慢的战列舰那浑圆的舰尾。它的护盾甚至强于 Juggernaut。"
+      "一圈引擎环绕着 Helion 最慢的战列舰那浑圆的舰尾。它的护盾甚至强于 Juggernaut。"
     ],
     [
       "A travelling crane lifts modules from the aft hull. This builder reaches the site quickly but carries less than a Mule Constructor.",
@@ -5572,15 +5572,15 @@
     ],
     [
       "Gold edges trace the arrowhead shape of Helion's standard light fighter. It turns tightly, with little armour to weigh it down.",
-      "金色镶边勾勒出赫利昂制式轻型战斗机的箭头轮廓。装甲轻薄，转弯半径很小。"
+      "金色镶边勾勒出 Helion 制式轻型战斗机的箭头轮廓。装甲轻薄，转弯半径很小。"
     ],
     [
       "Two armoured wings flank the command tower of the Auric Crown. Its massive plating makes this flagship the slowest ship in Helion service.",
-      "Auric Crown 的指挥塔两侧各有一片装甲翼。厚重的装甲使这艘旗舰成为赫利昂现役舰船中最慢的一艘。"
+      "Auric Crown 的指挥塔两侧各有一片装甲翼。厚重的装甲使这艘旗舰成为 Helion 现役舰船中最慢的一艘。"
     ],
     [
       "A three-pronged bow sets the Brightspear apart from its sister corvettes. It turns sharply even by Helion standards.",
-      "三叉舰首让 Brightspear 在同系列轻护舰中格外醒目。即使按赫利昂的标准衡量，它的转向也十分敏捷。"
+      "三叉舰首让 Brightspear 在同系列轻护舰中格外醒目。即使按 Helion 的标准衡量，它的转向也十分敏捷。"
     ],
     [
       "This heavy destroyer gave its name to a whole family of ships. None of its sisters can match its firepower.",
@@ -5588,11 +5588,11 @@
     ],
     [
       "When a report cannot wait, Helion sends its fastest corvette. This lightly built scout often doubles as a courier.",
-      "遇到十万火急的战报，赫利昂就会派出最快的轻护舰。这艘轻型侦察舰也经常充当通信船。"
+      "遇到十万火急的战报，Helion 就会派出最快的轻护舰。这艘轻型侦察舰也经常充当通信船。"
     ],
     [
       "Helion merchants favour this nimble little freighter for everyday deliveries. Three slender probes extend beneath its bow.",
-      "赫利昂商人喜欢用这艘灵巧的小货船运送日常货物。三根细长的探针从船首下方伸出。"
+      "Helion 商人喜欢用这艘灵巧的小货船运送日常货物。三根细长的探针从船首下方伸出。"
     ],
     [
       "When a shipment cannot wait for the next convoy, the Dawnshield sails alone. This armed freighter carries just over half a Caravan's load.",
@@ -5600,11 +5600,11 @@
     ],
     [
       "When a fleet calls for reinforcements, Helion sends the fastest battleship it has. The Daybreak carries a lighter shield than the Juggernaut.",
-      "舰队请求增援时，赫利昂会派出旗下最快的战列舰。Daybreak 的护盾比 Juggernaut 弱一些。"
+      "舰队请求增援时，Helion 会派出旗下最快的战列舰。Daybreak 的护盾比 Juggernaut 弱一些。"
     ],
     [
       "Ivory and silver mark the largest fighter in Helion service. It outruns the Heavy Reaper at the cost of a weaker shield.",
-      "象牙白与银色是赫利昂现役最大战斗机的标志。它以较弱的护盾为代价，换来了超过重型 Reaper 的航速。"
+      "象牙白与银色是 Helion 现役最大战斗机的标志。它以较弱的护盾为代价，换来了超过重型 Reaper 的航速。"
     ],
     [
       "The Sunward's assault variant is the fastest frigate in known space. Most of its armour sits in the broad, arrowhead bow.",
@@ -5612,7 +5612,7 @@
     ],
     [
       "The Glimmer holds two records in Helion service. This fragile ultralight fighter flies the fastest and turns the tightest.",
-      "Glimmer 在赫利昂军中保持着两项纪录。这架脆弱的超轻型战斗机航速最快，转弯半径也最小。"
+      "Glimmer 在 Helion 军中保持着两项纪录。这架脆弱的超轻型战斗机航速最快，转弯半径也最小。"
     ],
     [
       "Containers hang in rows along the keel of this unarmed freighter. The Goldtrail carries an unusually large load for a small ship.",
@@ -5620,7 +5620,7 @@
     ],
     [
       "A broad deck and a low, shieldlike profile distinguish Helion's best protected destroyer. Even under all that armour it outruns the Amarath.",
-      "宽阔的甲板和低矮的盾形轮廓是赫利昂防护最强的驱逐舰的标志。即便披挂重甲，它仍比 Amarath 快。"
+      "宽阔的甲板和低矮的盾形轮廓是 Helion 防护最强的驱逐舰的标志。即便披挂重甲，它仍比 Amarath 快。"
     ],
     [
       "The Heliospan carries more cargo than a Mule and delivers it sooner. On regular container runs, those gains add up.",
@@ -5632,11 +5632,11 @@
     ],
     [
       "An entire squadron can draw supplies from this support ship. Helion gives it the strongest shield in its frigate fleet.",
-      "这艘支援舰能为整支中队提供补给。赫利昂为它装配了旗下护卫舰中最强的护盾。"
+      "这艘支援舰能为整支中队提供补给。Helion 为它装配了旗下护卫舰中最强的护盾。"
     ],
     [
       "Twin masts and a long array of antennas mark Helion's expedition leader. This research ship is also the fastest flagship in known space.",
-      "双桅杆和长长的天线阵列是赫利昂远征领舰的标志。这艘科研船也是已知星域中最快的旗舰。"
+      "双桅杆和长长的天线阵列是 Helion 远征领舰的标志。这艘科研船也是已知星域中最快的旗舰。"
     ],
     [
       "Twin scoops gather hydrogen and helium from gas clouds. The Rayharvest travels faster than a Mule-G but returns with a smaller load.",
@@ -5648,7 +5648,7 @@
     ],
     [
       "Helion's two-kilometre dreadnought leads the fleet into battle. This ivory flagship has no fighter wing of its own.",
-      "赫利昂这艘两公里长的无畏舰负责率领舰队投入战斗。这艘象牙白的旗舰没有自己的舰载机编队。"
+      "Helion 这艘两公里长的无畏舰负责率领舰队投入战斗。这艘象牙白的旗舰没有自己的舰载机编队。"
     ],
     [
       "The Starcourier's twin gold pods hold less cargo than a Mule. Merchants with tight deadlines gladly make that trade.",
@@ -5656,7 +5656,7 @@
     ],
     [
       "Helion's heaviest corvette wears more armour than either of its sisters. Five engines still give it a lead over the Cardinal.",
-      "赫利昂最重的轻护舰比另外两艘姊妹舰的装甲都厚。五台引擎仍能让它跑赢 Cardinal。"
+      "Helion 最重的轻护舰比另外两艘姊妹舰的装甲都厚。五台引擎仍能让它跑赢 Cardinal。"
     ],
     [
       "The Sunlark can turn inside an Aurelian. Its split nose and wingtip pods give this light fighter more firepower than its small capacitor can sustain.",
@@ -5672,7 +5672,7 @@
     ],
     [
       "Heavy plates cover six holds and a dozen loading doors. Helion's slowest freighter carries considerably more than a Caravan in one trip.",
-      "厚重的装甲板保护着六座货舱和十二扇装卸门。赫利昂最慢的货舰单趟运量远超 Caravan。"
+      "厚重的装甲板保护着六座货舱和十二扇装卸门。Helion 最慢的货舰单趟运量远超 Caravan。"
     ],
     [
       "Twin towers rise above the narrow deck of this escort frigate. Six engines and light plating let it keep up with fast convoys.",
@@ -5680,11 +5680,11 @@
     ],
     [
       "Helion sends the Sunwatch on routes where escorts are scarce. Its hourglass hull gives up cargo space for the means to defend itself.",
-      "在缺少护航力量的航线上，赫利昂会派出 Sunwatch。沙漏形船体牺牲了部分货舱空间，换来了自卫能力。"
+      "在缺少护航力量的航线上，Helion 会派出 Sunwatch。沙漏形船体牺牲了部分货舱空间，换来了自卫能力。"
     ],
     [
       "The forked bow of the Zenith is a familiar sight in Helion's battle line. This heavy battleship outpaces a Juggernaut.",
-      "Zenith 分叉的舰首是赫利昂战列线上的常见景象。这艘重型战列舰比 Juggernaut 更快。"
+      "Zenith 分叉的舰首是 Helion 战列线上的常见景象。这艘重型战列舰比 Juggernaut 更快。"
     ],
     [
       "A rugged salvage frame carries the clan's boarding parties and their cargo. The handling gear stays with the ship through refits.",
@@ -5692,7 +5692,7 @@
     ],
     [
       "Red Meridian's smallest fighter has a compact wedge hull. Its tight turning circle gives it an edge in a close chase.",
-      "赤子午线最小的战斗机拥有紧凑的楔形机身。极小的转弯半径使它在近距离追逐中占尽优势。"
+      "赤 Meridian 最小的战斗机拥有紧凑的楔形机身。极小的转弯半径使它在近距离追逐中占尽优势。"
     ],
     [
       "This flat, olive fighter is nearly as wide as it is long. Thick armour gives it excellent endurance and a broad turning circle.",
@@ -5752,11 +5752,11 @@
     ],
     [
       "The Bloomhaven leads Meridian's battleships in both speed and firepower. Its light hull still depends on a strong shield.",
-      "Bloomhaven 的航速和火力在子午线战列舰中双双领先。轻型舰体仍需强大的护盾保护。"
+      "Bloomhaven 的航速和火力在 Meridian 战列舰中双双领先。轻型舰体仍需强大的护盾保护。"
     ],
     [
       "Meridian's freighter crews recognise this heavy escort by its broad wings. A strong shield compensates for thin plating and limited firepower.",
-      "子午线的货舰船员一看宽翼就能认出这艘重型护航舰。强劲的护盾弥补了装甲单薄、火力有限的短板。"
+      "Meridian 的货舰船员一看宽翼就能认出这艘重型护航舰。强劲的护盾弥补了装甲单薄、火力有限的短板。"
     ],
     [
       "Twin pressure tanks flank this gas collector's narrow spine. Its shield is stronger than the Mule-G's, though it carries a little less gas.",
@@ -5776,7 +5776,7 @@
     ],
     [
       "Meridian assigns the Glasshaven to fast convoys. This nimble destroyer has little armour to fall back on if its shield fails.",
-      "子午线派 Glasshaven 为高速船队护航。这艘驱逐舰身手敏捷，一旦护盾失效却鲜有装甲可依。"
+      "Meridian 派 Glasshaven 为高速船队护航。这艘驱逐舰身手敏捷，一旦护盾失效却鲜有装甲可依。"
     ],
     [
       "The Greenmantle escorts large convoys at battleship speed. Its vast shield makes up for a lightly built hull and modest firepower.",
@@ -5788,11 +5788,11 @@
     ],
     [
       "The Halcyon accompanies Meridian's most valuable cargoes. Its exceptional shield comes at the cost of the firepower common on rival heavy fighters.",
-      "Halcyon 护送子午线最贵重的货物。它为出色的护盾牺牲了其他重型战斗机常有的强大火力。"
+      "Halcyon 护送 Meridian 最贵重的货物。它为出色的护盾牺牲了其他重型战斗机常有的强大火力。"
     ],
     [
       "Meridian fitted its heaviest fighter with a corvette's shield generator. The Heartwood takes a long time to turn and even longer to wear down.",
-      "子午线给旗下最重的战斗机装上了轻护舰的护盾发生器。Heartwood 调头很慢，想要耗垮它则更费时间。"
+      "Meridian 给旗下最重的战斗机装上了轻护舰的护盾发生器。Heartwood 调头很慢，想要耗垮它则更费时间。"
     ],
     [
       "The Lark is an inexpensive patrol fighter with forgiving controls. Its thin plating makes the generous shield especially valuable.",
@@ -5804,7 +5804,7 @@
     ],
     [
       "Meridian sends this two-kilometre flagship to protect its largest convoys. Its enormous shield and small gun complement reflect that duty.",
-      "子午线派这艘两公里长的旗舰保护规模最大的船队。庞大的护盾和为数不多的火炮都体现了这一职责。"
+      "Meridian 派这艘两公里长的旗舰保护规模最大的船队。庞大的护盾和为数不多的火炮都体现了这一职责。"
     ],
     [
       "This ultralight from the garden worlds turns sharply and carries an outsized shield. Its slender hull offers little protection on its own.",
@@ -5824,7 +5824,7 @@
     ],
     [
       "Crews scan Meridian's trade routes from the Riverwatch's domed bridge. This fast corvette has a particularly strong shield for its size.",
-      "船员在 Riverwatch 的穹顶舰桥上监视子午线的贸易航线。以这艘高速轻护舰的体型而言，它的护盾尤为强大。"
+      "船员在 Riverwatch 的穹顶舰桥上监视 Meridian 的贸易航线。以这艘高速轻护舰的体型而言，它的护盾尤为强大。"
     ],
     [
       "This compact miner matches the Aurora Miner's pace in the asteroid fields. A strong shield protects its green ore tanks.",
@@ -5852,7 +5852,7 @@
     ],
     [
       "An open spine carries two banks of standard containers. Orion traders use the Mule for regular runs between stations, often under escort.",
-      "开放式船脊上装着两排标准货箱。猎户座商人用 Mule 往返空间站运送日常货物，通常有舰船护航。"
+      "开放式船脊上装着两排标准货箱。Orion 商人用 Mule 往返空间站运送日常货物，通常有舰船护航。"
     ],
     [
       "A gas intake along the spine sets this Mule apart. Its freighter hull carries a much larger load of gas than a Termite-G.",
@@ -5936,7 +5936,7 @@
     ],
     [
       "Red Meridian designed the Raptor for sorties against larger ships. It outpaces the Warden at the cost of lighter armour.",
-      "赤子午线专门设计 Raptor 来突袭大型舰船。它的装甲比 Warden 薄，速度却更快。"
+      "赤 Meridian 专门设计 Raptor 来突袭大型舰船。它的装甲比 Warden 薄，速度却更快。"
     ],
     [
       "Freelance pilots favour this twin-engine heavy fighter for long contracts. Its tough hull is easy to patch up between jobs.",
@@ -5972,7 +5972,7 @@
     ],
     [
       "A Rhakhar warlord commands from a tiered fortress between bronze scythes. Ten glowing drives carry this kilometre-long flagship.",
-      "拉卡尔军阀在青铜镰刃间的层叠堡垒中发号施令。十台发光的引擎驱动着这艘一公里长的旗舰。"
+      "Rhakhar 军阀在青铜镰刃间的层叠堡垒中发号施令。十台发光的引擎驱动着这艘一公里长的旗舰。"
     ],
     [
       "Hooked wings frame a red armoured canopy on this light fighter. The clans give even their close-range pilots plenty of plating to bring them home.",
@@ -6184,7 +6184,7 @@
     ],
     [
       "The Bloodwrit gives up some of the Sable's armour for speed. Varda assigns this escort corvette to protect larger ships from fighters.",
-      "Bloodwrit 牺牲了 Sable 的部分装甲来换取更高航速。瓦尔达派这艘轻护舰保护大型舰船免受战斗机攻击。"
+      "Bloodwrit 牺牲了 Sable 的部分装甲来换取更高航速。Varda 派这艘轻护舰保护大型舰船免受战斗机攻击。"
     ],
     [
       "The Admiralty entrusts its most precious consignments to this unarmed courier. Thick plating leaves less room for cargo than on an Aurora.",
@@ -6192,11 +6192,11 @@
     ],
     [
       "Varda gave its siege battleship lighter armour and extraordinary firepower. It alone among the Dominion's battleships keeps pace with foreign rivals.",
-      "瓦尔达为这款攻城战列舰配备了较轻的装甲和非凡的火力。在统治领的战列舰中，只有它能跟上外国对手。"
+      "Varda 为这款攻城战列舰配备了较轻的装甲和非凡的火力。在统治领的战列舰中，只有它能跟上外国对手。"
     ],
     [
       "The Dreadclaw weighs nearly twice as much as a Reaver. Varda's super heavy fighter needs plenty of room to turn.",
-      "Dreadclaw 的重量接近 Reaver 的两倍。瓦尔达这款超重型战斗机需要很大的转向空间。"
+      "Dreadclaw 的重量接近 Reaver 的两倍。Varda 这款超重型战斗机需要很大的转向空间。"
     ],
     [
       "When a system changes hands, the Garrison brings in the new troops. Its armoured decks have room for their supplies as well.",
@@ -6204,11 +6204,11 @@
     ],
     [
       "Two crimson engine pods dwarf the tiny hull between them. Varda's smallest fighter is slow for its size and surprisingly powerful.",
-      "两个绯红色引擎舱衬得中间的微型机身格外小巧。瓦尔达最小的战斗机速度不及同级机，火力却强得出奇。"
+      "两个绯红色引擎舱衬得中间的微型机身格外小巧。Varda 最小的战斗机速度不及同级机，火力却强得出奇。"
     ],
     [
       "The admiral commands the Varda fleet from this two-kilometre dreadnought. Its decks carry an impressive array of guns and no fighters.",
-      "海军上将在这艘两公里长的无畏舰上指挥瓦尔达舰队。甲板上火炮林立，却没有一架战斗机。"
+      "海军上将在这艘两公里长的无畏舰上指挥 Varda 舰队。甲板上火炮林立，却没有一架战斗机。"
     ],
     [
       "Behind the narrow windows of its squat bridge, the captain commands one of the most heavily armed frigates in the Dominion.",
@@ -6216,11 +6216,11 @@
     ],
     [
       "Fourteen engines can barely move this fortress. Varda sends its most heavily armoured flagship to guard the systems it cannot afford to lose.",
-      "十四台引擎也只能勉强推动这座堡垒。瓦尔达派这艘装甲最厚的旗舰镇守不容有失的星系。"
+      "十四台引擎也只能勉强推动这座堡垒。Varda 派这艘装甲最厚的旗舰镇守不容有失的星系。"
     ],
     [
       "Varda built the Ironhammer to shield the rest of the line. Its crews serve aboard the toughest and slowest destroyer in known space.",
-      "瓦尔达建造 Ironhammer 是为了掩护战列线上的其他舰船。这是已知星域中最坚固、也最慢的驱逐舰。"
+      "Varda 建造 Ironhammer 是为了掩护战列线上的其他舰船。这是已知星域中最坚固、也最慢的驱逐舰。"
     ],
     [
       "Nine engines line the stern of this long artillery destroyer. Even so, its heavy armour sets a slow pace for the ships in its company.",
@@ -6232,15 +6232,15 @@
     ],
     [
       "Armoured bands cradle four pressure tanks. Varda uses this slow but roomy collector to harvest gas in disputed systems.",
-      "装甲带环抱着四个压力罐。瓦尔达用这艘缓慢却舱容充足的采集船在争议星系收集气体。"
+      "装甲带环抱着四个压力罐。Varda 用这艘缓慢却舱容充足的采集船在争议星系收集气体。"
     ],
     [
       "Broad red plates along the flanks distinguish the Ironmantle from the Ironbound. The extra armour makes it Varda's slowest frigate.",
-      "两舷宽大的红色装甲板让 Ironmantle 有别于 Ironbound。额外的装甲也让它成了瓦尔达最慢的护卫舰。"
+      "两舷宽大的红色装甲板让 Ironmantle 有别于 Ironbound。额外的装甲也让它成了 Varda 最慢的护卫舰。"
     ],
     [
       "A crimson stripe runs the length of this battleship's deck. The Ironmonarch anchors Varda's fleet behind armour few rivals can match.",
-      "一道绯红条纹贯穿战列舰的甲板。凭借鲜有对手能比肩的装甲，Ironmonarch 成为瓦尔达舰队的中坚。"
+      "一道绯红条纹贯穿战列舰的甲板。凭借鲜有对手能比肩的装甲，Ironmonarch 成为 Varda 舰队的中坚。"
     ],
     [
       "Twin cargo hulls share a single spine on this small hauler. It carries more than an Aurora and withstands a rougher crossing.",
@@ -6248,7 +6248,7 @@
     ],
     [
       "Four crane arms span the gap between its hulls. Varda relies on this armoured builder to raise stations in contested sectors.",
-      "四条吊臂横跨两具船体之间的空隙。瓦尔达依靠这艘装甲工程船在争夺中的星区建造空间站。"
+      "四条吊臂横跨两具船体之间的空隙。Varda 依靠这艘装甲工程船在争夺中的星区建造空间站。"
     ],
     [
       "Five engines push a blunt grey wedge through space. The Mordant packs a gunship's punch into a light fighter with a wide turning circle.",
@@ -6260,7 +6260,7 @@
     ],
     [
       "Six engines propel this forked frigate ahead of its Varda sisters. Most foreign frigates can still leave it behind.",
-      "六台引擎让这艘叉形护卫舰能跑在瓦尔达姊妹舰前面。不过大部分外国护卫舰依然能将它甩在身后。"
+      "六台引擎让这艘叉形护卫舰能跑在 Varda 姊妹舰前面。不过大部分外国护卫舰依然能将它甩在身后。"
     ],
     [
       "Each of the Sable's four engines has its own armoured housing. This stocky corvette brings unusual firepower to a patrol.",
@@ -6272,7 +6272,7 @@
     ],
     [
       "Varda's broad, armoured interceptor is easy to recognise by its beaked nose. Against other light fighters, firepower is its chief advantage.",
-      "瓦尔达这架宽体装甲截击机凭借喙状机首很容易辨认。与其他轻型战斗机交锋时，它的主要优势是火力。"
+      "Varda 这架宽体装甲截击机凭借喙状机首很容易辨认。与其他轻型战斗机交锋时，它的主要优势是火力。"
     ],
     [
       "A crimson stripe runs along the hull of this six-engine fighter. The Vindicator turns slowly but takes a beating for a middleweight.",
@@ -6284,7 +6284,7 @@
     ],
     [
       "The Admiralty orders these battleships in large numbers. Their towering bridges are a familiar sight in the slow, heavily armed Varda line.",
-      "海军部大批订购了这种战列舰。在推进缓慢、火力强大的瓦尔达战列线上，随处可见它们高耸的舰桥。"
+      "海军部大批订购了这种战列舰。在推进缓慢、火力强大的 Varda 战列线上，随处可见它们高耸的舰桥。"
     ],
     [
       "Bastion built the Vault for cargo few insurers will cover. Two sealed pods ride on either side of the armoured hull.",
@@ -6308,7 +6308,7 @@
     ],
     [
       "Red stripes on black plating mark this heavyweight of the Red Meridian fleet. Pilots trade a quick turn for staying power.",
-      "黑色装甲上的红色条纹是赤子午线舰队这款重型战机的标志。飞行员以转向速度换取持久作战能力。"
+      "黑色装甲上的红色条纹是赤 Meridian 舰队这款重型战机的标志。飞行员以转向速度换取持久作战能力。"
     ],
     [
       "A bunk beneath the cargo rack makes long solo trips possible. Twin shield projectors help this versatile fighter bring small consignments home.",
@@ -6320,11 +6320,11 @@
     ],
     [
       "Axiom neck root",
-      "公理颈部基座"
+      "Axiom 颈部基座"
     ],
     [
       "Rhakhar neck root",
-      "拉卡尔颈部基座"
+      "Rhakhar 颈部基座"
     ],
     [
       "the upload folder cannot be inside the mod (or the other way round)",
@@ -6492,11 +6492,11 @@
     ],
     [
       "News: a great Rhakhar war host of %d ships sets out from %s against %s%s.",
-      "新闻：拉卡尔的大军已集结 %d 艘飞船，从 %s 出发进攻 %s%s。"
+      "新闻：Rhakhar 的大军已集结 %d 艘飞船，从 %s 出发进攻 %s%s。"
     ],
     [
       "News: a Rhakhar war fleet of %d ships sets out from %s against %s%s.",
-      "新闻：一支由 %d 艘飞船组成的拉卡尔舰队从 %s 出发进攻 %s%s。"
+      "新闻：一支由 %d 艘飞船组成的 Rhakhar 舰队从 %s 出发进攻 %s%s。"
     ],
     [
       "Defence Group %d",
@@ -6580,7 +6580,7 @@
     ],
     [
       "The Rhakhar prisoner %s was executed.",
-      "拉卡尔俘虏 %s 已被处决。"
+      "Rhakhar 俘虏 %s 已被处决。"
     ],
     [
       "Retreat at 50 % hull",
@@ -6628,7 +6628,7 @@
     ],
     [
       "The player's standing with a faction moved by 0.1 or more since the last event of that faction (small steps gather).",
-      "玩家在某个势力的声望（-100 至 100）。使用势力 ID（如 \"赫利昂\"）或编号指定势力。"
+      "玩家在某个势力的声望（-100 至 100）。使用势力 ID（如 \"Helion\"）或编号指定势力。"
     ],
     [
       "The player bought wares at the docked station's market.",
@@ -7276,11 +7276,11 @@
     ],
     [
       "The Axiom",
-      "公理"
+      "The Axiom"
     ],
     [
       "Axiom",
-      "公理"
+      "Axiom"
     ],
     [
       "Mule-G",
@@ -7288,79 +7288,79 @@
     ],
     [
       "Rhakhar",
-      "拉卡尔"
+      "Rhakhar"
     ],
     [
       "Voidkin",
-      "虚空族"
+      "Voidkin"
     ],
     [
       "Axiom Field Lattice",
-      "公理力场晶格"
+      "Axiom 力场晶格"
     ],
     [
       "Axiom Ceramic Plate",
-      "公理陶瓷装甲板"
+      "Axiom 陶瓷装甲板"
     ],
     [
       "Axiom Reactor Core",
-      "公理反应堆核心"
+      "Axiom 反应堆核心"
     ],
     [
       "Axiom Drive Array",
-      "公理引擎阵列"
+      "Axiom 引擎阵列"
     ],
     [
       "Axiom Needle Driver",
-      "公理针刺驱动炮"
+      "Axiom 针刺驱动炮"
     ],
     [
       "Axiom Rotary Driver",
-      "公理旋转驱动炮"
+      "Axiom 旋转驱动炮"
     ],
     [
       "Axiom Slug Driver",
-      "公理弹丸驱动炮"
+      "Axiom 弹丸驱动炮"
     ],
     [
       "Axiom Spinal Driver",
-      "公理舰脊驱动炮"
+      "Axiom 舰脊驱动炮"
     ],
     [
       "Axiom Screen Driver",
-      "公理屏障驱动炮"
+      "Axiom 屏障驱动炮"
     ],
     [
       "Axiom Twin Driver",
-      "公理双联驱动炮"
+      "Axiom 双联驱动炮"
     ],
     [
       "Axiom Triple Driver",
-      "公理三联驱动炮"
+      "Axiom 三联驱动炮"
     ],
     [
       "Axiom Siege Driver",
-      "公理攻城驱动炮"
+      "Axiom 攻城驱动炮"
     ],
     [
       "Axiom Repeater Driver",
-      "公理连发驱动炮"
+      "Axiom 连发驱动炮"
     ],
     [
       "Axiom Coupled Needle Half",
-      "公理耦合针刺半组"
+      "Axiom 耦合针刺半组"
     ],
     [
       "Axiom Coupled Rotary Half",
-      "公理耦合旋转半组"
+      "Axiom 耦合旋转半组"
     ],
     [
       "Axiom Coupled Slug Half",
-      "公理耦合弹丸半组"
+      "Axiom 耦合弹丸半组"
     ],
     [
       "Axiom Coupled Line Half",
-      "公理耦合线列半组"
+      "Axiom 耦合线列半组"
     ],
     [
       "Corsair",
@@ -7428,7 +7428,7 @@
     ],
     [
       "Ironbark Bulk Haulers",
-      "铁木散货运输"
+      "Ironbark Bulk Haulers"
     ],
     [
       "Basilisk",
@@ -7436,11 +7436,11 @@
     ],
     [
       "Kade-Orrin Arsenal",
-      "凯德·奥林兵工厂"
+      "Kade-Orrin Arsenal"
     ],
     [
       "Sunreach Haulage",
-      "日境运输"
+      "Sunreach Haulage"
     ],
     [
       "Sovereign",
@@ -7448,7 +7448,7 @@
     ],
     [
       "Skyhold Aeronautics",
-      "天堡航空"
+      "Skyhold Aeronautics"
     ],
     [
       "Termite",
@@ -7468,7 +7468,7 @@
     ],
     [
       "Vesper Dynamics",
-      "暮星动力"
+      "Vesper Dynamics"
     ],
     [
       "Juggernaut",
@@ -7476,7 +7476,7 @@
     ],
     [
       "Gorgon Heavy Arms",
-      "戈耳工重武器"
+      "Gorgon Heavy Arms"
     ],
     [
       "Trident",
@@ -7484,7 +7484,7 @@
     ],
     [
       "Aegis Combine",
-      "神盾联合体"
+      "Aegis Combine"
     ],
     [
       "A sand-coloured spine with containers hung under it in magnetic clamps. The crew sits in a long cab behind big raked windows, a docking fork reaches out ahead of it, and a laser turret covers each end. In an emergency the containers drop and the Camel runs.",
@@ -7492,7 +7492,7 @@
     ],
     [
       "Rustline Salvage",
-      "锈线打捞"
+      "Rustline Salvage"
     ],
     [
       "Coastal Authority Yards",
@@ -7504,7 +7504,7 @@
     ],
     [
       "Renato Space Inc.",
-      "雷纳托航天公司"
+      "Renato Space Inc."
     ],
     [
       "Caravan",
@@ -7512,7 +7512,7 @@
     ],
     [
       "Glacier Works",
-      "冰川工厂"
+      "Glacier Works"
     ],
     [
       "Fairhaven Yards",
@@ -7520,11 +7520,11 @@
     ],
     [
       "Rhakhar war forges",
-      "拉卡尔战争熔炉"
+      "Rhakhar 战争熔炉"
     ],
     [
       "Kessler Aerospace",
-      "凯斯勒航天"
+      "Kessler Aerospace"
     ],
     [
       "Zhar",
@@ -7544,7 +7544,7 @@
     ],
     [
       "Rhakhar Citadel",
-      "拉卡尔堡垒"
+      "Rhakhar 堡垒"
     ],
     [
       "Warbringer",
@@ -7680,7 +7680,7 @@
     ],
     [
       "Axiom Core",
-      "公理核心"
+      "Axiom 核心"
     ],
     [
       "Gryphon",
@@ -7688,7 +7688,7 @@
     ],
     [
       "Solace Dynamics",
-      "慰藉动力"
+      "Solace Dynamics"
     ],
     [
       "Vanguard",
@@ -7708,11 +7708,11 @@
     ],
     [
       "Obsidian Combine",
-      "黑曜石联合体"
+      "Obsidian Combine"
     ],
     [
       "The Obsidian Combine's flagship, black as its maker's name. A heavy main hull with a drooping, crested bow, stepped gun platforms and long rows of amber windows runs beside a narrower weapons hull that ends in an armoured ram with two spinal guns. Three cross-braced bridges tie them together, and a deep trench of lit machinery and hangar mouths runs along every flank under the casemates. A stepped citadel with a glazed command dome, bridge wings and a tower of masts rises aft, and a wide wing with radiator banks crosses the stern, an engine nacelle at each tip.",
-      "黑曜石联合体的旗舰，黑得一如其制造商之名。厚重的主船体有着低垂带冠脊的船首、阶梯状炮台和一排排琥珀色舷窗，与一条较窄的武器船体并行，后者末端是装有两门舰脊炮的装甲撞角。三座交叉支撑的连接桥将两者相连，两侧炮廓下方各延伸着一道深沟，里面是亮着灯的机械和机库口。后部升起阶梯状堡垒，带有玻璃指挥穹顶、舰桥两翼和一座桅杆塔；一片装有散热器组的宽翼横贯船尾，两端各有一个引擎舱。"
+      "Obsidian Combine 的旗舰，黑得一如其制造商之名。厚重的主船体有着低垂带冠脊的船首、阶梯状炮台和一排排琥珀色舷窗，与一条较窄的武器船体并行，后者末端是装有两门舰脊炮的装甲撞角。三座交叉支撑的连接桥将两者相连，两侧炮廓下方各延伸着一道深沟，里面是亮着灯的机械和机库口。后部升起阶梯状堡垒，带有玻璃指挥穹顶、舰桥两翼和一座桅杆塔；一片装有散热器组的宽翼横贯船尾，两端各有一个引擎舱。"
     ],
     [
       "Monolith",
@@ -7784,15 +7784,15 @@
     ],
     [
       "Rhakhar Hegemony",
-      "拉卡尔霸权"
+      "Rhakhar Hegemony"
     ],
     [
       "Zarya Reclamation Works",
-      "曙光回收厂"
+      "Zarya Reclamation Works"
     ],
     [
       "Red Meridian Arms",
-      "赤子午线军工"
+      "Red Meridian Arms"
     ],
     [
       "Union Naval Yards",
@@ -7800,7 +7800,7 @@
     ],
     [
       "Argo Industrial",
-      "阿尔戈工业"
+      "Argo Industrial"
     ],
     [
       "Magpie",
@@ -7808,19 +7808,19 @@
     ],
     [
       "Halcyon Mining Co.",
-      "翡翠鸟矿业公司"
+      "Halcyon Mining Co."
     ],
     [
       "Bastion Freightworks",
-      "堡垒货运"
+      "Bastion Freightworks"
     ],
     [
       "Corvid Logistics",
-      "鸦科物流"
+      "Corvid Logistics"
     ],
     [
       "Gaoyun Heavy Industries",
-      "高云重工"
+      "Gaoyun Heavy Industries"
     ],
     [
       "Mule-E",
@@ -7828,43 +7828,43 @@
     ],
     [
       "Meridian",
-      "子午线"
+      "Meridian"
     ],
     [
       "Meridian Union",
-      "子午线联盟"
+      "Meridian Union"
     ],
     [
       "Helion",
-      "赫利昂"
+      "Helion"
     ],
     [
       "Helion Concord",
-      "赫利昂协约"
+      "Helion Concord"
     ],
     [
       "Varda",
-      "瓦尔达"
+      "Varda"
     ],
     [
       "Varda Dominion",
-      "瓦尔达统治领"
+      "Varda Dominion"
     ],
     [
       "Orion",
-      "猎户座"
+      "Orion"
     ],
     [
       "Orion Free Worlds",
-      "猎户座自由世界"
+      "Orion Free Worlds"
     ],
     [
       "Caldera",
-      "卡尔德拉"
+      "Caldera"
     ],
     [
       "Caldera Syndicate",
-      "卡尔德拉财团"
+      "Caldera Syndicate"
     ],
     [
       "{0} sells only to friends (standing 0 or better)",
@@ -7876,7 +7876,7 @@
     ],
     [
       "RHAKHAR ANOMALY",
-      "拉卡尔异常点"
+      "Rhakhar 异常点"
     ],
     [
       "Needs +40 standing with them (every blueprint)",
@@ -7940,15 +7940,15 @@
     ],
     [
       "Axiom Hive",
-      "公理巢穴"
+      "Axiom 巢穴"
     ],
     [
       "Rhakhar Warcamp",
-      "拉卡尔战营"
+      "Rhakhar 战营"
     ],
     [
       "Rhakhar War Forge",
-      "拉卡尔战争熔炉"
+      "Rhakhar 战争熔炉"
     ],
     [
       "+%d STANDING",
@@ -7964,11 +7964,11 @@
     ],
     [
       "Axiom Ascendant",
-      "公理崛起"
+      "Axiom 崛起"
     ],
     [
       "Rhakhar Crusade",
-      "拉卡尔圣战"
+      "Rhakhar 圣战"
     ],
     [
       "Your standing",
@@ -8020,7 +8020,7 @@
     ],
     [
       "Outposts give work: deliveries, station supply, hunting pirate bands, military patrols, anomalies and rare goods. Standing with the giver opens more of them (+20: all, military ones too).",
-      "前哨站提供工作：送货、空间站补给、猎杀海盗团伙、军事巡逻、异常点和稀有商品。在委托方的声望越高，可接的任务越多（+20：全部，包括军事任务）。"
+      "前哨站提供货运、空间站补给、海盗清剿、军事巡逻、异常调查和稀有商品任务。委托方对你的声望评价越高，可接的任务越多。声望达到 +20 即可接取全部任务，包括军事任务。"
     ],
     [
       "Standing",
@@ -8080,7 +8080,7 @@
     ],
     [
       "Rhakhar gate",
-      "拉卡尔星门"
+      "Rhakhar 星门"
     ],
     [
       "Mission withdrawn before its briefing (%s): %s. Your standing is not affected.",
@@ -8088,7 +8088,7 @@
     ],
     [
       "Rhakhar war band",
-      "拉卡尔战团"
+      "Rhakhar 战团"
     ],
     [
       "+%.1f standing",
@@ -8176,7 +8176,7 @@
     ],
     [
       "Axiom Node %s-%d",
-      "公理节点 %s-%d"
+      "Axiom 节点 %s-%d"
     ],
     [
       "STANDING WITH %s  +%.1f",
@@ -8192,7 +8192,7 @@
     ],
     [
       "A Rhakhar builder: it raises the clans' war halls, smelters, reactors and yards on the spot out of the alloy and cells their freighters bring.",
-      "拉卡尔建造船：用货船运来的合金和能量电池，就地建起氏族的战争大厅、熔炉、反应堆和船坞。"
+      "Rhakhar 建造船：用货船运来的合金和能量电池，就地建起氏族的战争大厅、熔炉、反应堆和船坞。"
     ],
     [
       "Orecutter",
@@ -8200,7 +8200,7 @@
     ],
     [
       "A small Rhakhar mining hull: ore, silicon and ice for its war hall's smelter and reactor. The small yard builds it.",
-      "拉卡尔小型采矿船体：为其战争大厅的熔炉和反应堆采集矿石、硅和冰。由小型船坞建造。"
+      "Rhakhar 小型采矿船体：为其战争大厅的熔炉和反应堆采集矿石、硅和冰。由小型船坞建造。"
     ],
     [
       "Emberlung",
@@ -8208,7 +8208,7 @@
     ],
     [
       "A Rhakhar gas collector: it skims the gas fields for the reactors that burn it into energy cells.",
-      "拉卡尔气体采集船：在气体区域掠取气体，供反应堆燃烧成能量电池。"
+      "Rhakhar 气体采集船：在气体区域掠取气体，供反应堆燃烧成能量电池。"
     ],
     [
       "Bonepicker",
@@ -8216,7 +8216,7 @@
     ],
     [
       "A Rhakhar salvager: it strips the wrecks of every battle for scrap the smelters melt into alloy. What it takes, nobody else can.",
-      "拉卡尔打捞船：拆解每场战斗的残骸，取走废料交给熔炉熔成合金。它拿走的东西，别人再也拿不到。"
+      "Rhakhar 打捞船：拆解每场战斗的残骸，取走废料交给熔炉熔成合金。它拿走的东西，别人再也拿不到。"
     ],
     [
       "Spoilhauler",
@@ -8224,7 +8224,7 @@
     ],
     [
       "A Rhakhar freighter: alloy, cells and raw material between the clans' war halls and to their building sites.",
-      "拉卡尔货船：在氏族战争大厅之间以及工地之间运送合金、电池和原材料。"
+      "Rhakhar 货船：在氏族战争大厅之间以及工地之间运送合金、电池和原材料。"
     ],
     [
       "Conveyor",
@@ -8232,7 +8232,7 @@
     ],
     [
       "An autonomous medium transport of the Axiom. It carries structural alloy, energy cells and raw ore between the machines' complexes and to their building sites. Lightly armed; no crew is required.",
-      "公理的自主中型运输船。在机械基地之间以及工地之间运送结构合金、能量电池和原矿。武装较弱，无需船员。"
+      "Axiom 的自主中型运输船。在机械基地之间以及工地之间运送结构合金、能量电池和原矿。武装较弱，无需船员。"
     ],
     [
       "Devourer",
@@ -8240,7 +8240,7 @@
     ],
     [
       "A large Axiom mining machine the size of a heavy freighter. It strips whole asteroid fields of ore and silicate and carries them home in its great hold. Lightly armed; no crew is required.",
-      "公理的大型采矿机械，体型堪比重型货船。它能剥光整片小行星带的矿石和硅酸盐，装进巨大的货舱运回家。武装较弱，无需船员。"
+      "Axiom 的大型采矿机械，体型堪比重型货船。它能剥光整片小行星带的矿石和硅酸盐，装进巨大的货舱运回家。武装较弱，无需船员。"
     ],
     [
       "Packrat Mk I",
@@ -8280,11 +8280,11 @@
     ],
     [
       "Helion Concord Yards",
-      "赫利昂协约船厂"
+      "Helion Concord 船厂"
     ],
     [
       "A long, needle-nosed Helion frigate in ivory armour with sand-gold plates. Deep machinery trenches run along its spine and flanks, a stepped command deck carries twin sensor towers, and six drive bells push it faster than any frigate of the other powers. Lighter guns and thinner plating are the price of that speed; only the Helion Concord's yards build it.",
-      "一艘细长针鼻的赫利昂护卫舰，象牙色装甲配沙金色板块。机械沟槽沿舰脊和两舷延伸，阶梯式指挥甲板上立着双传感器塔，六个引擎喷口让它比其他强权的任何护卫舰都快。代价是火炮更轻、装甲更薄；只有赫利昂协约的船坞才造它。"
+      "一艘细长针鼻的 Helion 护卫舰，象牙色装甲配沙金色板块。机械沟槽沿舰脊和两舷延伸，阶梯式指挥甲板上立着双传感器塔，六个引擎喷口让它比其他强权的任何护卫舰都快。代价是火炮更轻、装甲更薄；只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Flarestrike",
@@ -8292,7 +8292,7 @@
     ],
     [
       "The Sunward's strike sister: a broad ivory arrowhead with pale sand plates, a deep machinery trench down its foredeck and a command deck set far aft between two crescent galleries. Everything is spent on the charge: three drive bells make it the fastest frigate in known space, and the two long nose barrels hit harder head-on than any other frigate's guns. The price is a light shield, thin plating everywhere but the bow, and only five turrets to cover it. Only the Helion Concord's yards build it.",
-      "Sunward 的突击姊妹舰：宽阔的象牙色箭头，配浅沙色板块，前甲板有一道深机械沟槽，指挥甲板远远靠后，夹在两条新月形长廊之间。一切都押在冲锋上：三个引擎喷口使它成为已知空间最快的护卫舰，船首两根长炮管正面火力强于其他任何护卫舰。代价是护盾轻、除船首外装甲都薄，只有五座炮塔覆盖。只有赫利昂协约的船坞才造它。"
+      "Sunward 的突击姊妹舰：宽阔的象牙色箭头，配浅沙色板块，前甲板有一道深机械沟槽，指挥甲板远远靠后，夹在两条新月形长廊之间。一切都押在冲锋上：三个引擎喷口使它成为已知空间最快的护卫舰，船首两根长炮管正面火力强于其他任何护卫舰。代价是护盾轻、除船首外装甲都薄，只有五座炮塔覆盖。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Lumen",
@@ -8300,7 +8300,7 @@
     ],
     [
       "The Sunward family's tender and screen: a broad ivory hull with sand-gold bands, an open machinery trench from bow to stern and two deckhouses side by side over the wings. It carries no heavy guns - the two bow spikes are sensor booms - but a ring of point-defence lasers and the strongest shield of any Helion frigate, and its holds feed a whole squadron. Slower than its sisters, still quicker than any other power's frigate. Only the Helion Concord's yards build it.",
-      "Sunward 系列的补给与屏护舰：宽阔的象牙色船体，配沙金色条带，机械沟槽从船首通到船尾，两座并列的甲板室位于机翼上方。它不带重炮——船首两根尖刺是传感器吊杆——但有一圈点防御激光，以及所有赫利昂护卫舰中最强的护盾，货舱能供养整支中队。比姊妹舰慢，仍快于其他强权的任何护卫舰。只有赫利昂协约的船坞才造它。"
+      "Sunward 系列的补给与屏护舰：宽阔的象牙色船体，配沙金色条带，机械沟槽从船首通到船尾，两座并列的甲板室位于机翼上方。它不带重炮——船首两根尖刺是传感器吊杆——但有一圈点防御激光，以及所有 Helion 护卫舰中最强的护盾，货舱能供养整支中队。比姊妹舰慢，仍快于其他强权的任何护卫舰。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Brightspear",
@@ -8352,7 +8352,7 @@
     ],
     [
       "The Helion Concord's science flagship: a slim ivory hull two kilometres long, an open instrument trench down its back, a sensor dome with twin masts and a long lance of antennas at its bow. It leads the Concord's expeditions and commands its fleets from behind the best shield Helion builds, and it outruns every other flagship. It was never meant to trade broadsides: two heavy turrets, a handful of cannons and a ring of point-defence lasers are all it carries. Only the Helion Concord's yards build it.",
-      "赫利昂协约的科考旗舰：两公里长的纤细象牙色船体，背部有开放式仪器沟槽，带双桅杆的传感器穹顶，船首是一根长长的天线长矛。它带领协约的远征，在赫利昂所造最好的护盾后方指挥舰队，速度胜过其他所有旗舰。它从未打算和对手对轰：两座重型炮塔、少量加农炮和一圈点防御激光就是它的全部武装。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的科考旗舰：两公里长的纤细象牙色船体，背部有开放式仪器沟槽，带双桅杆的传感器穹顶，船首是一根长长的天线长矛。它带领协约的远征，在 Helion 所造最好的护盾后方指挥舰队，速度胜过其他所有旗舰。它从未打算和对手对轰：两座重型炮塔、少量加农炮和一圈点防御激光就是它的全部武装。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Dawnrunner",
@@ -8360,7 +8360,7 @@
     ],
     [
       "The Helion Concord's everyday freighter: two rounded ivory lobes with sand-gold bands joined by a slim waist, long cargo hatches along the forward lobe and six drive bells in a cluster aft. It is quicker and lighter on the helm than the haulers of the other powers and carries a little more - and its plating is thinner. It has no guns at all; the three spikes under its bow are probes. Only the Helion Concord's yards build it.",
-      "赫利昂协约的日常货船：两个圆润的象牙色舱体配沙金色条带，由纤细的腰部相连，前舱体沿线有长长的货舱盖，船尾聚着六个引擎喷口。它比其他强权的运输船更快、操控更轻，载货也略多——但装甲更薄。它未配备火炮；船首下方的三根尖刺是探针。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的日常货船：两个圆润的象牙色舱体配沙金色条带，由纤细的腰部相连，前舱体沿线有长长的货舱盖，船尾聚着六个引擎喷口。它比其他强权的运输船更快、操控更轻，载货也略多——但装甲更薄。它未配备火炮；船首下方的三根尖刺是探针。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Starcourier",
@@ -8368,7 +8368,7 @@
     ],
     [
       "The Helion Concord's express freighter: a slim ivory hull under a hooded bridge, with two great sand-gold cargo gondolas on stub wings and eight drive mouths behind them. It carries less than a Mule and gets it there a third sooner, which is what the Concord's merchants pay for. Its plating is thin and its only weapons are four point-defence lasers - it outruns what it cannot fight. Only the Helion Concord's yards build it.",
-      "赫利昂协约的快递货船：纤细的象牙色船体，带罩舰桥，短翼上是两个巨大的沙金色货物吊舱，后面是八个引擎口。它的载货量不及 Mule，却能提早三分之一的时间送到，这正是协约商人愿意付钱的原因。装甲薄，唯一的武器是四门点防御激光——打不过的，它就跑过。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的快递货船：纤细的象牙色船体，带罩舰桥，短翼上是两个巨大的沙金色货物吊舱，后面是八个引擎口。它的载货量不及 Mule，却能提早三分之一的时间送到，这正是协约商人愿意付钱的原因。装甲薄，唯一的武器是四门点防御激光——打不过的，它就跑过。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Sunskipper",
@@ -8376,7 +8376,7 @@
     ],
     [
       "The Helion Concord's courier: a long ivory dart with a teal canopy at the very bow and a stern that is all engine - a fist of drive bells twice as wide as the hull deserves. It is the fastest freighter in known space and it pays for that twice: the hold is small and the plating is thin enough to hear rain through. It has no guns at all. Only the Helion Concord's yards build it.",
-      "赫利昂协约的信使船：细长的象牙色飞镖，最前端是青色舱盖，船尾全是引擎——一簇引擎喷口比船体应有的宽度还宽一倍。它是已知空间最快的货船，也为此付出双重代价：货舱很小，装甲薄得能听见雨声。它未配备火炮。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的信使船：细长的象牙色飞镖，最前端是青色舱盖，船尾全是引擎——一簇引擎喷口比船体应有的宽度还宽一倍。它是已知空间最快的货船，也为此付出双重代价：货舱很小，装甲薄得能听见雨声。它未配备火炮。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Sunwatch",
@@ -8388,7 +8388,7 @@
     ],
     [
       "The Helion Concord's small bulk freighter: a forked ivory bow with a cockpit on each prong, two great roof hatches over the hold and rows of containers clamped along the keel, ten drive bells behind. It carries half as much again as the common small haulers, at no better than their pace - slow by the Concord's own measure - under plating a little thinner than theirs. It has no guns at all. Only the Helion Concord's yards build it.",
-      "赫利昂协约的小型散货船：分叉的象牙色船首，每根叉上各有一个驾驶舱，货舱顶部有两个大舱口，龙骨沿线夹着成排货箱，后面是十个引擎喷口。它的载货量比常见小型运输船多一半，速度却并不更快——按协约自己的标准算很慢——装甲也略薄。它未配备火炮。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的小型散货船：分叉的象牙色船首，每根叉上各有一个驾驶舱，货舱顶部有两个大舱口，龙骨沿线夹着成排货箱，后面是十个引擎喷口。它的载货量比常见小型运输船多一半，速度却并不更快——按协约自己的标准算很慢——装甲也略薄。它未配备火炮。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Heliospan",
@@ -8396,7 +8396,7 @@
     ],
     [
       "The Helion Concord's working freighter: a long flat ivory hull with a dark cargo deck down its spine, four hold covers in a row and two great doors in its belly, the bridge a single pane at the bow. It carries a little more than a Mule a little faster, under plating a little thinner - the Concord's merchants count the difference in runs a season. Four point-defence lasers are all its arms. Only the Helion Concord's yards build it.",
-      "赫利昂协约的作业货船：细长平坦的象牙色船体，舰脊是深色货运甲板，四块舱盖排成一行，腹部有两扇大门，舰桥是船首的一整块玻璃。它比 Mule 载货略多、速度略快，装甲略薄——协约的商人以每季度多跑几趟来计算这点差别。四门点防御激光是它仅有的武装。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的作业货船：细长平坦的象牙色船体，舰脊是深色货运甲板，四块舱盖排成一行，腹部有两扇大门，舰桥是船首的一整块玻璃。它比 Mule 载货略多、速度略快，装甲略薄——协约的商人以每季度多跑几趟来计算这点差别。四门点防御激光是它仅有的武装。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Lightbound",
@@ -8404,7 +8404,7 @@
     ],
     [
       "The Helion Concord's express heavy freighter: four broad ivory cargo lobes spread like a moth's wings from a long spine, a bridge block at the bow and a machinery island over four great drive bells. It carries less than a Caravan and crosses a sector a third sooner - the Concord's long-haul contracts are written around it. Its plating is thin for its size and five point-defence lasers are all its arms. Only the Helion Concord's yards build it.",
-      "赫利昂协约的快递重型货船：四个宽阔的象牙色货物舱体像蛾翅一样从长长的舰脊展开，船首是舰桥，四个大型引擎喷口上方是机械岛。它的载货量不及 Caravan，穿越一个星区却能提早三分之一的时间——协约的长途合同都围绕它来签。以其体型而言装甲偏薄，五门点防御激光是它仅有的武装。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的快递重型货船：四个宽阔的象牙色货物舱体像蛾翅一样从长长的舰脊展开，船首是舰桥，四个大型引擎喷口上方是机械岛。它的载货量不及 Caravan，穿越一个星区却能提早三分之一的时间——协约的长途合同都围绕它来签。以其体型而言装甲偏薄，五门点防御激光是它仅有的武装。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Dawnshield",
@@ -8416,7 +8416,7 @@
     ],
     [
       "The Helion Concord's strongbox: a broad, flat ivory hull of six cargo holds under heavy plates, twelve loading doors, a low machinery island and eight drive bells aft. It is the slowest of the Concord's freighters and carries a quarter more than a Caravan behind thicker plating than any of its sisters - still light beside the bulk haulers of the other powers. Five point-defence lasers are all its arms. Only the Helion Concord's yards build it.",
-      "赫利昂协约的保险箱：宽阔扁平的象牙色船体，重型装甲板下有六个货舱，十二扇装卸门，低矮的机械岛，船尾八个引擎喷口。它是协约货船中最慢的，载货量比 Caravan 多四分之一，装甲比所有姊妹舰都厚——但与其他强权的散货船相比仍显单薄。五门点防御激光是它仅有的武装。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的保险箱：宽阔扁平的象牙色船体，重型装甲板下有六个货舱，十二扇装卸门，低矮的机械岛，船尾八个引擎喷口。它是协约货船中最慢的，载货量比 Caravan 多四分之一，装甲比所有姊妹舰都厚——但与其他强权的散货船相比仍显单薄。五门点防御激光是它仅有的武装。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Rayharvest",
@@ -8424,7 +8424,7 @@
     ],
     [
       "The Helion Concord's gas collector: a broad ivory hull pinched at the waist, two great intake scoops with compressor wheels under its bow and rows of pressure tanks down a sunken keel channel, two deep drive bells aft. It skims the hydrogen and helium clouds a little quicker than a Mule-G and fills a little less, under thinner plating. Four point-defence lasers are all its arms. Only the Helion Concord's yards build it.",
-      "赫利昂协约的气体采集船：宽阔的象牙色船体，腰部收窄，船首下方是两个带压缩机叶轮的大型进气罩，下沉的龙骨通道里排着成排压力罐，船尾是两个深深的引擎喷口。它掠取氢氦云的速度比 Mule-G 略快，装载量略少，装甲更薄。四门点防御激光是它仅有的武装。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的气体采集船：宽阔的象牙色船体，腰部收窄，船首下方是两个带压缩机叶轮的大型进气罩，下沉的龙骨通道里排着成排压力罐，船尾是两个深深的引擎喷口。它掠取氢氦云的速度比 Mule-G 略快，装载量略少，装甲更薄。四门点防御激光是它仅有的武装。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Astrolabe",
@@ -8432,7 +8432,7 @@
     ],
     [
       "The Helion Concord's prospector: a forked ivory hull with a glazed cab between the prongs, ore hoppers on both forks and a crusher sunk into its stern, the mining laser cannon slung under the bow on a plain mounting plate. Quicker and lighter on the helm than the haulers others fit out for the belts, it carries a little more ore under thinner plating. It has no guns - its pilot cuts the rich veins out of the rock with the laser. Only the Helion Concord's yards build it.",
-      "赫利昂协约的勘探船：分叉的象牙色船体，两叉之间是玻璃驾驶室，两根叉上各有矿石料斗，船尾下沉着一台破碎机，采矿激光炮用普通安装板吊在船首下方。它比其他势力为矿带改装的运输船更快、操控更轻，载矿略多，装甲更薄。它没有火炮——飞行员用激光从岩石中切出富矿脉。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的勘探船：分叉的象牙色船体，两叉之间是玻璃驾驶室，两根叉上各有矿石料斗，船尾下沉着一台破碎机，采矿激光炮用普通安装板吊在船首下方。它比其他势力为矿带改装的运输船更快、操控更轻，载矿略多，装甲更薄。它没有火炮——飞行员用激光从岩石中切出富矿脉。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Adamant",
@@ -8440,7 +8440,7 @@
     ],
     [
       "The Helion Concord's armoured miner: a broad ivory hull under heavy plates, a glazed cab in a pod at the bow, low armoured ore hoppers with crushers on both aft wings and six drive bells in the stern. It works the dangerous belts - no quicker than the common mining haulers, but its plating is the thickest of any small Helion hull and it carries a fifth more ore. It has no guns; the mining laser cannon hangs under its bow. Only the Helion Concord's yards build it.",
-      "赫利昂协约的装甲采矿船：宽阔的象牙色船体覆着重型装甲板，船首吊舱里是玻璃驾驶室，两侧后翼各有低矮的装甲矿石料斗和破碎机，船尾六个引擎喷口。它在危险矿带作业——速度并不比普通采矿运输船快，但装甲是赫利昂小型船体中最厚的，载矿量多五分之一。它没有火炮；采矿激光炮挂在船首下方。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的装甲采矿船：宽阔的象牙色船体覆着重型装甲板，船首吊舱里是玻璃驾驶室，两侧后翼各有低矮的装甲矿石料斗和破碎机，船尾六个引擎喷口。它在危险矿带作业——速度并不比普通采矿运输船快，但装甲是 Helion 小型船体中最厚的，载矿量多五分之一。它没有火炮；采矿激光炮挂在船首下方。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Archimedes",
@@ -8448,7 +8448,7 @@
     ],
     [
       "The Helion Concord's builder: two ivory hulls in line, each flanked by sand-gold nacelles, a truss gantry crane riding over the cargo troughs of the aft hull with station modules in their cradles, a boom crane at rest on either aft shelf and manipulator jaws in the forward nacelles. It places framework and modules a little quicker than a Mule Constructor and carries a little less, under thinner plating. Six point-defence lasers keep the site clear of drones. Only the Helion Concord's yards build it.",
-      "赫利昂协约的建造船：两个象牙色船体首尾相连，各配沙金色引擎舱，桁架龙门起重机跨在后船体的货槽上，货槽托架里是空间站模块，两侧后架上各停着一台臂式起重机，前引擎舱里是机械钳。它放置框架和模块比 Mule 工程型略快，载量略少，装甲更薄。六门点防御激光保证工地不受无人机骚扰。只有赫利昂协约的船坞才造它。"
+      "Helion Concord 的建造船：两个象牙色船体首尾相连，各配沙金色引擎舱，桁架龙门起重机跨在后船体的货槽上，货槽托架里是空间站模块，两侧后架上各停着一台臂式起重机，前引擎舱里是机械钳。它放置框架和模块比 Mule 工程型略快，载量略少，装甲更薄。六门点防御激光保证工地不受无人机骚扰。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "Ironbound",
@@ -8456,11 +8456,11 @@
     ],
     [
       "Varda Admiralty Yards",
-      "瓦尔达海军部船厂"
+      "Varda Admiralty 船厂"
     ],
     [
       "The Varda Dominion's line frigate: a long wedge of graphite armour in broad plates, bordeaux fields down its bow, a squat bridge tower with slit windows and four slot drives in armoured housings. It is slower than the frigates of the other powers and carries more guns than any of them - six cannons and nine point-defence lasers behind plating a little thicker than the common line. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的战列护卫舰：一枚由宽大石墨色装甲板组成的长楔形，船首铺着波尔多红区块，矮墩的舰桥塔带窄缝舷窗，装甲外壳里有四台缝隙引擎。它比其他强权的护卫舰慢，火炮却比任何一艘都多——六门加农炮和九门点防御激光，装甲比普通战列线略厚。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的战列护卫舰：一枚由宽大石墨色装甲板组成的长楔形，船首铺着波尔多红区块，矮墩的舰桥塔带窄缝舷窗，装甲外壳里有四台缝隙引擎。它比其他强权的护卫舰慢，火炮却比任何一艘都多——六门加农炮和九门点防御激光，装甲比普通战列线略厚。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Ironmantle",
@@ -8468,7 +8468,7 @@
     ],
     [
       "The Varda Dominion's armoured frigate: a broad graphite hull with bordeaux plates on its flanks, a stepped superstructure and gun blocks on the after deck, two drives in armoured housings. It is the slowest frigate of the Dominion and carries the heaviest plating of any - six cannons and eight point-defence lasers behind armour a quarter thicker than the common line. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的装甲护卫舰：宽阔的石墨色船体，两舷有波尔多红板块，阶梯式上层建筑和炮台位于后甲板，两台引擎装在装甲外壳里。它是统治领最慢的护卫舰，装甲却是最重的——六门加农炮和八门点防御激光，装甲比普通战列线厚四分之一。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的装甲护卫舰：宽阔的石墨色船体，两舷有波尔多红板块，阶梯式上层建筑和炮台位于后甲板，两台引擎装在装甲外壳里。它是统治领最慢的护卫舰，装甲却是最重的——六门加农炮和八门点防御激光，装甲比普通战列线厚四分之一。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Redwarden",
@@ -8512,7 +8512,7 @@
     ],
     [
       "The Varda Dominion's armoured heavy freighter: a long graphite hull with blood-red fields, ribbed cargo doors under its belly, container rows along its galleries and folded docking arms in its waist, driven by seven round engines. Slower than a Caravan and carrying a little less, it is plated like a warship and armed to match - two cannons and a screen of point-defence lasers see its cargo through without an escort. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的装甲重型货船：长长的石墨色船体，带血红色区块，腹部是带筋条的货舱门，廊道沿线是成排货箱，腰部收着对接臂，由七台圆形引擎推动。它比 Caravan 慢，载货略少，装甲如战舰，火力也相称——两门加农炮和一圈点防御激光，无需护航就能把货物送到。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的装甲重型货船：长长的石墨色船体，带血红色区块，腹部是带筋条的货舱门，廊道沿线是成排货箱，腰部收着对接臂，由七台圆形引擎推动。它比 Caravan 慢，载货略少，装甲如战舰，火力也相称——两门加农炮和一圈点防御激光，无需护航就能把货物送到。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Irondominion",
@@ -8520,7 +8520,7 @@
     ],
     [
       "The Varda Dominion's garrison transport: a long graphite hull with blood-red plating over its troop decks, a tall bridge tower aft, four armoured troop locks on its stern nacelles and six round drives in its stern pocket. It carries a garrison and its stores to a newly taken system - half a freighter's hold and decks for a regiment - and is armoured and armed to arrive. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的驻军运输船：长长的石墨色船体，兵员甲板上覆着血红色装甲，后部是高高的舰桥塔，船尾引擎舱上有四个装甲兵员闸门，船尾凹槽里是六台圆形引擎。它把驻军及其补给运往新占领的星系——半个货船的货舱，外加可容纳一个团的甲板——装甲和火力足以保证抵达。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的驻军运输船：长长的石墨色船体，兵员甲板上覆着血红色装甲，后部是高高的舰桥塔，船尾引擎舱上有四个装甲兵员闸门，船尾凹槽里是六台圆形引擎。它把驻军及其补给运往新占领的星系——半个货船的货舱，外加可容纳一个团的甲板——装甲和火力足以保证抵达。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Blackbarge",
@@ -8528,7 +8528,7 @@
     ],
     [
       "The Varda Dominion's container barge: a graphite spine carrying four armoured container pods with blood-red panels, ribbed cargo doors along their undersides and a docking arm folded at each waist, driven by four round engines. Slower than a Mule, it carries as much and is plated like a patrol ship, with six point-defence lasers along its spine. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的货箱驳船：石墨色舰脊上载着四个装甲货箱舱，带血红色面板，底部是带筋条的货舱门，每个腰部折叠着一条对接臂，由四台圆形引擎推动。它比 Mule 慢，载货量相当，装甲如巡逻舰，舰脊上有六门点防御激光。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的货箱驳船：石墨色舰脊上载着四个装甲货箱舱，带血红色面板，底部是带筋条的货舱门，每个腰部折叠着一条对接臂，由四台圆形引擎推动。它比 Mule 慢，载货量相当，装甲如巡逻舰，舰脊上有六门点防御激光。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Stonejaw",
@@ -8536,7 +8536,7 @@
     ],
     [
       "The Varda Dominion's armoured miner: a graphite hull with blood-red plates on its broad stern, two ore nacelles whose jaws hold crusher rollers, and the mining laser cannon slung under the bow on a plain mounting plate. Slower than the other powers' prospectors, it is plated to keep working where the rocks fly. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的装甲采矿船：石墨色船体，宽阔的船尾有血红色板块，两个矿石引擎舱的钳口里是破碎辊，采矿激光炮用普通安装板吊在船首下方。它比其他强权的勘探船慢，装甲足以在碎石横飞的地方继续作业。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的装甲采矿船：石墨色船体，宽阔的船尾有血红色板块，两个矿石引擎舱的钳口里是破碎辊，采矿激光炮用普通安装板吊在船首下方。它比其他强权的勘探船慢，装甲足以在碎石横飞的地方继续作业。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Ironlung",
@@ -8544,7 +8544,7 @@
     ],
     [
       "The Varda Dominion's gas collector: four great graphite pressure tanks bound in armoured bands round a central spine, blood-red plating on the bow and stern blocks, grilled intakes in its bow and five round drives in its stern panel. Slower than a Mule-G and as roomy, it is plated to work the gas clouds of contested systems. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的气体采集船：四个巨大的石墨色压力罐，用装甲带绑在中央舰脊上，船首和船尾块覆着血红色装甲，船首有格栅进气口，船尾面板上有五台圆形引擎。它比 Mule-G 慢，容量相当，装甲足以在争议星系的气体云中作业。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的气体采集船：四个巨大的石墨色压力罐，用装甲带绑在中央舰脊上，船首和船尾块覆着血红色装甲，船首有格栅进气口，船尾面板上有五台圆形引擎。它比 Mule-G 慢，容量相当，装甲足以在争议星系的气体云中作业。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Ironmule",
@@ -8552,7 +8552,7 @@
     ],
     [
       "The Varda Dominion's small hauler: two graphite cargo bodies on a common spine with blood-red bands, ribbed cargo doors along their undersides, a bridge block forward and eight round drives in two armoured housings. Slower than an Aurora, it carries more and takes more punishment. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的小型运输船：两个石墨色货舱体连在共用的舰脊上，带血红色条带，底部是带筋条的货舱门，前部是舰桥，两个装甲外壳里共有八台圆形引擎。它比 Aurora 慢，载货更多，也更抗打。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的小型运输船：两个石墨色货舱体连在共用的舰脊上，带血红色条带，底部是带筋条的货舱门，前部是舰桥，两个装甲外壳里共有八台圆形引擎。它比 Aurora 慢，载货更多，也更抗打。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Bulwark",
@@ -8560,7 +8560,7 @@
     ],
     [
       "The Varda Dominion's armoured courier: a closed graphite wedge with blood-red plates on its bow and its stern hold, sunken cargo doors under the stern and four round drives in three armoured housings. It carries less than an Aurora and flies a little slower, but its plating is thicker - the ship the Varda Admiralty trusts with what must arrive. Unarmed. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的装甲信使船：封闭的石墨色楔形，船首和尾舱有血红色板块，船尾下方是下沉式货舱门，三个装甲外壳里有四台圆形引擎。它的载货量不及 Aurora，飞得也略慢，但装甲更厚——瓦尔达海军部把必须送达的东西托付给它。无武装。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的装甲信使船：封闭的石墨色楔形，船首和尾舱有血红色板块，船尾下方是下沉式货舱门，三个装甲外壳里有四台圆形引擎。它的载货量不及 Aurora，飞得也略慢，但装甲更厚——Varda Admiralty 把必须送达的东西托付给它。无武装。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Ironwright",
@@ -8568,7 +8568,7 @@
     ],
     [
       "The Varda Dominion's construction ship: two graphite hulls joined by bridging decks round an open work channel, blood-red plating on their ends, four heavy crane arms on bolted slewing rings and material stores in its waist, driven by four round engines. Slower than a Mule Constructor and plated to work on contested ground, it raises the Varda Dominion's stations. Only the Varda Admiralty's yards build it.",
-      "瓦尔达统治领的建造船：两个石墨色船体由桥接甲板连成一体，环绕着开放的作业通道，两端有血红色装甲，四条重型起重臂装在栓接的回转环上，腰部是材料库，由四台圆形引擎推动。它比 Mule 工程型慢，装甲足以在争议地带作业，瓦尔达统治领的空间站由它建起。只有瓦尔达海军部的船坞才造它。"
+      "Varda Dominion 的建造船：两个石墨色船体由桥接甲板连成一体，环绕着开放的作业通道，两端有血红色装甲，四条重型起重臂装在栓接的回转环上，腰部是材料库，由四台圆形引擎推动。它比 Mule 工程型慢，装甲足以在争议地带作业，Varda Dominion 的空间站由它建起。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "Grovekeeper",
@@ -8576,11 +8576,11 @@
     ],
     [
       "Meridian Union Yards",
-      "子午线联盟船厂"
+      "Meridian Union 船厂"
     ],
     [
       "The Meridian Union's shield frigate: a long pearl-white wedge with broad sage-green fields on its deck, rows of round portholes, shield emitter discs set into its plating and four round drives with turquoise throats. It flies as fast as any frigate and carries a far stronger shield than most, but behind it the hull is light and its guns are few - a ship that keeps its convoy whole rather than one that hunts. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的护盾护卫舰：长长的珍珠白楔形，甲板上有宽阔的鼠尾草绿区块，成排圆形舷窗，装甲板中嵌着护盾发射盘，四台圆形引擎带青绿色喷口。它的速度不亚于任何护卫舰，护盾比大多数都强得多，但船体很轻，火炮也少——它守护的是船队的完整，而不是去猎杀。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的护盾护卫舰：长长的珍珠白楔形，甲板上有宽阔的鼠尾草绿区块，成排圆形舷窗，装甲板中嵌着护盾发射盘，四台圆形引擎带青绿色喷口。它的速度不亚于任何护卫舰，护盾比大多数都强得多，但船体很轻，火炮也少——它守护的是船队的完整，而不是去猎杀。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Rainward",
@@ -8588,7 +8588,7 @@
     ],
     [
       "The Meridian Union's escort frigate: a long pearl-white blade with clean sage-green fields along its spine and aft wings, oval bridge windows and two round drives with turquoise throats. A touch quicker than most frigates and shielded far beyond them, it screens convoys against fighters with eight point-defence lasers - its hull is light and its two cannons are few. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的护航型护卫舰：长长的珍珠白刀锋，舰脊和后翼有整洁的鼠尾草绿区块，椭圆形舰桥舷窗，两台圆形引擎带青绿色喷口。它比多数护卫舰略快，护盾强得多，以八门点防御激光为船队抵御战斗机——船体轻，两门加农炮也不多。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的护航型护卫舰：长长的珍珠白刀锋，舰脊和后翼有整洁的鼠尾草绿区块，椭圆形舰桥舷窗，两台圆形引擎带青绿色喷口。它比多数护卫舰略快，护盾强得多，以八门点防御激光为船队抵御战斗机——船体轻，两门加农炮也不多。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Riverwatch",
@@ -8596,7 +8596,7 @@
     ],
     [
       "The Meridian Union's picket corvette: a pearl-white arrowhead with sage-green fields on its deck, a domed bridge ringed with oval windows and round drives with turquoise throats in its nacelles. As quick as any patrol cutter and shielded well beyond them, it watches the Union's lanes with six point-defence lasers and leaves the heavy fighting to others. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的哨戒轻护舰：珍珠白箭头，甲板上有鼠尾草绿区块，圆顶舰桥环绕着椭圆舷窗，引擎舱里是带青绿色喷口的圆形引擎。它的速度不亚于任何巡逻艇，护盾强得多，用六门点防御激光守望联盟的航道，把重型战斗留给别人。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的哨戒轻护舰：珍珠白箭头，甲板上有鼠尾草绿区块，圆顶舰桥环绕着椭圆舷窗，引擎舱里是带青绿色喷口的圆形引擎。它的速度不亚于任何巡逻艇，护盾强得多，用六门点防御激光守望联盟的航道，把重型战斗留给别人。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Sylvan",
@@ -8604,7 +8604,7 @@
     ],
     [
       "The Meridian Union's patrol corvette: a slender pearl-white dagger with a broad sage-green field across its shoulders, a low bridge block with oval windows and four small round drives in its stern gallery. A little quicker than other patrol cutters and shielded far beyond them, it carries a keel cannon and four point-defence lasers - enough to chase off a raider, not to fight a warship. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的巡逻轻护舰：纤细的珍珠白匕首，肩部有一大片鼠尾草绿区块，低矮的舰桥带椭圆舷窗，尾廊里有四台小型圆形引擎。它比其他巡逻艇略快，护盾强得多，配一门龙骨加农炮和四门点防御激光——足以赶走袭击者，却不足以对抗战舰。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的巡逻轻护舰：纤细的珍珠白匕首，肩部有一大片鼠尾草绿区块，低矮的舰桥带椭圆舷窗，尾廊里有四台小型圆形引擎。它比其他巡逻艇略快，护盾强得多，配一门龙骨加农炮和四门点防御激光——足以赶走袭击者，却不足以对抗战舰。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Lifelink",
@@ -8616,7 +8616,7 @@
     ],
     [
       "The Meridian Union's escort destroyer: a long pearl-white hull with a sage-green foredeck around an oval deckhouse, a slim bridge tower aft and four round drives with turquoise throats in its stern bay. A little quicker than other destroyers and shielded far beyond them, it escorts the Union's convoys with a heavy cannon, two cannons and a screen of point-defence lasers - its hull is light, its plating thin. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的护航驱逐舰：长长的珍珠白船体，鼠尾草绿的前甲板环绕着椭圆形甲板室，后部是纤细的舰桥塔，尾舱里有四台带青绿色喷口的圆形引擎。它比其他驱逐舰略快，护盾强得多，用一座重型加农炮塔、两门加农炮和一圈点防御激光为联盟的船队护航——船体轻，装甲薄。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的护航驱逐舰：长长的珍珠白船体，鼠尾草绿的前甲板环绕着椭圆形甲板室，后部是纤细的舰桥塔，尾舱里有四台带青绿色喷口的圆形引擎。它比其他驱逐舰略快，护盾强得多，用一座重型加农炮塔、两门加农炮和一圈点防御激光为联盟的船队护航——船体轻，装甲薄。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Greenmantle",
@@ -8624,7 +8624,7 @@
     ],
     [
       "The Meridian Union's shield battleship: a vast pearl-white wedge with a sage-green deck stepping up to a terraced citadel, radar domes on its towers and round drives with turquoise throats under its stern. It keeps pace with any battleship and carries a shield none can match, but its hull is light for its size and its guns are fewer than a warship's - a fortress for convoys rather than a ship of the line. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的护盾战列舰：巨大的珍珠白楔形，鼠尾草绿的甲板层层抬升成梯田式堡垒，塔楼上有雷达穹顶，船尾下方是带青绿色喷口的圆形引擎。它的速度不亚于任何战列舰，护盾无人能及，但就其体型而言船体偏轻，火炮也少于一般战舰——它是船队的堡垒，而不是战列线上的主力。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的护盾战列舰：巨大的珍珠白楔形，鼠尾草绿的甲板层层抬升成梯田式堡垒，塔楼上有雷达穹顶，船尾下方是带青绿色喷口的圆形引擎。它的速度不亚于任何战列舰，护盾无人能及，但就其体型而言船体偏轻，火炮也少于一般战舰——它是船队的堡垒，而不是战列线上的主力。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Tidewarden",
@@ -8632,7 +8632,7 @@
     ],
     [
       "The Meridian Union's bastion destroyer: a long pearl-white wedge with one broad sage-green field around its low superstructure and two round drives with turquoise throats in its belly nacelles. A little slower than other destroyers, it carries the strongest shield of any destroyer in known space and stands in front of the Union's convoys while its two heavy cannons and ten point-defence lasers answer. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的堡垒驱逐舰：长长的珍珠白楔形，低矮的上层建筑周围是一整片宽阔的鼠尾草绿区块，腹部引擎舱里有两台带青绿色喷口的圆形引擎。它比其他驱逐舰略慢，却拥有已知空间所有驱逐舰中最强的护盾，挡在联盟船队之前，由两座重型加农炮塔和十门点防御激光还击。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的堡垒驱逐舰：长长的珍珠白楔形，低矮的上层建筑周围是一整片宽阔的鼠尾草绿区块，腹部引擎舱里有两台带青绿色喷口的圆形引擎。它比其他驱逐舰略慢，却拥有已知空间所有驱逐舰中最强的护盾，挡在联盟船队之前，由两座重型加农炮塔和十门点防御激光还击。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Sanctuary",
@@ -8640,7 +8640,7 @@
     ],
     [
       "The Meridian Union's bastion battleship: a long pearl-white blade with a broad sage-green deck around a terraced command block and three great round drives with turquoise throats in its stern. A little slower than other battleships, it carries the strongest shield in known space and holds a line by enduring rather than by firepower - two heavy cannons, four cannons and a dense screen of point-defence lasers. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的堡垒战列舰：长长的珍珠白刀锋，宽阔的鼠尾草绿甲板环绕着梯田式指挥块，船尾有三台带青绿色喷口的巨大圆形引擎。它比其他战列舰略慢，拥有已知空间最强的护盾，靠坚韧而非火力守住战线——两座重型加农炮塔、四门加农炮和密集的点防御激光。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的堡垒战列舰：长长的珍珠白刀锋，宽阔的鼠尾草绿甲板环绕着梯田式指挥块，船尾有三台带青绿色喷口的巨大圆形引擎。它比其他战列舰略慢，拥有已知空间最强的护盾，靠坚韧而非火力守住战线——两座重型加农炮塔、四门加农炮和密集的点防御激光。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Bloomhaven",
@@ -8648,7 +8648,7 @@
     ],
     [
       "The Meridian Union's fleet battleship: a long pearl-white wedge with a sage-green deck framing a stepped citadel, radar domes on its tower and five round drives with turquoise throats under its stern. The quickest and best-armed of the Union's battleships, it still trades guns for shields - three heavy cannons and six cannons behind a shield few warships can break, on a hull lighter than theirs. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "子午线联盟的舰队战列舰：长长的珍珠白楔形，鼠尾草绿的甲板衬着阶梯式堡垒，塔楼上有雷达穹顶，船尾下方有五台带青绿色喷口的圆形引擎。它是联盟战列舰中最快、火力最强的，但仍以火炮换护盾——三座重型加农炮塔和六门加农炮，躲在少有战舰能击破的护盾之后，船体却比它们更轻。只有子午线联盟的船坞以低廉成本成批建造。"
+      "Meridian Union 的舰队战列舰：长长的珍珠白楔形，鼠尾草绿的甲板衬着阶梯式堡垒，塔楼上有雷达穹顶，船尾下方有五台带青绿色喷口的圆形引擎。它是联盟战列舰中最快、火力最强的，但仍以火炮换护盾——三座重型加农炮塔和六门加农炮，躲在少有战舰能击破的护盾之后，船体却比它们更轻。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Lifespan",
@@ -8656,7 +8656,7 @@
     ],
     [
       "The flagship of the Meridian Union: a two-kilometre pearl-white wedge with broad sage-green fields on its aft wings, a stepped bridge tower amidships and six round drives with turquoise throats in its stern. It carries the strongest shield any flagship has ever raised and few guns behind it - two heavy cannons, two cannons and a screen of point-defence lasers - for the Union sends it to shelter its convoys and its people, not to win battles alone. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的旗舰：两公里长的珍珠白楔形，后翼有宽阔的鼠尾草绿区块，舰体中部是阶梯式舰桥塔，船尾有六台带青绿色喷口的圆形引擎。它拥有任何旗舰所能撑起的最强护盾，护盾之后火炮很少——两座重型加农炮塔、两门加农炮和一圈点防御激光——因为联盟派它是去庇护船队和民众，而不是独自赢得战斗。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的旗舰：两公里长的珍珠白楔形，后翼有宽阔的鼠尾草绿区块，舰体中部是阶梯式舰桥塔，船尾有六台带青绿色喷口的圆形引擎。它拥有任何旗舰所能撑起的最强护盾，护盾之后火炮很少——两座重型加农炮塔、两门加农炮和一圈点防御激光——因为联盟派它是去庇护船队和民众，而不是独自赢得战斗。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Everspring",
@@ -8664,7 +8664,7 @@
     ],
     [
       "The Meridian Union's fleet flagship: a two-kilometre pearl-white blade with sage-green fields flowing along its deck, a grey service trench down its spine, a terraced command tower aft and four round drives with turquoise throats in its stern. The quickest of the great flagships and the best armed of the Union's, it still trusts its shield before its guns - three heavy cannons and two cannons behind a screen of point-defence lasers. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的舰队旗舰：两公里长的珍珠白刀锋，鼠尾草绿区块沿甲板流淌，舰脊是一道灰色维修沟槽，后部是梯田式指挥塔，船尾有四台带青绿色喷口的圆形引擎。它是大型旗舰中最快的，也是联盟中火力最强的，但仍然先靠护盾、后靠火炮——三座重型加农炮塔和两门加农炮，外加一圈点防御激光。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的舰队旗舰：两公里长的珍珠白刀锋，鼠尾草绿区块沿甲板流淌，舰脊是一道灰色维修沟槽，后部是梯田式指挥塔，船尾有四台带青绿色喷口的圆形引擎。它是大型旗舰中最快的，也是联盟中火力最强的，但仍然先靠护盾、后靠火炮——三座重型加农炮塔和两门加农炮，外加一圈点防御激光。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Arboretum",
@@ -8672,7 +8672,7 @@
     ],
     [
       "The Meridian Union's container freighter: a long pearl-white hull with sage-green cargo modules on its flanks, open loading docks forward, a low bridge in its rounded bow and ten round drives with turquoise throats in its stern. It carries as much as any freighter of its size behind a stronger shield than theirs, and trusts a screen of point-defence lasers and the Union's escorts for the rest. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的货箱货船：长长的珍珠白船体，两舷是鼠尾草绿的货物模块，前部是开放式装卸坞，圆润的船首里是低矮的舰桥，船尾有十台带青绿色喷口的圆形引擎。它的载货量不亚于同级别的任何货船，护盾却更强，其余就交给点防御激光和联盟的护航舰。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的货箱货船：长长的珍珠白船体，两舷是鼠尾草绿的货物模块，前部是开放式装卸坞，圆润的船首里是低矮的舰桥，船尾有十台带青绿色喷口的圆形引擎。它的载货量不亚于同级别的任何货船，护盾却更强，其余就交给点防御激光和联盟的护航舰。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Pollen",
@@ -8680,7 +8680,7 @@
     ],
     [
       "The Meridian Union's light hauler: a slender pearl-white hull with long sage-green sides, rows of container bays along its flanks, a small bridge forward, a tower aft and two round drives with turquoise throats. As quick and roomy as an Aurora, it raises a stronger shield and carries no guns at all. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的轻型运输船：纤细的珍珠白船体，两侧是长长的鼠尾草绿舷板，两舷排着成排货箱舱，前部是小舰桥，后部是塔楼，两台圆形引擎带青绿色喷口。它与 Aurora 一样快、一样宽敞，护盾更强，未配备火炮。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的轻型运输船：纤细的珍珠白船体，两侧是长长的鼠尾草绿舷板，两舷排着成排货箱舱，前部是小舰桥，后部是塔楼，两台圆形引擎带青绿色喷口。它与 Aurora 一样快、一样宽敞，护盾更强，未配备火炮。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Evergrove",
@@ -8688,7 +8688,7 @@
     ],
     [
       "The Meridian Union's bay freighter: a long pearl-white hull with sage-green sides, seven open loading bays a side stacked with containers, a low deckhouse aft and four round drives with turquoise throats. It flies and carries like a Mule behind a stronger shield, with a few point-defence lasers for the rest. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的货舱货船：长长的珍珠白船体，鼠尾草绿的舷侧，每侧七个开放式装卸舱，堆满货箱，后部是低矮的甲板室，四台圆形引擎带青绿色喷口。它的飞行和载货与 Mule 相当，护盾更强，其余靠几门点防御激光。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的货舱货船：长长的珍珠白船体，鼠尾草绿的舷侧，每侧七个开放式装卸舱，堆满货箱，后部是低矮的甲板室，四台圆形引擎带青绿色喷口。它的飞行和载货与 Mule 相当，护盾更强，其余靠几门点防御激光。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Rootcutter",
@@ -8696,7 +8696,7 @@
     ],
     [
       "The Meridian Union's miner: a compact pearl-white hull with sage-green ore tanks along its flanks, a stepped bridge forward, a sensor mast amidships, the mining laser under its bow and two round drives with turquoise throats. It works as fast as an Aurora Miner and behind a stronger shield, and carries no guns. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的采矿船：紧凑的珍珠白船体，两舷是鼠尾草绿的矿石罐，前部是阶梯式舰桥，舰体中部有传感器桅杆，船首下方是采矿激光，两台圆形引擎带青绿色喷口。它的作业速度与 Aurora 采矿型相当，护盾更强，没有火炮。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的采矿船：紧凑的珍珠白船体，两舷是鼠尾草绿的矿石罐，前部是阶梯式舰桥，舰体中部有传感器桅杆，船首下方是采矿激光，两台圆形引擎带青绿色喷口。它的作业速度与 Aurora 采矿型相当，护盾更强，没有火炮。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Cloudweaver",
@@ -8704,7 +8704,7 @@
     ],
     [
       "The Meridian Union's gas collector: two great pearl-white pressure tanks bound in sage-green bands either side of a slim spine, round collector funnels on their forward domes and two large and six small round drives with turquoise throats. It works the gas clouds as fast as a Mule-G behind a stronger shield, with a few point-defence lasers for the rest. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的气体采集船：两个巨大的珍珠白压力罐，用鼠尾草绿的条带绑在纤细舰脊两侧，前穹顶上是圆形集气漏斗，另有两台大型和六台小型圆形引擎，带青绿色喷口。它采集气体云的速度与 Mule-G 相当，护盾更强，其余靠几门点防御激光。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的气体采集船：两个巨大的珍珠白压力罐，用鼠尾草绿的条带绑在纤细舰脊两侧，前穹顶上是圆形集气漏斗，另有两台大型和六台小型圆形引擎，带青绿色喷口。它采集气体云的速度与 Mule-G 相当，护盾更强，其余靠几门点防御激光。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Seedwright",
@@ -8712,7 +8712,7 @@
     ],
     [
       "The Meridian Union's construction ship: a broad pearl-white hull with sage-green sides, three open deck cradles stacked with girders and truss segments, four crane arms at its corners and two round drives with turquoise throats in its aft crane nacelles. It works as fast as a Mule Constructor behind a stronger shield and raises the Union's stations. Built cheaply, as everything of the Union's is, by the Meridian Union's yards alone.",
-      "子午线联盟的建造船：宽阔的珍珠白船体，鼠尾草绿的舷侧，三个开放式甲板托架里堆着梁架和桁架段，四角各有一条起重臂，后起重机引擎舱里有两台带青绿色喷口的圆形引擎。它的作业速度与 Mule 工程型相当，护盾更强，负责建起联盟的空间站。与联盟的一切一样低廉建造，只有子午线联盟的船坞才造它。"
+      "Meridian Union 的建造船：宽阔的珍珠白船体，鼠尾草绿的舷侧，三个开放式甲板托架里堆着梁架和桁架段，四角各有一条起重臂，后起重机引擎舱里有两台带青绿色喷口的圆形引擎。它的作业速度与 Mule 工程型相当，护盾更强，负责建起联盟的空间站。与联盟的一切一样低廉建造，只有 Meridian Union 的船坞才造它。"
     ],
     [
       "Kilnward",
@@ -8720,11 +8720,11 @@
     ],
     [
       "Caldera Syndicate Foundries",
-      "卡尔德拉财团铸造厂"
+      "Caldera Syndicate 铸造厂"
     ],
     [
       "The Caldera Syndicate's armoured frigate: a long dark-steel hull clad in thick, stepped plates of burnt orange, rows of heat sinks in its trenches, slit windows in its bridge and four round drives glowing amber in ribbed steel shrouds. Slower than other frigates and no better armed, it carries armour and a hull that few frigates can break, and simply outlasts what it meets. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的装甲护卫舰：长长的深钢色船体，覆盖着厚重的阶梯式焦橙色装甲板，沟槽里排着成排散热片，舰桥有窄缝舷窗，四台圆形引擎在带筋条的钢罩里发出琥珀色光芒。它比其他护卫舰慢，火力也不更强，但装甲和船体少有护卫舰能击破，单靠耐久就能熬过遭遇的一切。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的装甲护卫舰：长长的深钢色船体，覆盖着厚重的阶梯式焦橙色装甲板，沟槽里排着成排散热片，舰桥有窄缝舷窗，四台圆形引擎在带筋条的钢罩里发出琥珀色光芒。它比其他护卫舰慢，火力也不更强，但装甲和船体少有护卫舰能击破，单靠耐久就能熬过遭遇的一切。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Orebreaker",
@@ -8732,11 +8732,11 @@
     ],
     [
       "The Caldera Syndicate's armoured corvette: a forked dark-steel bow, thick stepped plates of burnt orange down its flanks, a bridge block on short legs and four round drives glowing amber in ribbed steel shrouds. Slower than other patrol cutters and no better armed, it carries armour and a hull that a corvette's guns barely scratch. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的装甲轻护舰：分叉的深钢色船首，两舷是厚重的阶梯式焦橙色装甲板，舰桥立在短腿上，四台圆形引擎在带筋条的钢罩里发出琥珀色光芒。它比其他巡逻艇慢，火力也不更强，但装甲和船体连轻护舰的火炮也几乎打不动。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的装甲轻护舰：分叉的深钢色船首，两舷是厚重的阶梯式焦橙色装甲板，舰桥立在短腿上，四台圆形引擎在带筋条的钢罩里发出琥珀色光芒。它比其他巡逻艇慢，火力也不更强，但装甲和船体连轻护舰的火炮也几乎打不动。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "The Caldera Syndicate's line frigate: a long, slab-sided dark-steel hull banded with thick plates of burnt orange, a stepped bridge tower aft and two round drives glowing amber deep in an armoured stern box. Slower than other frigates, it carries four cannons and an armour belt few frigates can pierce, and it holds the line where the Syndicate's ore convoys run. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的战列护卫舰：长长的板状深钢色船体，缠着厚重的焦橙色装甲板，后部是阶梯式舰桥塔，装甲船尾箱深处有两台发出琥珀色光芒的圆形引擎。它比其他护卫舰慢，载有四门加农炮和少有护卫舰能击穿的装甲带，守住财团矿石船队往来的战线。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的战列护卫舰：长长的板状深钢色船体，缠着厚重的焦橙色装甲板，后部是阶梯式舰桥塔，装甲船尾箱深处有两台发出琥珀色光芒的圆形引擎。它比其他护卫舰慢，载有四门加农炮和少有护卫舰能击穿的装甲带，守住财团矿石船队往来的战线。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Slagguard",
@@ -8744,7 +8744,7 @@
     ],
     [
       "The Caldera Syndicate's escort corvette: a broad wedge of burnt-orange armour over dark steel, a stepped bridge block aft and four round drives glowing amber in two heavy octagonal stern blocks. Slower than other escorts and no better armed, it rides beside the Syndicate's ore haulers and takes the hits meant for them. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的护航轻护舰：宽阔的焦橙色装甲楔形盖在深钢色之上，后部是阶梯式舰桥，两个厚重的八角形尾块里有四台发出琥珀色光芒的圆形引擎。它比其他护航舰慢，火力也不更强，紧随财团的运矿船，替它们挨下攻击。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的护航轻护舰：宽阔的焦橙色装甲楔形盖在深钢色之上，后部是阶梯式舰桥，两个厚重的八角形尾块里有四台发出琥珀色光芒的圆形引擎。它比其他护航舰慢，火力也不更强，紧随财团的运矿船，替它们挨下攻击。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Redoubt",
@@ -8752,7 +8752,7 @@
     ],
     [
       "The Caldera Syndicate's armoured destroyer: a long dark-steel hull walled in thick, stepped blocks of burnt-orange armour, a squat bridge tower amidships and six round drives glowing amber in its stern cells. Slower than other destroyers and no better armed, it is the wall the Syndicate puts between its mining colonies and anyone who wants them. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的装甲驱逐舰：长长的深钢色船体，被厚重的阶梯式焦橙色装甲块砌成墙，舰体中部是矮墩的舰桥塔，尾部舱室里有六台发出琥珀色光芒的圆形引擎。它比其他驱逐舰慢，火力也不更强，是财团立在采矿殖民地与觊觎者之间的一道墙。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的装甲驱逐舰：长长的深钢色船体，被厚重的阶梯式焦橙色装甲块砌成墙，舰体中部是矮墩的舰桥塔，尾部舱室里有六台发出琥珀色光芒的圆形引擎。它比其他驱逐舰慢，火力也不更强，是财团立在采矿殖民地与觊觎者之间的一道墙。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Blackanvil",
@@ -8760,7 +8760,7 @@
     ],
     [
       "The Caldera Syndicate's gun destroyer: a long, low dark-steel hull with burnt-orange armour blocks on its bow and flanks, a broad armoured stern bay with five round drives glowing amber, and heavy-cannon decks along its spine. Slower than other destroyers, it trades blows at close range and outlasts them. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的炮击驱逐舰：长而低矮的深钢色船体，船首和两舷有焦橙色装甲块，宽阔的装甲尾舱里有五台发出琥珀色光芒的圆形引擎，舰脊上是重型加农炮甲板。它比其他驱逐舰慢，在近距离与对手互相换命，并熬过对手。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的炮击驱逐舰：长而低矮的深钢色船体，船首和两舷有焦橙色装甲块，宽阔的装甲尾舱里有五台发出琥珀色光芒的圆形引擎，舰脊上是重型加农炮甲板。它比其他驱逐舰慢，在近距离与对手互相换命，并熬过对手。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Hammerfall",
@@ -8768,7 +8768,7 @@
     ],
     [
       "The Caldera Syndicate's line destroyer: a long, straight dark-steel hull in three armoured segments with a burnt-orange spine, a broad stern block carrying the bridge tower and three round drives glowing amber in its stern grille. Slower than other destroyers and no better armed, it is built to stand in the line and not to fall. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的战列驱逐舰：长而笔直的深钢色船体，由三段装甲段组成，舰脊是焦橙色，宽阔的尾块上是舰桥塔，尾部格栅里有三台发出琥珀色光芒的圆形引擎。它比其他驱逐舰慢，火力也不更强，生来就是要立在战列线上而不倒。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的战列驱逐舰：长而笔直的深钢色船体，由三段装甲段组成，舰脊是焦橙色，宽阔的尾块上是舰桥塔，尾部格栅里有三台发出琥珀色光芒的圆形引擎。它比其他驱逐舰慢，火力也不更强，生来就是要立在战列线上而不倒。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Ironmass",
@@ -8776,7 +8776,7 @@
     ],
     [
       "The Caldera Syndicate's armoured battleship: a vast slab of dark steel with burnt-orange armour belts at its bow and amidships, a terraced superstructure aft and six round drives glowing amber in its stern bay. Slower than other battleships and no better armed, it carries armour and a hull that shrug off what would gut a lesser ship. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的装甲战列舰：巨大的深钢色板块，船首和舰体中部有焦橙色装甲带，后部是梯田式上层建筑，尾舱里有六台发出琥珀色光芒的圆形引擎。它比其他战列舰慢，火力也不更强，装甲和船体能无视足以掏空小型飞船的攻击。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的装甲战列舰：巨大的深钢色板块，船首和舰体中部有焦橙色装甲带，后部是梯田式上层建筑，尾舱里有六台发出琥珀色光芒的圆形引擎。它比其他战列舰慢，火力也不更强，装甲和船体能无视足以掏空小型飞船的攻击。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Molten Crown",
@@ -8784,7 +8784,7 @@
     ],
     [
       "The Caldera Syndicate's gun battleship: a long hull clad almost wholly in burnt-orange armour over dark steel, a stepped citadel crowned by a tall bridge tower and three great round drives glowing amber in its stern bay. Slower than other battleships, it lines its decks with cannons and trusts its armour more than its shield. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的炮击战列舰：长长的船体几乎全身覆盖焦橙色装甲，下面是深钢色，阶梯式堡垒上顶着高高的舰桥塔，尾舱里有三台发出琥珀色光芒的巨大圆形引擎。它比其他战列舰慢，甲板上排满加农炮，更信赖装甲而不是护盾。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的炮击战列舰：长长的船体几乎全身覆盖焦橙色装甲，下面是深钢色，阶梯式堡垒上顶着高高的舰桥塔，尾舱里有三台发出琥珀色光芒的巨大圆形引擎。它比其他战列舰慢，甲板上排满加农炮，更信赖装甲而不是护盾。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Titanvault",
@@ -8792,11 +8792,11 @@
     ],
     [
       "The flagship of the Caldera Syndicate: a two-kilometre wall of dark steel banded in thick burnt-orange armour, two stepped bridge towers and three great round drives glowing amber in its stern. Slower than any other flagship, it carries no fighters - only armour, a hull that is almost impossible to break and a steady battery of cannons. Where the Syndicate's ore fleets gather, the Titanvault anchors them. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的旗舰：两公里长的深钢色巨墙，缠着厚重的焦橙色装甲，两座阶梯式舰桥塔，船尾有三台发出琥珀色光芒的巨大圆形引擎。它比其他旗舰都慢，不载战斗机——只有装甲、几乎无法击破的船体和稳定的加农炮组。财团的运矿舰队集结之处，Titanvault 便是它们的锚。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的旗舰：两公里长的深钢色巨墙，缠着厚重的焦橙色装甲，两座阶梯式舰桥塔，船尾有三台发出琥珀色光芒的巨大圆形引擎。它比其他旗舰都慢，不载战斗机——只有装甲、几乎无法击破的船体和稳定的加农炮组。财团的运矿舰队集结之处，Titanvault 便是它们的锚。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "The Caldera Syndicate's battle flagship: a two-kilometre armoured hull patched with broad burnt-orange plating, a stepped citadel aft over a heavy belly drive nacelle and five round drives glowing amber. Slower than any other flagship and shielded a little less, it carries more guns than most and armour few weapons can cut. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的战斗旗舰：两公里长的装甲船体，打着宽阔的焦橙色补丁板，后部阶梯式堡垒盖在重型腹部引擎舱之上，另有五台发出琥珀色光芒的圆形引擎。它比其他旗舰都慢，护盾略弱，火炮比多数旗舰更多，装甲少有武器能切开。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的战斗旗舰：两公里长的装甲船体，打着宽阔的焦橙色补丁板，后部阶梯式堡垒盖在重型腹部引擎舱之上，另有五台发出琥珀色光芒的圆形引擎。它比其他旗舰都慢，护盾略弱，火炮比多数旗舰更多，装甲少有武器能切开。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Foundry",
@@ -8804,7 +8804,7 @@
     ],
     [
       "The Caldera Syndicate's armoured freighter: a long dark-steel hull banded in burnt-orange armour, striped loading doors along its waist, container racks in its trenches and five round drives glowing amber in its stern. Slower than a Caravan and carrying as much, it is armoured to haul through the Syndicate's contested mining systems. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的装甲货船：长长的深钢色船体，缠着焦橙色装甲带，腰部是带条纹的装卸门，沟槽里是货箱架，船尾有五台发出琥珀色光芒的圆形引擎。它比 Caravan 慢，载货量相当，装甲足以在财团争议频发的采矿星系中运货。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的装甲货船：长长的深钢色船体，缠着焦橙色装甲带，腰部是带条纹的装卸门，沟槽里是货箱架，船尾有五台发出琥珀色光芒的圆形引擎。它比 Caravan 慢，载货量相当，装甲足以在财团争议频发的采矿星系中运货。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Orefort",
@@ -8812,7 +8812,7 @@
     ],
     [
       "The Caldera Syndicate's ore hauler: a long, slab-sided dark-steel hull with burnt-orange armour blocks, ore tanks heaped with dark rock, striped ore hatches in its belly and nine round drives glowing amber in its stern bays. Slower than a Caravan, it carries as much ore as a freighter carries containers and shrugs off the fire that would gut one. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的运矿船：长长的板状深钢色船体，带焦橙色装甲块，矿石罐里堆满黑色岩石，腹部是带条纹的矿石舱口，船尾舱里有九台发出琥珀色光芒的圆形引擎。它比 Caravan 慢，装的矿石量相当于货船装的货箱，并能无视足以掏空货船的炮火。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的运矿船：长长的板状深钢色船体，带焦橙色装甲块，矿石罐里堆满黑色岩石，腹部是带条纹的矿石舱口，船尾舱里有九台发出琥珀色光芒的圆形引擎。它比 Caravan 慢，装的矿石量相当于货船装的货箱，并能无视足以掏空货船的炮火。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Hearth",
@@ -8820,7 +8820,7 @@
     ],
     [
       "The Caldera Syndicate's small hauler: a stubby dark-steel hull belted in burnt-orange armour, a container rack sunk in its deck, striped cargo doors and a cluster of seven round drives glowing amber in its stern. Slower than an Aurora and carrying as much, it is plated to keep hauling where rocks and pirates fly. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的小型运输船：短粗的深钢色船体，缠着焦橙色装甲带，甲板下沉着一个货箱架，货舱门带条纹，船尾聚着七台发出琥珀色光芒的圆形引擎。它比 Aurora 慢，载货量相当，装甲足以在岩石与海盗横飞的地方继续运货。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的小型运输船：短粗的深钢色船体，缠着焦橙色装甲带，甲板下沉着一个货箱架，货舱门带条纹，船尾聚着七台发出琥珀色光芒的圆形引擎。它比 Aurora 慢，载货量相当，装甲足以在岩石与海盗横飞的地方继续运货。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Sledge",
@@ -8828,7 +8828,7 @@
     ],
     [
       "The Caldera Syndicate's small bulk hauler: a blunt, rounded hull of burnt-orange armour over dark steel, a glazed cab in its bow, striped cargo doors and five round drives glowing amber in its stern. Slower than an Aurora and carrying as much, it is plated and shielded to keep hauling where others turn back. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的小型散货运输船：钝而圆润的船体，焦橙色装甲盖在深钢色之上，船首有玻璃驾驶室，货舱门带条纹，船尾有五台发出琥珀色光芒的圆形引擎。它比 Aurora 慢，载货量相当，装甲与护盾足以在别人掉头的地方继续运货。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的小型散货运输船：钝而圆润的船体，焦橙色装甲盖在深钢色之上，船首有玻璃驾驶室，货舱门带条纹，船尾有五台发出琥珀色光芒的圆形引擎。它比 Aurora 慢，载货量相当，装甲与护盾足以在别人掉头的地方继续运货。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Loadforge",
@@ -8836,7 +8836,7 @@
     ],
     [
       "The Caldera Syndicate's medium freighter: two long dark-steel cargo sections banded in burnt-orange armour and joined by a closed collar, container racks in its trenches, striped loading doors on its flanks and eight round drives glowing amber in its flat stern. Slower than a Mule and carrying as much, it is plated to keep hauling through the Syndicate's mining systems. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的中型货船：两节长长的深钢色货物段，缠着焦橙色装甲带，由封闭的套环连接，沟槽里是货箱架，两舷是带条纹的装卸门，平整的船尾有八台发出琥珀色光芒的圆形引擎。它比 Mule 慢，载货量相当，装甲足以在财团的采矿星系里继续运货。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的中型货船：两节长长的深钢色货物段，缠着焦橙色装甲带，由封闭的套环连接，沟槽里是货箱架，两舷是带条纹的装卸门，平整的船尾有八台发出琥珀色光芒的圆形引擎。它比 Mule 慢，载货量相当，装甲足以在财团的采矿星系里继续运货。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Ironcaravan",
@@ -8844,7 +8844,7 @@
     ],
     [
       "The Caldera Syndicate's container freighter: a long, flat-decked hull of burnt-orange armour over dark steel, container racks along its side galleries, striped hatches on its deck and two drive nacelles with six round drives glowing amber. Slower than a Mule and carrying as much, it is plated to keep the Syndicate's foundries supplied. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的货箱货船：长而平坦甲板的船体，焦橙色装甲盖在深钢色之上，侧廊里是货箱架，甲板上是带条纹的舱口，两个引擎舱里有六台发出琥珀色光芒的圆形引擎。它比 Mule 慢，载货量相当，装甲足以保证财团铸造厂的供应。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的货箱货船：长而平坦甲板的船体，焦橙色装甲盖在深钢色之上，侧廊里是货箱架，甲板上是带条纹的舱口，两个引擎舱里有六台发出琥珀色光芒的圆形引擎。它比 Mule 慢，载货量相当，装甲足以保证财团铸造厂的供应。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Bellows",
@@ -8852,7 +8852,7 @@
     ],
     [
       "The Caldera Syndicate's gas collector: two long twin-tank nacelles of burnt-orange armour over dark steel either side of an open frame, hazard-striped intake mouths in their bows, a gas plant on its spine and round drives glowing amber in its stern. Slower than a Mule-G and as roomy, it is plated to work the gas clouds where rocks and pirates fly. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的气体采集船：开放式框架两侧是两个长长的双罐引擎舱，焦橙色装甲盖在深钢色之上，船首是带危险条纹的进气口，舰脊上有气体处理厂，船尾有发出琥珀色光芒的圆形引擎。它比 Mule-G 慢，同样宽敞，装甲足以在岩石与海盗横飞的地方采集气体云。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的气体采集船：开放式框架两侧是两个长长的双罐引擎舱，焦橙色装甲盖在深钢色之上，船首是带危险条纹的进气口，舰脊上有气体处理厂，船尾有发出琥珀色光芒的圆形引擎。它比 Mule-G 慢，同样宽敞，装甲足以在岩石与海盗横飞的地方采集气体云。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Deepmaw",
@@ -8860,7 +8860,7 @@
     ],
     [
       "The Caldera Syndicate's miner: a blunt dark-steel hull with burnt-orange armour at bow and stern, a wide ore mouth in its bow where a crusher drum turns behind a hazard-striped frame, ore tubs riding between its two drive nacelles and two round drives glowing amber. Slower than an Aurora Miner and carrying as much, it is plated to keep cutting where the rocks fly. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的采矿船：钝重的深钢色船体，船首和船尾有焦橙色装甲，船首是宽阔的矿口，带危险条纹的框架后面转动着破碎滚筒，两个引擎舱之间是矿石桶，两台圆形引擎发出琥珀色光芒。它比 Aurora 采矿型慢，载量相当，装甲足以在碎石横飞的地方继续切割。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的采矿船：钝重的深钢色船体，船首和船尾有焦橙色装甲，船首是宽阔的矿口，带危险条纹的框架后面转动着破碎滚筒，两个引擎舱之间是矿石桶，两台圆形引擎发出琥珀色光芒。它比 Aurora 采矿型慢，载量相当，装甲足以在碎石横飞的地方继续切割。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Forgehand",
@@ -8868,7 +8868,7 @@
     ],
     [
       "The Caldera Syndicate's construction ship: a long dark-steel hull with a burnt-orange armoured bow hangar, a girder cradle in its fore deck, four long crane arms with claws reaching from its waist and five round drives glowing amber in its stern. Slower than a Mule Constructor, it is plated to raise the Syndicate's foundries in contested systems. Only the Caldera Syndicate's foundries build it.",
-      "卡尔德拉财团的建造船：长长的深钢色船体，船首有焦橙色装甲机库，前甲板有梁架托架，腰部伸出四条带爪的长起重臂，船尾有五台发出琥珀色光芒的圆形引擎。它比 Mule 工程型慢，装甲足以在争议星系中建起财团的铸造厂。只有卡尔德拉财团的铸造厂才造它。"
+      "Caldera Syndicate 的建造船：长长的深钢色船体，船首有焦橙色装甲机库，前甲板有梁架托架，腰部伸出四条带爪的长起重臂，船尾有五台发出琥珀色光芒的圆形引擎。它比 Mule 工程型慢，装甲足以在争议星系中建起财团的铸造厂。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Glimmer",
@@ -8948,7 +8948,7 @@
     ],
     [
       "Caldera Forge Yards",
-      "卡尔德拉锻造船厂"
+      "Caldera 锻造船厂"
     ],
     [
       "Coalwing",
@@ -8992,83 +8992,83 @@
     ],
     [
       "The most common freighter between the stations, the Orion Free Worlds' standard hauler: an off-white command module with a raised panoramic bridge, four drive pods and two blocks of corrugated standard containers in navy cargo belts on an open spine. A few point-defence lasers and a lot of hope.",
-      "往来于空间站之间最常见的货船，猎户座自由世界的标准运输船：米白色指挥模块配高耸的全景舰桥，四个引擎舱，开放式舰脊上的藏青色货带里是两块波纹标准货箱。几门点防御激光，外加满满的希望。"
+      "往来于空间站之间最常见的货船，Orion Free Worlds 的标准运输船：米白色指挥模块配高耸的全景舰桥，四个引擎舱，开放式舰脊上的藏青色货带里是两块波纹标准货箱。几门点防御激光，外加满满的希望。"
     ],
     [
       "Rhakhar War Hall",
-      "拉卡尔战争大厅"
+      "Rhakhar 战争大厅"
     ],
     [
       "Rhakhar Smelter",
-      "拉卡尔熔炉"
+      "Rhakhar 熔炉"
     ],
     [
       "Rhakhar Reactor",
-      "拉卡尔反应堆"
+      "Rhakhar 反应堆"
     ],
     [
       "Rhakhar Raid Yard",
-      "拉卡尔劫掠船坞"
+      "Rhakhar 劫掠船坞"
     ],
     [
       "Rhakhar Hoard",
-      "拉卡尔宝库"
+      "Rhakhar 宝库"
     ],
     [
       "Rhakhar Bastion",
-      "拉卡尔堡垒"
+      "Rhakhar 堡垒"
     ],
     [
       "Rhakhar Skyhook",
-      "拉卡尔天钩"
+      "Rhakhar 天钩"
     ],
     [
       "Rhakhar Portal",
-      "拉卡尔传送门"
+      "Rhakhar 传送门"
     ],
     [
       "Rhakhar Dock",
-      "拉卡尔停泊口"
+      "Rhakhar 停泊口"
     ],
     [
       "Axiom Node",
-      "公理节点"
+      "Axiom 节点"
     ],
     [
       "Axiom Foundation",
-      "公理基座"
+      "Axiom 基座"
     ],
     [
       "Axiom Solar Lattice",
-      "公理太阳能阵列"
+      "Axiom 太阳能阵列"
     ],
     [
       "Axiom Foundry",
-      "公理铸造厂"
+      "Axiom 铸造厂"
     ],
     [
       "Axiom Drone Yard",
-      "公理无人机船坞"
+      "Axiom 无人机船坞"
     ],
     [
       "Axiom Capital Yard",
-      "公理主力舰船坞"
+      "Axiom 主力舰船坞"
     ],
     [
       "Axiom Defence Platform",
-      "公理防御平台"
+      "Axiom 防御平台"
     ],
     [
       "Axiom Skyhook",
-      "公理天钩"
+      "Axiom 天钩"
     ],
     [
       "Axiom Storage",
-      "公理仓储"
+      "Axiom 仓储"
     ],
     [
       "Rhakhar War Hall %s",
-      "拉卡尔战争大厅 %s"
+      "Rhakhar 战争大厅 %s"
     ],
     [
       "Pebble",
@@ -9188,19 +9188,19 @@
     ],
     [
       "Axiom docking ring",
-      "公理对接环"
+      "Axiom 对接环"
     ],
     [
       "Axiom neck",
-      "公理颈部"
+      "Axiom 颈部"
     ],
     [
       "Rhakhar docking ring",
-      "拉卡尔对接环"
+      "Rhakhar 对接环"
     ],
     [
       "Rhakhar neck",
-      "拉卡尔颈部"
+      "Rhakhar 颈部"
     ],
     [
       "A hull new to the player's Ship Library was learnt.",
@@ -9220,7 +9220,7 @@
     ],
     [
       "An autonomous machine hull built by the Axiom.",
-      "由公理建造的自主机械船体。"
+      "由 Axiom 建造的自主机械船体。"
     ],
     [
       "Rift",
@@ -9228,23 +9228,23 @@
     ],
     [
       "A Rhakhar field lattice: thirty percent more shield capacity than the human emitter of the same category.",
-      "拉卡尔力场晶格：护盾容量比同类别的人类发射器高百分之三十。"
+      "Rhakhar 力场晶格：护盾容量比同类别的人类发射器高百分之三十。"
     ],
     [
       "Dense Rhakhar war plate: fifty percent more armour than the human plating of the same category.",
-      "致密的拉卡尔战甲：装甲比同类别的人类装甲板高百分之五十。"
+      "致密的 Rhakhar 战甲：装甲比同类别的人类装甲板高百分之五十。"
     ],
     [
       "A ponderous Rhakhar drive: thirty percent slower and thirty-five percent slower to turn than its human counterpart.",
-      "笨重的拉卡尔引擎：比人类同类产品慢百分之三十，转向慢百分之三十五。"
+      "笨重的 Rhakhar 引擎：比人类同类产品慢百分之三十，转向慢百分之三十五。"
     ],
     [
       "A small Rhakhar plasma projector firing red spheres at fighters and missiles. Its mount trains a quarter slower than human point defence.",
-      "小型拉卡尔等离子投射器，向战斗机和导弹发射红色等离子球。挂点转向比人类点防御慢四分之一。"
+      "小型 Rhakhar 等离子投射器，向战斗机和导弹发射红色等离子球。挂点转向比人类点防御慢四分之一。"
     ],
     [
       "A heavy Rhakhar battery throwing red plasma spheres. Every sphere hits a quarter harder than a human heavy cannon shell.",
-      "发射红色等离子球的重型拉卡尔炮组。每颗等离子球的威力比人类重型加农炮弹高四分之一。"
+      "发射红色等离子球的重型 Rhakhar 炮组。每颗等离子球的威力比人类重型加农炮弹高四分之一。"
     ],
     [
       "Halcyon's big unmanned digger: a flat armoured spine, open ore-handling frame and paired rear storage pods, with sealed avionics and a flush mining emitter in its armoured face. It chews through a rock for days, unarmed: it relies on the fleet it works for.",
@@ -9256,15 +9256,15 @@
     ],
     [
       "A sage-grey strike fighter with red trim: two long mass-driver needles under its beak, an autocannon on each wingtip and a six-tube rocket pod under each wing. Red Meridian built it to kill big ships - it is quicker than the Warden but not as tough.",
-      "鼠尾草灰配红色饰边的攻击战斗机：喙部下方伸出两根长长的质量投射器炮管，两侧翼尖各有一门自动炮，每侧机翼下挂一个六联火箭吊舱。赤子午线造它是为了击杀大型飞船——比 Warden 更快，但没那么结实。"
+      "鼠尾草灰配红色饰边的攻击战斗机：喙部下方伸出两根长长的质量投射器炮管，两侧翼尖各有一门自动炮，每侧机翼下挂一个六联火箭吊舱。赤 Meridian 造它是为了击杀大型飞船——比 Warden 更快，但没那么结实。"
     ],
     [
       "Glacier Works' storm in steel blue: a wing-body nearly as wide as it is long under layered armour, a big glazed canopy that sees almost all round, two long rotary cannons beside the chin and an armoured pod with twin heavy plasma barrels on each wing corner. It turns like a barge and hits like a frigate.",
-      "冰川工厂的钢蓝色风暴：多层装甲下的翼身几乎和机身一样宽，大型玻璃座舱几乎能环视四周，颌部两侧各有一门长管转管炮，每个翼角上的装甲吊舱装有双管重型等离子炮。转向像驳船，打起来像护卫舰。"
+      "Glacier Works 的钢蓝色风暴：多层装甲下的翼身几乎和机身一样宽，大型玻璃座舱几乎能环视四周，颌部两侧各有一门长管转管炮，每个翼角上的装甲吊舱装有双管重型等离子炮。转向像驳船，打起来像护卫舰。"
     ],
     [
       "The Voidkin",
-      "虚空族"
+      "The Voidkin"
     ],
     [
       "Rift Nest",
@@ -9272,19 +9272,19 @@
     ],
     [
       "Where the Rhakhar land, they raise a citadel: a stepped bronze fortress, four claw towers on its corners, rune banners on the keep and a forge glowing in its face. The war forges build their fighters here - destroy them and no more come.",
-      "拉卡尔人在登陆点建起阶梯状青铜堡垒。四角各有一座爪形高塔，主堡上悬挂符文旗帜，正面的熔炉昼夜发光。摧毁这里制造战斗机的战争熔炉，就能阻止敌机增援。"
+      "Rhakhar 人在登陆点建起阶梯状青铜堡垒。四角各有一座爪形高塔，主堡上悬挂符文旗帜，正面的熔炉昼夜发光。摧毁这里制造战斗机的战争熔炉，就能阻止敌机增援。"
     ],
     [
       "A Rhakhar war forge is shaped like an anvil: a broad face carrying a half-built hunter hull in its cradles under three great claw gantries, a horn reaching forward, and a furnace whose mouth and burning stacks pour ember light along the slipway. Every warship of the Hegemony is hammered out here - burn it and the fleet stops growing.",
-      "拉卡尔战争熔炉形如铁砧。三座巨型爪式龙门架下，宽阔的平台上架着尚未完工的猎舰。砧角向前伸出，炉口和烟囱的火光映红了整座船台。拉卡尔霸权的战舰都在这里锻造。摧毁熔炉，就能切断舰队的补给。"
+      "Rhakhar 战争熔炉形如铁砧。三座巨型爪式龙门架下，宽阔的平台上架着尚未完工的猎舰。砧角向前伸出，炉口和烟囱的火光映红了整座船台。Rhakhar Hegemony 的战舰都在这里锻造。摧毁熔炉，就能切断舰队的补给。"
     ],
     [
       "An Axiom mining machine: four articulated grab arms feed a crusher hopper with twin rollers and a mining laser, followed by twelve clamped cargo blocks and a four-nozzle drive with radiator wings. It strips asteroids and wrecks alike.",
-      "公理采矿机械：四条铰接抓臂把料送入带双辊和采矿激光的破碎料斗，其后是十二个锁扣固定的货块和一台带散热翼的四喷口引擎。小行星和残骸它都能剥个精光。"
+      "Axiom 采矿机械：四条铰接抓臂把料送入带双辊和采矿激光的破碎料斗，其后是十二个锁扣固定的货块和一台带散热翼的四喷口引擎。小行星和残骸它都能剥个精光。"
     ],
     [
       "Axiom Core - the machine hive: a single symmetric fabrication cube that runs the entire Axiom production chain, growing drones in four docking cradles and launching them through white launch gates. Magenta sensor rows watch every approach.",
-      "公理核心是一座立方体机械巢穴，集公理的整条生产链于一身。四座泊架负责制造无人机，成品经白色发射门升空。成排的紫红色传感器监视着所有接近路线。"
+      "Axiom 核心是一座立方体机械巢穴，集 Axiom 的整条生产链于一身。四座泊架负责制造无人机，成品经白色发射门升空。成排的紫红色传感器监视着所有接近路线。"
     ],
     [
       "A Reaper rebuilt as a flying bunker: thicker armour on every section, two extra autocannons in the wing tips and a heavier missile load. Slower in the turns, but it outlasts anything its size.",
@@ -9324,11 +9324,11 @@
     ],
     [
       "Red Meridian asked how much armour a fighter can carry and still be called one. The answer is the Ironclad: a flat wedge as wide as it is long under weathered olive plates, a narrow cockpit block behind teal glass, three light rotary cannons in each wing-tip pod, two autocannons in long barrels under the cockpit and four engine cans the size of a shuttle. It turns like a freight barge; it is also very hard to stop.",
-      "赤子午线曾问：一架战斗机能扛多少装甲还算战斗机？答案就是 Ironclad：长宽相当的扁平楔形机身覆着风化的橄榄色装甲板，狭窄的驾驶舱块藏在青色玻璃后，每个翼尖吊舱装有三门轻型转管炮，驾驶舱下方是两门长管自动炮，还有四个穿梭机大小的引擎筒。它转起来像货运驳船，但也极难被阻止。"
+      "赤 Meridian 曾问：一架战斗机能扛多少装甲还算战斗机？答案就是 Ironclad：长宽相当的扁平楔形机身覆着风化的橄榄色装甲板，狭窄的驾驶舱块藏在青色玻璃后，每个翼尖吊舱装有三门轻型转管炮，驾驶舱下方是两门长管自动炮，还有四个穿梭机大小的引擎筒。它转起来像货运驳船，但也极难被阻止。"
     ],
     [
       "The smallest of the Red Meridian family: a compact wedge with cannons on the flanks and a plasma pair in the nose, built to turn inside anything it meets.",
-      "赤子午线家族中最小的一员：紧凑的楔形机身，两侧装加农炮，机鼻装一对等离子炮，专为在缠斗中转得比任何对手都急而造。"
+      "赤 Meridian 家族中最小的一员：紧凑的楔形机身，两侧装加农炮，机鼻装一对等离子炮，专为在缠斗中转得比任何对手都急而造。"
     ],
     [
       "Heavy plasma under the intake pods and a full missile rack: the Corsair goes straight for the target and trusts its armour on the way in.",
@@ -9336,7 +9336,7 @@
     ],
     [
       "Black armour with red stripes on the heaviest fighter frame Red Meridian builds: two long mass-driver tubes along the flanks with an autocannon beside each muzzle, and two more autocannons in the chin. Slow to turn, slower to die.",
-      "赤子午线所造最重的战斗机骨架，黑色装甲饰以红色条纹：两侧各有一根长长的质量投射器炮管，每个炮口旁配一门自动炮，下颚还有两门自动炮。转向慢，更难击落。"
+      "赤 Meridian 所造最重的战斗机骨架，黑色装甲饰以红色条纹：两侧各有一根长长的质量投射器炮管，每个炮口旁配一门自动炮，下颚还有两门自动炮。转向慢，更难击落。"
     ],
     [
       "%s MULE",
@@ -9352,51 +9352,51 @@
     ],
     [
       "Turret look (Rift, Rhakhar, empty: human)",
-      "炮塔外观（裂隙、拉卡尔，留空：人类）"
+      "炮塔外观（裂隙、Rhakhar，留空：人类）"
     ],
     [
       "Prospectors of the bright inner belts: ore, silicon, ice and gas, cut and hauled under Helion's sun.",
-      "明亮内层小行星带的勘探者：矿石、硅、冰和气体，在赫利昂的太阳下开采和运输。"
+      "明亮内层小行星带的勘探者：矿石、硅、冰和气体，在 Helion 的太阳下开采和运输。"
     ],
     [
       "Varda's furnaces: alloy, armour plate and frames for the Dominion's yards, poured by a shift that never ends.",
-      "瓦尔达的熔炉：为 Dominion 的船坞浇铸合金、装甲板和框架，班次永不停歇。"
+      "Varda 的熔炉：为 Dominion 的船坞浇铸合金、装甲板和框架，班次永不停歇。"
     ],
     [
       "Rations, water and air for Varda's garrisons and the worlds behind them. Kharsa feeds the Dominion's long wars.",
-      "为瓦尔达的驻军及其后方世界提供口粮、水和空气。Kharsa 养活着 Dominion 的漫长战争。"
+      "为 Varda 的驻军及其后方世界提供口粮、水和空气。Kharsa 养活着 Dominion 的漫长战争。"
     ],
     [
       "Orion's chip foundries and sensor works - small, fast and in every console of the Free Worlds.",
-      "猎户座的芯片铸造厂和传感器工厂——小巧、快速，遍布 Free Worlds 的每一台控制台。"
+      "Orion 的芯片铸造厂和传感器工厂——小巧、快速，遍布 Free Worlds 的每一台控制台。"
     ],
     [
       "Caldera's deep extraction crews: ore, silicon, ice and gas, and the refineries that turn it into fuel.",
-      "卡尔德拉的深层开采队：矿石、硅、冰和气体，以及将其炼成燃料的精炼厂。"
+      "Caldera 的深层开采队：矿石、硅、冰和气体，以及将其炼成燃料的精炼厂。"
     ],
     [
       "Guns, shells and shield emitters from the Syndicate's volcano forges, sold to anyone with Caldera's leave.",
-      "来自 Syndicate 火山锻造厂的火炮、炮弹和护盾发射器，卖给任何获得卡尔德拉许可的人。"
+      "来自 Syndicate 火山锻造厂的火炮、炮弹和护盾发射器，卖给任何获得 Caldera 许可的人。"
     ],
     [
       "Solar sails and gas refineries across Meridian's quiet worlds - clean light, sold by the kilowatt.",
-      "遍布子午线宁静世界的太阳帆和气体精炼厂——清洁的光，按千瓦出售。"
+      "遍布 Meridian 宁静世界的太阳帆和气体精炼厂——清洁的光，按千瓦出售。"
     ],
     [
       "Drives, thrusters and frames from Meridian's slipways: Tessaline engines move half the Union's freight.",
-      "来自子午线船台的引擎、推进器和框架：Union 一半的货运靠 Tessaline 引擎推动。"
+      "来自 Meridian 船台的引擎、推进器和框架：Union 一半的货运靠 Tessaline 引擎推动。"
     ],
     [
       "This shipyard cannot manufacture Rhakhar hulls",
-      "此造船厂无法制造拉卡尔船体"
+      "此造船厂无法制造 Rhakhar 船体"
     ],
     [
       "They do not have Rhakhar hull blueprints",
-      "他们没有拉卡尔船体蓝图"
+      "他们没有 Rhakhar 船体蓝图"
     ],
     [
       "A Rhakhar gate is opening %.0f km away!",
-      "拉卡尔星门正在 %.0f km 外开启！"
+      "Rhakhar 星门正在 %.0f km 外开启！"
     ],
     [
       "Only a Packrat Reclaimer draws wrecks in",
@@ -9408,31 +9408,31 @@
     ],
     [
       "News: the Rhakhar Hegemony has come through the rim at %s. Their war forge is building an army.",
-      "新闻：拉卡尔霸权已从 %s 的边缘突破而来。他们的战争熔炉正在建造一支军队。"
+      "新闻：Rhakhar Hegemony 已从 %s 的边缘突破而来。他们的战争熔炉正在建造一支军队。"
     ],
     [
       "All ships, this is control: a spatial anomaly is building in the sector. The signature is Rhakhar.",
-      "全体飞船，这里是管制中心：星区内正在形成空间异常点。信号特征属于拉卡尔。"
+      "全体飞船，这里是管制中心：星区内正在形成空间异常点。信号特征属于 Rhakhar。"
     ],
     [
       "Warning to all traffic - Rhakhar gate energy on the scope. We have minutes before it opens.",
-      "全体交通注意——雷达上出现拉卡尔星门能量。距离开启只剩几分钟。"
+      "全体交通注意——雷达上出现 Rhakhar 星门能量。距离开启只剩几分钟。"
     ],
     [
       "Control to all ships: anomaly detected. Rhakhar warships will come through. Defences, stand by.",
-      "管制呼叫全体飞船：探测到异常点。拉卡尔战舰即将穿越。防御系统，待命。"
+      "管制呼叫全体飞船：探测到异常点。Rhakhar 战舰即将穿越。防御系统，待命。"
     ],
     [
       "Captain, something is forcing a gate open out there. Rhakhar war signals behind it.",
-      "船长，外面有东西正在强行打开星门。其后有拉卡尔战争信号。"
+      "船长，外面有东西正在强行打开星门。其后有 Rhakhar 战争信号。"
     ],
     [
       "Voidkin Migration",
-      "虚空族迁徙"
+      "Voidkin 迁徙"
     ],
     [
       "{0} sectors and {1} jump gates. Five great powers with {2} sectors each, the Axiom on the rim with {3}, {4} empty frontier sectors. Hover a sector for its details.",
-      "{0} 个星区、{1} 座星门。五个强权各有 {2} 个星区，边缘的公理有 {3} 个，另有 {4} 个空置的边境星区。悬停星区可查看详情。"
+      "{0} 个星区、{1} 座星门。五个强权各有 {2} 个星区，边缘的 Axiom 有 {3} 个，另有 {4} 个空置的边境星区。悬停星区可查看详情。"
     ],
     [
       "A Packrat tows wrecks, a Packrat Reclaimer dismantles them",
@@ -9512,7 +9512,7 @@
     ],
     [
       "{0} sectors and {1} jump gates. Five great powers hold {2} sectors, the Axiom {3} on the rim; {4} are empty frontier and {5} neutral space, pirate havens and wilds. Hover a sector for its details.",
-      "{0} 个星区、{1} 座星门。五个强权共占 {2} 个星区，边缘的公理占 {3} 个；{4} 个为空置边境，{5} 个为中立空间、海盗巢穴和蛮荒之地。悬停星区可查看详情。"
+      "{0} 个星区、{1} 座星门。五个强权共占 {2} 个星区，边缘的 Axiom 占 {3} 个；{4} 个为空置边境，{5} 个为中立空间、海盗巢穴和蛮荒之地。悬停星区可查看详情。"
     ],
     [
       "Free Clan Salvage Yards",
@@ -9524,7 +9524,7 @@
     ],
     [
       "The Packrat as Rustline first built it, and as most of the galaxy still flies it: cream paint going to rust, a bus of a cab with a faceted glass nose and two harpoon guns under it, an open cargo well and four big fans. Cheaper than the hull the Orion yards rebuilt, and a little behind it in everything.",
-      "锈线打捞 最初造出的 Packrat，也是银河中大多数人仍在驾驶的版本：奶油色涂装已经锈蚀，客车般的驾驶室配多面玻璃船首，下方两门鱼叉炮，货井敞开，四个大风扇。比猎户座船坞改造的船体便宜，各方面稍逊一筹。"
+      "Rustline Salvage 最初造出的 Packrat，也是银河中大多数人仍在驾驶的版本：奶油色涂装已经锈蚀，客车般的驾驶室配多面玻璃船首，下方两门鱼叉炮，货井敞开，四个大风扇。比 Orion 船坞改造的船体便宜，各方面稍逊一筹。"
     ],
     [
       "The first Reclaimer: a Packrat with an armoured salvage head, a shredder maw, three hydraulic jaws and two plasma-cutter arms. It works as the rebuilt hull does - a small wreck into the open well, a bigger one cut up where it lies - only a little slower, and its plating is thinner.",
@@ -9536,7 +9536,7 @@
     ],
     [
       "The Aurora as Sunreach first built it, and as the clans and the free haulers still fly it: a desert-yellow workhorse with cream stripes, a cab with a wraparound windscreen under a heavy sun brow, a cargo module on its back and two big turbofan nacelles. Unarmed, cheaper than the hull the Orion yards rebuilt, and a little behind it in everything.",
-      "日境运输 最初造出的 Aurora，氏族和自由货运商至今仍在驾驶：沙漠黄的主力船，带奶油色条纹，驾驶室有环绕式挡风玻璃和厚重的遮阳眉，背上是货物模块，两个大型涡扇引擎舱。无武装，比猎户座船坞改造的船体便宜，各方面稍逊一筹。"
+      "Sunreach Haulage 最初造出的 Aurora，氏族和自由货运商至今仍在驾驶：沙漠黄的主力船，带奶油色条纹，驾驶室有环绕式挡风玻璃和厚重的遮阳眉，背上是货物模块，两个大型涡扇引擎舱。无武装，比 Orion 船坞改造的船体便宜，各方面稍逊一筹。"
     ],
     [
       "The first Aurora Miner, in graphite and safety orange: the old Aurora hull with a heavy mining laser cannon slung under the cab on a gimbal and a bulk hold for what comes off the rock. It works a rock face by hand as the rebuilt miner does, a little slower and thinner-skinned.",
@@ -9552,7 +9552,7 @@
     ],
     [
       "The Mammoth as Ironbark first built it: nearly thirteen hundred metres of worn patchwork armour, a bunker-like bow ringed by a machinery trench with a heavy cannon on its foredeck, eight containers in heavy magnetic clamps amidships, a stepped conning tower with a glazed crown and six heavy thrusters. The miners' guild and the clans still fly it: cheaper than the hull the Orion yards rebuilt, and a little behind it in everything.",
-      "铁木散货运输 最初造出的 Mammoth：近一千三百米长的破旧拼接装甲，碉堡般的船首被机械沟槽环绕，前甲板有一门重炮，中部有八个货箱夹在重型磁力锁扣中，阶梯式指挥塔顶部为玻璃冠，另有六台重型推进器。矿工公会和氏族至今仍在驾驶：比猎户座船坞改造的船体便宜，各方面稍逊一筹。"
+      "Ironbark Bulk Haulers 最初造出的 Mammoth：近一千三百米长的破旧拼接装甲，碉堡般的船首被机械沟槽环绕，前甲板有一门重炮，中部有八个货箱夹在重型磁力锁扣中，阶梯式指挥塔顶部为玻璃冠，另有六台重型推进器。矿工公会和氏族至今仍在驾驶：比 Orion 船坞改造的船体便宜，各方面稍逊一筹。"
     ],
     [
       "Garrison",
@@ -9564,71 +9564,71 @@
     ],
     [
       "News: the Axiom have raised a hive in %s - the sector is theirs.",
-      "News：公理已在 %s 建起蜂巢——该星区归其所有。"
+      "News：Axiom 已在 %s 建起蜂巢——该星区归其所有。"
     ],
     [
       "News: the Rhakhar have raised a war hall in %s - the sector is theirs.",
-      "News：拉卡尔已在 %s 建起战争大厅——该星区归其所有。"
+      "News：Rhakhar 已在 %s 建起战争大厅——该星区归其所有。"
     ],
     [
       "News: an Axiom Forge has been seen surveying %s - the machines are spreading.",
-      "快讯：有人看到公理的 Forge 正在勘测 %s——机械正在扩散。"
+      "快讯：有人看到 Axiom 的 Forge 正在勘测 %s——机械正在扩散。"
     ],
     [
       "News: a Rhakhar builder has been seen marking out a war hall in %s - the clans are spreading.",
-      "News：有人看到拉卡尔建造船正在 %s 划定战争大厅地基——氏族正在扩散。"
+      "News：有人看到 Rhakhar 建造船正在 %s 划定战争大厅地基——氏族正在扩散。"
     ],
     [
       "News: an Axiom seed has taken root in %s on the rim. The machines are back.",
-      "News：公理的种子已在边缘的 %s 扎根。机械回来了。"
+      "News：Axiom 的种子已在边缘的 %s 扎根。机械回来了。"
     ],
     [
       "News: a faint Rhakhar gate flickers in %s - a lone scout will slip through.",
-      "News：微弱的拉卡尔星门在 %s 闪烁——一名孤身侦察兵将溜过来。"
+      "News：微弱的 Rhakhar 星门在 %s 闪烁——一名孤身侦察兵将溜过来。"
     ],
     [
       "News: the Rhakhar hold %s now (it was %s's) - their war camp administers it.",
-      "News：拉卡尔现已占据 %s（原属 %s）——其战争营地负责管辖。"
+      "News：Rhakhar 现已占据 %s（原属 %s）——其战争营地负责管辖。"
     ],
     [
       "News: the Rhakhar claim %s - their war camp administers it.",
-      "News：拉卡尔宣称占领 %s——其战争营地负责管辖。"
+      "News：Rhakhar 宣称占领 %s——其战争营地负责管辖。"
     ],
     [
       "News: a Rhakhar warparty has come through at %s - %d ships with %d capital ship%s; their war camp is going up.",
-      "News：一支拉卡尔战团已在 %s 通过——共 %d 艘飞船，其中 %d 艘主力舰%s；其战争营地正在建起。"
+      "News：一支 Rhakhar 战团已在 %s 通过——共 %d 艘飞船，其中 %d 艘主力舰%s；其战争营地正在建起。"
     ],
     [
       "News: the Rhakhar warparty at %s is crippled - its portal is gone and it can neither mine nor build.",
-      "News：%s 的拉卡尔战团已瘫痪——传送门消失，既不能采矿也不能建造。"
+      "News：%s 的 Rhakhar 战团已瘫痪——传送门消失，既不能采矿也不能建造。"
     ],
     [
       "News: the Rhakhar warparty at %s is broken - its war camp and its capital ships are gone.",
-      "News：%s 的拉卡尔战团已被击溃——战争营地和主力舰全部消失。"
+      "News：%s 的 Rhakhar 战团已被击溃——战争营地和主力舰全部消失。"
     ],
     [
       "News: the Rhakhar war hall in %s is under attack - its war bands turn back to defend it.",
-      "News：%s 的拉卡尔战争大厅遭到攻击——其战斗队伍掉头回防。"
+      "News：%s 的 Rhakhar 战争大厅遭到攻击——其战斗队伍掉头回防。"
     ],
     [
       "News: a Rhakhar scout has slipped through at %s.",
-      "News：一名拉卡尔侦察兵已在 %s 溜入。"
+      "News：一名 Rhakhar 侦察兵已在 %s 溜入。"
     ],
     [
       "News: the Rhakhar gate in %s has opened - a war band of %d is loose.",
-      "News：%s 的拉卡尔星门已开启——一支 %d 人的战斗队伍已放出。"
+      "News：%s 的 Rhakhar 星门已开启——一支 %d 人的战斗队伍已放出。"
     ],
     [
       "Warning, all ships: a Rhakhar war gate is forming. A warparty is coming through - capital ships and a war camp. The sector is on your map. Stay clear or stand and fight.",
-      "全体飞船注意：拉卡尔战争之门正在形成。一支战团即将通过——主力舰和战争营地。该星区已标在你的地图上。避开，或者迎战。"
+      "全体飞船注意：Rhakhar 战争之门正在形成。一支战团即将通过——主力舰和战争营地。该星区已标在你的地图上。避开，或者迎战。"
     ],
     [
       "The game's picture it replaces (Orion, Laser, Stn_Trade_1 ...)",
-      "它所替换的游戏图片（猎户座、Laser、Stn_Trade_1 ……）"
+      "它所替换的游戏图片（Orion、Laser、Stn_Trade_1 ……）"
     ],
     [
       "the Axiom's clusters are part of the map layout; it cannot be switched off",
-      "公理的集群是地图布局的一部分；无法关闭"
+      "Axiom 的集群是地图布局的一部分；无法关闭"
     ],
     [
       "1 (2026-11-30): in the live game a pilot whose last ship is lost is given a rescue mining drone (Pebble) beside the nearest shipyard that is no enemy (the headless simulations and the older tests keep the escape pod); 2: everywhere; 0: the old way - an escape pod docked at the nearest station, with no ship",
@@ -9636,39 +9636,39 @@
     ],
     [
       "This is Helion Concord command. You are an enemy of the Concord now. Our guns will answer the next time we meet.",
-      "这里是赫利昂协约指挥部。你现在是 Concord 的敌人。下次相遇，我们的炮火会作出回应。"
+      "这里是 Helion Concord 指挥部。你现在是 Concord 的敌人。下次相遇，我们的炮火会作出回应。"
     ],
     [
       "Varda Dominion high command. You have made an enemy of the Dominion. Run, or burn.",
-      "瓦尔达统治领最高指挥部。你已让 Dominion 成为你的敌人。要么逃，要么烧。"
+      "Varda Dominion 最高指挥部。你已让 Dominion 成为你的敌人。要么逃，要么烧。"
     ],
     [
       "The Dominion has passed its judgment. Every Varda warship has orders to destroy you on sight.",
-      "Dominion 已作出裁决。每一艘瓦尔达战舰都接到命令，见你即毁。"
+      "Dominion 已作出裁决。每一艘 Varda 战舰都接到命令，见你即毁。"
     ],
     [
       "Orion Free Worlds, fleet command. We gave you every chance. You are hostile now. Keep away from our worlds.",
-      "猎户座自由世界舰队指挥部。我们给过你所有机会。现在你是敌对方。离我们的世界远点。"
+      "Orion Free Worlds 舰队指挥部。我们给过你所有机会。现在你是敌对方。离我们的世界远点。"
     ],
     [
       "Caldera Syndicate here. Your account with us is closed. We collect the rest with our guns.",
-      "这里是卡尔德拉财团。你在我们这里的账户已关闭。剩下的，我们用炮来收。"
+      "这里是 Caldera Syndicate。你在我们这里的账户已关闭。剩下的，我们用炮来收。"
     ],
     [
       "Meridian Union command. It gives us no joy, but you are our enemy now. Do not enter our space.",
-      "子午线联盟指挥部。我们并不乐意，但你现在是我们的敌人。不要进入我们的领空。"
+      "Meridian Union 指挥部。我们并不乐意，但你现在是我们的敌人。不要进入我们的领空。"
     ],
     [
       "No: a new galaxy does not create it (the great powers, the Axiom and the Ashen Reavers cannot be switched off)",
-      "否：新银河不会生成它（大国、公理和 Ashen Reavers 无法关闭）"
+      "否：新银河不会生成它（大国、Axiom 和 Ashen Reavers 无法关闭）"
     ],
     [
       "Hunting Voidkin",
-      "猎食型虚空族"
+      "猎食型 Voidkin"
     ],
     [
       "Voidkin Matriarch",
-      "虚空族母巢之主"
+      "Voidkin 母巢之主"
     ],
     [
       "You own no builder ship (a Mule Constructor or a nation's own builder hull)",
@@ -9680,47 +9680,47 @@
     ],
     [
       "Varda Dominion Rebels",
-      "瓦尔达统治领叛军"
+      "Varda Dominion 叛军"
     ],
     [
       "Helion Concord Renegades",
-      "赫利昂协约变节者"
+      "Helion Concord 变节者"
     ],
     [
       "Orion Separatists",
-      "猎户座分离主义者"
+      "Orion 分离主义者"
     ],
     [
       "Caldera Syndicate Enforcers",
-      "卡尔德拉财团执法队"
+      "Caldera Syndicate 执法队"
     ],
     [
       "Meridian Union Radicals",
-      "子午线联盟激进派"
+      "Meridian Union 激进派"
     ],
     [
       "Varda Deserter Fleet",
-      "瓦尔达逃兵舰队"
+      "Varda 逃兵舰队"
     ],
     [
       "Helion Privateers",
-      "赫利昂私掠者"
+      "Helion 私掠者"
     ],
     [
       "Orion Border Militia",
-      "猎户座边境民兵"
+      "Orion 边境民兵"
     ],
     [
       "Caldera Claim Jumpers",
-      "卡尔德拉抢矿者"
+      "Caldera 抢矿者"
     ],
     [
       "Meridian Exiles",
-      "子午线流亡者"
+      "Meridian 流亡者"
     ],
     [
       "The Rhakhar open more portals, more often, with more fighters, and conquer faster.",
-      "拉卡尔开启更多传送门，更频繁，带来更多战斗机，征服速度也更快。"
+      "Rhakhar 开启更多传送门，更频繁，带来更多战斗机，征服速度也更快。"
     ],
     [
       "Bought a Gleaner recycle drone at %s for %.0f Cr. It waits beside the station: fly it, or give it orders (map, Empire).",
@@ -9740,7 +9740,7 @@
     ],
     [
       "AXIOM",
-      "公理"
+      "AXIOM"
     ],
     [
       "Only big ships and stations - transports, corvettes and up. Fighters are ignored.",
@@ -10092,23 +10092,23 @@
     ],
     [
       "VARDA DOMINION",
-      "瓦尔达统治领"
+      "VARDA DOMINION"
     ],
     [
       "HELION CONCORD",
-      "赫利昂协约"
+      "HELION CONCORD"
     ],
     [
       "MERIDIAN UNION",
-      "子午线联盟"
+      "MERIDIAN UNION"
     ],
     [
       "CALDERA SYNDICATE",
-      "卡尔德拉财团"
+      "CALDERA SYNDICATE"
     ],
     [
       "ORION FREE WORLDS",
-      "猎户座自由世界"
+      "ORION FREE WORLDS"
     ],
     [
       "BLOODTALON",
@@ -10116,15 +10116,15 @@
     ],
     [
       "THE RIFT BROOD",
-      "裂隙虫群"
+      "THE RIFT BROOD"
     ],
     [
       "RHAKHAR HEGEMONY",
-      "拉卡尔霸权"
+      "RHAKHAR HEGEMONY"
     ],
     [
       "THE AXIOM",
-      "公理"
+      "THE AXIOM"
     ],
     [
       "EVERY CLASS",
@@ -10204,7 +10204,7 @@
     ],
     [
       "The Dominion's interceptor: a broad armoured arrowhead on four drives with rotary cannons in its beak. Not fast, but nothing its size survives a full burst.",
-      "Bloodtalon 是瓦尔达统治领的截击机。宽阔的箭头形机身覆有装甲，四台引擎提供动力，机鼻装有转管炮。速度虽不突出，同等大小的目标却很难扛住它一轮齐射。"
+      "Bloodtalon 是 Varda Dominion 的截击机。宽阔的箭头形机身覆有装甲，四台引擎提供动力，机鼻装有转管炮。速度虽不突出，同等大小的目标却很难扛住它一轮齐射。"
     ],
     [
       "A desert-yellow workhorse with cream stripes: a cab with a wraparound windscreen under a heavy sun brow, a grilled nose and a bumper up front, a cargo module on its back under radio masts and a dish, and two big turbofan nacelles that land it on rough strips. Unarmed: it relies on its escorts and its speed.",
@@ -10264,15 +10264,15 @@
     ],
     [
       "The Syndicate's flying blockhouse: heavy plasma and autocannons in a long armoured nose, four drives that barely move it and plating thicker than anything else that size.",
-      "卡尔德拉财团的空中堡垒。加长的装甲机鼻中装有重型等离子炮和自动炮。它的装甲厚度在同等大小的战机中首屈一指，即使四台引擎也只能让它缓慢前进。"
+      "Caldera Syndicate 的空中堡垒。加长的装甲机鼻中装有重型等离子炮和自动炮。它的装甲厚度在同等大小的战机中首屈一指，即使四台引擎也只能让它缓慢前进。"
     ],
     [
       "The Syndicate's patrol fighter: an orange arrowhead on four drives with plasma guns under the canopy. Ordinary guns, ordinary shield, plating fit for a gunboat.",
-      "Rivet 是卡尔德拉财团的巡逻战斗机。橙色机身呈箭头形，配有四台引擎，座舱下方装有等离子炮。火力和护盾都很普通，装甲却格外厚实。"
+      "Rivet 是 Caldera Syndicate 的巡逻战斗机。橙色机身呈箭头形，配有四台引擎，座舱下方装有等离子炮。火力和护盾都很普通，装甲却格外厚实。"
     ],
     [
       "A narrow gunmetal dart between two outrigger drive pods, mass drivers in its nose. The Syndicate's quickest fighter, which still says little about its speed.",
-      "一枚狭窄的炮铜色飞镖，夹在两个外伸的引擎舱之间，机鼻里是质量投射器。这是卡尔德拉财团最快的战斗机，不过这并不说明它有多快。"
+      "一枚狭窄的炮铜色飞镖，夹在两个外伸的引擎舱之间，机鼻里是质量投射器。这是 Caldera Syndicate 最快的战斗机，不过这并不说明它有多快。"
     ],
     [
       "Signal red so nobody can say they did not see it. Its bow is a deep hexagonal bay of seven thrusters under the glazed hood of the bridge: it backs away at full speed, as fast as it flies forward. Drones ride docked on its flanks, and a drone block with a radar mast crowns its back. The Coastal Authority sends it to rescues, customs checks and anything that will not answer a hail.",
@@ -10284,23 +10284,23 @@
     ],
     [
       "A broad, sand-banded light fighter with heavy plating over its twin drives and a plasma cannon on each wing root. The Concord's answer to pilots who keep coming home with holes in them.",
-      "宽阔的沙色条纹轻型战斗机，双引擎上覆着重装甲，每个翼根各有一门等离子炮。这是赫利昂协约给那些总是带着窟窿飞回来的飞行员的答案。"
+      "宽阔的沙色条纹轻型战斗机，双引擎上覆着重装甲，每个翼根各有一门等离子炮。这是 Helion Concord 给那些总是带着窟窿飞回来的飞行员的答案。"
     ],
     [
       "Ivory plate and gold leading edges on an arrowhead hull, with a long laser reaching forward from each engine nacelle. The Concord's line fighter outruns and out-turns its rivals and pays for it with a light shield and thin plate.",
-      "箭头形船体，象牙色装甲板配金色前缘，每个引擎舱向前伸出一门长激光器。赫利昂协约的主力战斗机速度和转向都胜过对手，代价是护盾轻、装甲薄。"
+      "箭头形船体，象牙色装甲板配金色前缘，每个引擎舱向前伸出一门长激光器。Helion Concord 的主力战斗机速度和转向都胜过对手，代价是护盾轻、装甲薄。"
     ],
     [
       "A small ivory dart with gold-banded drives and a single pulse laser under the nose. Nothing the Concord builds is quicker or turns tighter - and nothing it builds is easier to break.",
-      "一枚小巧的象牙色飞镖，引擎带金色条纹，机鼻下有一门脉冲激光。赫利昂协约造不出比它更快、转向更灵的飞船——也造不出比它更容易被击碎的。"
+      "一枚小巧的象牙色飞镖，引擎带金色条纹，机鼻下有一门脉冲激光。Helion Concord 造不出比它更快、转向更灵的飞船——也造不出比它更容易被击碎的。"
     ],
     [
       "The Concord's heavy fighter: four drives in two armoured nacelles and two heavy plasma cannons in the split nose. Fast for its weight, and lighter in plate than the heavy fighters of the other powers.",
-      "赫利昂协约的重型战斗机：两个装甲引擎舱里有四台引擎，分叉机鼻里是两门重型等离子炮。就其重量而言速度很快，装甲则比其他强权的重型战斗机更轻。"
+      "Helion Concord 的重型战斗机：两个装甲引擎舱里有四台引擎，分叉机鼻里是两门重型等离子炮。就其重量而言速度很快，装甲则比其他强权的重型战斗机更轻。"
     ],
     [
       "An angular armoured wedge on wide wing plates: twin autocannons in the prow, and a plasma gun and a four-tube missile rack in each wingtip pod. Skyhold's export fighter - fast, forgiving, and flown by half the militias on the frontier.",
-      "宽大翼板上的棱角装甲楔形机身：机首装有双联自动炮，两侧翼尖吊舱各有一门等离子炮和一个四联导弹挂架。天堡航空的外销战斗机——快速、容错性高，边境上一半的民兵都在开它。"
+      "宽大翼板上的棱角装甲楔形机身：机首装有双联自动炮，两侧翼尖吊舱各有一门等离子炮和一个四联导弹挂架。Skyhold Aeronautics 的外销战斗机——快速、容错性高，边境上一半的民兵都在开它。"
     ],
     [
       "A broad-winged heavy fighter whose name says what it does: it spreads a shield over the Union's convoys. Its plasma cannons are modest, its plating thin.",
@@ -10308,7 +10308,7 @@
     ],
     [
       "A long, calm-looking heavy fighter with lasers under its nose: the Union's escort for anything it cannot afford to lose. Stronger shield than any heavy fighter of its rivals, weaker everything else.",
-      "Halcyon 机身修长，机首下装有激光炮。子午线联盟常派它护送不容有失的重要货物。它的护盾强于对手的任何重型战斗机，其他性能却都略逊一筹。"
+      "Halcyon 机身修长，机首下装有激光炮。Meridian Union 常派它护送不容有失的重要货物。它的护盾强于对手的任何重型战斗机，其他性能却都略逊一筹。"
     ],
     [
       "The Union's patrol fighter: a slim white hull between two green drive pods, lasers in the nose and a generous shield. Cheap to build, easy to fly, quick to lose its plating.",
@@ -10388,7 +10388,7 @@
     ],
     [
       "A gunmetal dart between two crimson drive pods, with a heavy autocannon in each prong of its split nose. The Dominion's lightest fighter is slow for its size, but it hits like something twice as big.",
-      "两个深红色引擎舱之间的一枚炮铜色飞镖，分叉机鼻的每根叉上各有一门重型自动炮。瓦尔达统治领最轻的战斗机就其体型而言很慢，但威力堪比大一倍的飞船。"
+      "两个深红色引擎舱之间的一枚炮铜色飞镖，分叉机鼻的每根叉上各有一门重型自动炮。Varda Dominion 最轻的战斗机就其体型而言很慢，但威力堪比大一倍的飞船。"
     ],
     [
       "A blunt wedge of grey and crimson plate on five drives, two long autocannon barrels reaching past its nose. Turns like a brick, shoots like a gunship.",
@@ -10528,7 +10528,7 @@
     ],
     [
       "The Axiom waste nothing, but they build cheaply. This eight hundred metre machine is a crude copy of a human wreck grinder with a furnace behind its teeth and one great eye where the bridge should be: any wreck up to a corvette's size goes in at the bow, structural alloy and energy cells come out for the next drones. It is slower and weaker than even the clans' Ripgut, and most of what it swallows goes up in slag. After a battle the machines send it to clear the field. No crew is required.",
-      "公理从不浪费资源，造船也极尽节省。这台长八百米的机器粗略仿制了人类的残骸粉碎船，在利齿后装上熔炉，舰桥的位置则是一只巨眼。轻护舰及以下舰船的残骸从舰首送入，产出的结构合金和能量电池可用于制造下一批无人机。它比氏族的 Ripgut 还慢、还脆弱，吞下的残骸大半都成了炉渣。战斗结束后，机械部队会派它清理战场。无需船员。"
+      "The Axiom 从不浪费资源，造船也极尽节省。这台长八百米的机器粗略仿制了人类的残骸粉碎船，在利齿后装上熔炉，舰桥的位置则是一只巨眼。轻护舰及以下舰船的残骸从舰首送入，产出的结构合金和能量电池可用于制造下一批无人机。它比氏族的 Ripgut 还慢、还脆弱，吞下的残骸大半都成了炉渣。战斗结束后，机械部队会派它清理战场。无需船员。"
     ],
     [
       "Wreck Smelting Machine",
@@ -10676,7 +10676,7 @@
     ],
     [
       "The Aegis is the broadest of the Axiom's battleships. Lightweight systems keep it cheap for its size, and it runs entirely on its own.",
-      "Aegis 是公理最宽的战列舰。凭借轻量化系统，它的造价就体型而言相当低廉，而且完全自主运行。"
+      "Aegis 是 Axiom 最宽的战列舰。凭借轻量化系统，它的造价就体型而言相当低廉，而且完全自主运行。"
     ],
     [
       "Needs no crew",
@@ -10692,7 +10692,7 @@
     ],
     [
       "No shipyard sells it. Very rarely a badly damaged one is left adrift instead of blowing up: go there, take it, and it flies for you. Once you have learnt its blueprint, your own shipyard can build it too, for twice what it costs the Axiom.",
-      "没有造船厂出售它。极少数情况下，重创的舰体不会爆炸，而是漂流在太空中：前往那里接管它，它便为你所用。一旦掌握它的蓝图，你自己的造船厂也能建造，花费是公理造价的两倍。"
+      "没有造船厂出售它。极少数情况下，重创的舰体不会爆炸，而是漂流在太空中：前往那里接管它，它便为你所用。一旦掌握它的蓝图，你自己的造船厂也能建造，花费是 Axiom 造价的两倍。"
     ],
     [
       "Lives on its shield",
@@ -10764,7 +10764,7 @@
     ],
     [
       "The Forge brings the guns of a battleship to Axiom construction sites. It raises the stations there without a single crew member aboard.",
-      "Forge 把战列舰的火炮带到公理的建设工地。舰上没有一名船员，却能建起那里的空间站。"
+      "Forge 把战列舰的火炮带到 Axiom 的建设工地。舰上没有一名船员，却能建起那里的空间站。"
     ],
     [
       "Builds your stations",
@@ -10800,7 +10800,7 @@
     ],
     [
       "No shipyard sells it. Once you have learnt its blueprint, your own shipyard can build it, for twice what it costs the Axiom.",
-      "没有造船厂出售它。一旦掌握它的蓝图，你自己的造船厂即可建造，花费是公理造价的两倍。"
+      "没有造船厂出售它。一旦掌握它的蓝图，你自己的造船厂即可建造，花费是 Axiom 造价的两倍。"
     ],
     [
       "Mines ore on a grand scale",
@@ -11000,7 +11000,7 @@
     ],
     [
       "A long pointed bow hides the railgun of this fast corvette. Only its lighter sister, the Dawnlance, outruns it in Helion service.",
-      "尖长的舰首藏着这艘快速轻护舰的磁轨炮。在赫利昂现役中，只有更轻的姊妹舰 Dawnlance 比它快。"
+      "尖长的舰首藏着这艘快速轻护舰的磁轨炮。在 Helion 现役中，只有更轻的姊妹舰 Dawnlance 比它快。"
     ],
     [
       "When a shipment cannot wait for the next convoy, the Dawnshield sails alone. This armed freighter carries about two thirds of a Caravan's load.",
@@ -11008,7 +11008,7 @@
     ],
     [
       "This broad support frigate gives up some of its big guns for more light turrets. Helion gives it the strongest shield in its frigate fleet.",
-      "这艘宽体支援护卫舰舍弃了部分重炮，换来更多轻型炮塔。赫利昂为它配备了本国护卫舰队中最强的护盾。"
+      "这艘宽体支援护卫舰舍弃了部分重炮，换来更多轻型炮塔。Helion 为它配备了本国护卫舰队中最强的护盾。"
     ],
     [
       "The Sunstreak can turn with the frigates it accompanies. It is the fastest destroyer there is, and it pays for that with thin armour.",
@@ -11016,7 +11016,7 @@
     ],
     [
       "Six holds open through a dozen loading doors. Helion's slowest freighter carries considerably more than a Caravan in one trip.",
-      "六个货舱共有十二扇装卸门。赫利昂最慢的货船一趟运载的货物远多于 Caravan。"
+      "六个货舱共有十二扇装卸门。Helion 最慢的货船一趟运载的货物远多于 Caravan。"
     ],
     [
       "A rugged salvage frame carries the clan's boarding parties and their cargo. It is the best armed small transport you can buy.",
@@ -11100,7 +11100,7 @@
     ],
     [
       "The Bloomhaven is the fastest of Meridian's battleships. Its light hull depends on a strong shield.",
-      "Bloomhaven 是子午线战列舰中最快的。它轻薄的舰体依靠强大的护盾。"
+      "Bloomhaven 是 Meridian 战列舰中最快的。它轻薄的舰体依靠强大的护盾。"
     ],
     [
       "Seven cargo bays line each side of the Evergrove. This shielded freighter carries about as much as a Mule with a smaller minimum crew.",
@@ -11108,7 +11108,7 @@
     ],
     [
       "Meridian fitted its heaviest fighter with one of the strongest shields a fighter can carry. Behind it the hull is surprisingly light.",
-      "子午线为其最重的战斗机装上了战斗机所能携带的最强护盾之一。护盾之下的机体却轻得出人意料。"
+      "Meridian 为其最重的战斗机装上了战斗机所能携带的最强护盾之一。护盾之下的机体却轻得出人意料。"
     ],
     [
       "A kilometre of layered armour surrounds the open bay in its bow. It is the slowest human warship of all, built to arrive and to stay.",
@@ -11444,7 +11444,7 @@
     ],
     [
       "Varda gave its siege battleship lighter armour and extraordinary firepower. No other human battleship deals as much damage.",
-      "瓦尔达为其攻城战列舰配备了较轻的装甲和非凡的火力。没有其他人类战列舰能造成这么多伤害。"
+      "Varda 为其攻城战列舰配备了较轻的装甲和非凡的火力。没有其他人类战列舰能造成这么多伤害。"
     ],
     [
       "When a system changes hands, the Garrison brings in the new troops. Its decks have room for their supplies as well.",
@@ -11452,7 +11452,7 @@
     ],
     [
       "Varda built the Ironhammer to shield the rest of the line. It is the toughest and slowest destroyer of the Dominion.",
-      "瓦尔达建造 Ironhammer 是为了掩护战列中的其他舰只。它是全瓦尔达最坚韧、也最慢的驱逐舰。"
+      "Varda 建造 Ironhammer 是为了掩护战列中的其他舰只。它是全 Varda 最坚韧、也最慢的驱逐舰。"
     ],
     [
       "This freighter carries a warship's share of light turrets along its heavy flanks. It takes slightly less than a Caravan and is slower.",
@@ -11460,7 +11460,7 @@
     ],
     [
       "Four crane arms span the gap between its hulls. Varda relies on this well-armed builder to raise stations in contested sectors.",
-      "四条吊臂横跨两个船体之间的空隙。瓦尔达依靠这艘武装精良的建造船，在争夺激烈的星区建起空间站。"
+      "四条吊臂横跨两个船体之间的空隙。Varda 依靠这艘武装精良的建造船，在争夺激烈的星区建起空间站。"
     ],
     [
       "Two long booms carry the engines clear of the Reaver's hull. This heavy fighter delivers more firepower than the smaller Vindicator.",
@@ -11492,7 +11492,7 @@
     ],
     [
       "Matriarchs are rare. With a male of any Voidkin kind she brings young into the world, and they set out at once to attack another sector. In a galaxy with the Voidkin Migration she leads whole swarms.",
-      "主母十分罕见。只要有任一种类的虚空族雄体，她就能产下幼崽，幼崽随即出发攻击另一个星区。在开启“虚空族迁徙”的银河中，她会率领庞大的兽群。"
+      "主母十分罕见。只要有任一种类的 Voidkin 雄体，她就能产下幼崽，幼崽随即出发攻击另一个星区。在开启“Voidkin 迁徙”的银河中，她会率领庞大的兽群。"
     ],
     [
       "It has no shield, and its green fire reaches only {range} km. Shoot from further away and keep your distance. Rarer animals are larger and tougher, and their fire reaches further.",
@@ -11512,11 +11512,11 @@
     ],
     [
       "It is born in sectors nobody owns, and it attacks every ship that is not Voidkin. In a galaxy with the Voidkin Migration they come in swarms and attack stations too.",
-      "它诞生于无主星区，会攻击一切非虚空族的飞船。在开启“虚空族迁徙”的银河中，它们成群结队，连空间站也不放过。"
+      "它诞生于无主星区，会攻击一切非 Voidkin 的飞船。在开启“Voidkin 迁徙”的银河中，它们成群结队，连空间站也不放过。"
     ],
     [
       "This heavyweight of the Red Meridian fleet looks like a flying strongroom. Pilots trade a quick turn for staying power.",
-      "赤子午线舰队的这架重量级战机，看起来像一座会飞的金库。飞行员牺牲了转向速度，换来持久作战的能力。"
+      "赤 Meridian 舰队的这架重量级战机，看起来像一座会飞的金库。飞行员牺牲了转向速度，换来持久作战的能力。"
     ],
     [
       "     ... and {0} more",
@@ -11780,63 +11780,63 @@
     ],
     [
       "News: %s breaks with the Rhakhar.",
-      "新闻：%s与拉卡尔决裂。"
+      "新闻：%s 与 Rhakhar 决裂。"
     ],
     [
       "News: the human powers declare %s the enemy of mankind. Every one of them is at war with the friend of the Rhakhar.",
-      "新闻：人类各势力一致宣布%s为人类公敌，并向这位拉卡尔之友宣战。"
+      "新闻：人类各势力一致宣布%s 为人类公敌，并向这位 Rhakhar 之友宣战。"
     ],
     [
       "They hear of your talks with the Rhakhar",
-      "他们已得知你与拉卡尔举行了会谈"
+      "他们已得知你与 Rhakhar 举行了会谈"
     ],
     [
       "Break with the Rhakhar first",
-      "先与拉卡尔决裂"
+      "先与 Rhakhar 决裂"
     ],
     [
       "They would refuse: your talks with the Rhakhar",
-      "对方会拒绝，因为你曾与拉卡尔会谈"
+      "对方会拒绝，因为你曾与 Rhakhar 会谈"
     ],
     [
       "The Rhakhar sent your envoy back without a word.",
-      "拉卡尔一言不发地遣返了你的使节。"
+      "Rhakhar 一言不发地遣返了你的使节。"
     ],
     [
       "The Rhakhar answer. That is rare.",
-      "拉卡尔罕见地作出了回应。"
+      "Rhakhar 罕见地作出了回应。"
     ],
     [
       "You have broken with the Rhakhar.",
-      "你已与拉卡尔决裂。"
+      "你已与 Rhakhar 决裂。"
     ],
     [
       "Break with the Rhakhar",
-      "与拉卡尔决裂"
+      "与 Rhakhar 决裂"
     ],
     [
       "Rhakhar ships pass you by and do not fire. People ask why. We ask it too, as a friend. End it.",
-      "拉卡尔的战舰与你擦肩而过，竟然一炮未发。大家都在问为什么。作为朋友，我们也想知道。别再跟他们来往了。"
+      "Rhakhar 的战舰与你擦肩而过，竟然一炮未发。大家都在问为什么。作为朋友，我们也想知道。别再跟他们来往了。"
     ],
     [
       "The Rhakhar burn our stations and carry our people away, and you trade words with them. Break with them now, or stand with them against all of us.",
-      "拉卡尔焚毁我们的空间站，掳走我们的同胞，你却还在跟他们谈判。要么立刻与他们决裂，要么站到他们那边，与我们所有人为敌。"
+      "Rhakhar 焚毁我们的空间站，掳走我们的同胞，你却还在跟他们谈判。要么立刻与他们决裂，要么站到他们那边，与我们所有人为敌。"
     ],
     [
       "Every human power has signed it. You are the enemy of mankind: no port, no mercy, no truce. Break with the Rhakhar, and then ask each of us for peace.",
-      "人类各势力均已签署宣言。你已是人类公敌。各港口将拒绝你停靠，我们绝不留情，也绝不停战。先与拉卡尔决裂，再逐一向我们求和。"
+      "人类各势力均已签署宣言。你已是人类公敌。各港口将拒绝你停靠，我们绝不留情，也绝不停战。先与 Rhakhar 决裂，再逐一向我们求和。"
     ],
     [
       "Friend of the Rhakhar",
-      "拉卡尔之友"
+      "Rhakhar 之友"
     ],
     [
       "Every human power is at war with you. Break with the Rhakhar, then make peace with each of them.",
-      "人类各势力都在与你交战。先与拉卡尔决裂，再逐一议和。"
+      "人类各势力都在与你交战。先与 Rhakhar 决裂，再逐一议和。"
     ],
     [
       "broke with the Rhakhar",
-      "与拉卡尔决裂"
+      "与 Rhakhar 决裂"
     ],
     [
       "You did not listen to them",
@@ -11896,7 +11896,7 @@
     ],
     [
       "The Hegemony names its price",
-      "拉卡尔霸权开出了条件"
+      "Rhakhar Hegemony 开出了条件"
     ],
     [
       "We hear of your friends",
@@ -11920,7 +11920,7 @@
     ],
     [
       "Krahh. The small one speaks. The Hegemony does not take credits. Bring us steel, or bring us blood.",
-      "哼，小家伙终于开口了。拉卡尔霸权不收信用点。要么献上钢铁，要么献上鲜血。"
+      "哼，小家伙终于开口了。Rhakhar Hegemony 不收信用点。要么献上钢铁，要么献上鲜血。"
     ],
     [
       "Strength: %d %% of an average great power",
@@ -12153,6 +12153,314 @@
     [
       "at a connector",
       "在对接口处"
+    ],
+    [
+      "Ashen Reavers",
+      "Ashen Reavers"
+    ],
+    [
+      "Black Comet Clan",
+      "Black Comet Clan"
+    ],
+    [
+      "Red Jackals",
+      "Red Jackals"
+    ],
+    [
+      "Iron Writ Guild",
+      "Iron Writ Guild"
+    ],
+    [
+      "Free Traders' League",
+      "Free Traders' League"
+    ],
+    [
+      "Deepcore Mining Guild",
+      "Deepcore Mining Guild"
+    ],
+    [
+      "Vantor Heavy Industries",
+      "Vantor Heavy Industries"
+    ],
+    [
+      "Solenne Biotech",
+      "Solenne Biotech"
+    ],
+    [
+      "Quantix Systems",
+      "Quantix Systems"
+    ],
+    [
+      "Aldren-Mace Armaments",
+      "Aldren-Mace Armaments"
+    ],
+    [
+      "Brightwater Energy",
+      "Brightwater Energy"
+    ],
+    [
+      "Starlane Transit",
+      "Starlane Transit"
+    ],
+    [
+      "Sunreach Mining",
+      "Sunreach Mining"
+    ],
+    [
+      "Korvath Foundries",
+      "Korvath Foundries"
+    ],
+    [
+      "Kharsa Provisions",
+      "Kharsa Provisions"
+    ],
+    [
+      "Nova Circuitry",
+      "Nova Circuitry"
+    ],
+    [
+      "Hearthfield Agritech",
+      "Hearthfield Agritech"
+    ],
+    [
+      "Emberline Extraction",
+      "Emberline Extraction"
+    ],
+    [
+      "Cinderfall Arms",
+      "Cinderfall Arms"
+    ],
+    [
+      "Aurelle Power",
+      "Aurelle Power"
+    ],
+    [
+      "Tessaline Motive Works",
+      "Tessaline Motive Works"
+    ],
+    [
+      "Trident Anchorage",
+      "Trident Anchorage"
+    ],
+    [
+      "Teal & orange",
+      "青橙色调"
+    ],
+    [
+      "Lvl {0}",
+      "等级 {0}"
+    ],
+    [
+      "{0} of {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} of {1}  ·  {2}°",
+      "{0} / {1}  ·  {2}°"
+    ],
+    [
+      "{0} cr",
+      "{0} 信用点"
+    ],
+    [
+      "Hold position",
+      "原地待命"
+    ],
+    [
+      "Hold position here",
+      "在此待命"
+    ],
+    [
+      "Stop it - hold position",
+      "停止行动，原地待命"
+    ],
+    [
+      "Stop them - hold position",
+      "全部停止行动，原地待命"
+    ],
+    [
+      "Call off",
+      "撤销命令"
+    ],
+    [
+      "Repair it",
+      "维修目标"
+    ],
+    [
+      "Repair it  ·  {0}",
+      "维修目标  ·  {0}"
+    ],
+    [
+      "CANCEL ORDER  ·  STOP, CLEAR ITS ROUTE",
+      "取消命令  ·  停船并清除航线"
+    ],
+    [
+      "Give up the site",
+      "放弃建造工地"
+    ],
+    [
+      "YOUR FACTION'S CONSTRUCTION SITE  /  {0}",
+      "我方势力的建造工地  /  {0}"
+    ],
+    [
+      "This construction site takes no deliveries from you",
+      "这处建造工地不接收你运来的物资"
+    ],
+    [
+      "The construction site's owner is hostile",
+      "这处建造工地属于敌对势力"
+    ],
+    [
+      "reserve + next bills + committed",
+      "储备金 + 下期账单 + 已承诺支出"
+    ],
+    [
+      "keeps %s: reserve, bills, committed",
+      "预留 %s，用于储备金、账单和已承诺支出"
+    ],
+    [
+      "This needs the GU Modder tools. Download them first: they are free.",
+      "此功能需要 GU Modder 工具，请先免费下载。"
+    ],
+    [
+      "Copy the invitation.",
+      "复制邀请。"
+    ],
+    [
+      "Copy the invitation",
+      "复制邀请"
+    ],
+    [
+      "Add to the Claude app",
+      "添加到 Claude 应用"
+    ],
+    [
+      "Paste it into your AI: a new session of Claude Code, Codex or the Claude app's Code tab. It joins by itself.",
+      "在 Claude Code、Codex 或 Claude 应用的“Code”选项卡中新建会话，粘贴邀请后，AI 就会自动加入。"
+    ],
+    [
+      "The speech recognition files are not in your install: answer with the buttons or by typing.",
+      "缺少语音识别文件，请点击按钮或输入文字作答。"
+    ],
+    [
+      "A Living Story is told to one player only: a galaxy you share with others has none.",
+      "“鲜活故事”仅支持单人游戏，在多人共享的星系中不可用。"
+    ],
+    [
+      "The terms of a Living Story. You have accepted them.",
+      "你已接受“鲜活故事”的使用条款。"
+    ],
+    [
+      "The terms of a Living Story. It can only be switched on if you accept them.",
+      "接受“鲜活故事”的使用条款后，才能开启此功能。"
+    ],
+    [
+      "Name (RED)",
+      "名字（红队）"
+    ],
+    [
+      "“Where can I sell my ore?”  “Why is this button grey?”",
+      "“哪里能卖矿石？”  “这个按钮为什么是灰色的？”"
+    ],
+    [
+      "Copy its invitation and paste it into your AI.",
+      "复制邀请，粘贴到 AI 对话中。"
+    ],
+    [
+      "They answer aloud",
+      "语音回复"
+    ],
+    [
+      "You speak to them",
+      "语音输入"
+    ],
+    [
+      "What they may spend",
+      "伙伴支出上限"
+    ],
+    [
+      "Pick ships in the list first",
+      "请先在列表中选择舰船"
+    ],
+    [
+      "What would you like to live through, and what not? You may leave it empty and be surprised.",
+      "你想经历什么？想避开什么？也可以留空，让故事给你惊喜。"
+    ],
+    [
+      "A slow conspiracy with a friend I should not trust. Smugglers and old debts. No horror.",
+      "阴谋逐渐浮出水面，身边的朋友却未必可信。希望有走私者和旧债，不要恐怖情节。"
+    ],
+    [
+      "Eventful",
+      "波折不断"
+    ],
+    [
+      "What is yours stays yours: you lose only what you lose in a fight.",
+      "剧情不会夺走你的财产，你只会在战斗中蒙受损失。"
+    ],
+    [
+      "The story may cost you credits or a damaged module. Ships and stations are lost only in a fight.",
+      "剧情可能让你损失信用点或损坏模块。只有战斗会使你失去舰船或空间站。"
+    ],
+    [
+      "You speak, and everybody answers aloud. There is nothing to click: even a berth is asked for in words. Your voice never leaves this computer.",
+      "直接开口，对方就会出声回应。连申请停靠也只需说句话，无需点击。语音仅在本机处理。"
+    ],
+    [
+      "you close the channel, even while they are speaking",
+      "即使对方还在说话，也可关闭频道"
+    ],
+    [
+      "Sealed cargo for %s",
+      "运送密封货物至 %s"
+    ],
+    [
+      "%s needs %s",
+      "%s 需要 %s"
+    ],
+    [
+      "Deliver the sealed cargo to %s",
+      "将密封货物送至 %s"
+    ],
+    [
+      "None. Outposts offer missions: fly into a sector that has one - its board is below.",
+      "暂无任务。驶入设有前哨站的星区，即可在下方查看任务公告板。"
+    ],
+    [
+      "nothing stands out",
+      "无明显优势"
+    ],
+    [
+      "One company among many",
+      "普通公司"
+    ],
+    [
+      "Escort the %s transport to %s",
+      "护送 %s 运输船至 %s"
+    ],
+    [
+      "Escort the %s transport: a container, then on to %s",
+      "护送 %s 运输船取货，再前往 %s"
+    ],
+    [
+      "Escort the transport to %s",
+      "护送运输船前往 %s"
+    ],
+    [
+      "Escort the smuggler to %s",
+      "护送走私船前往 %s"
+    ],
+    [
+      "Scan the raided freighter in %s",
+      "扫描 %s 遭袭的货船"
+    ],
+    [
+      "Escort complete: %s with the transport",
+      "护航完成：与运输船同行 %s"
+    ],
+    [
+      "Iron Writ hunt",
+      "Iron Writ 追猎"
     ]
   ]
 }

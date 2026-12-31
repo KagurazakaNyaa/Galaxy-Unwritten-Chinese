@@ -46,10 +46,13 @@ def generate(w,game,src,read,write):
   cache=root/'reference.json'
   build=(game/'BUILD_INFO.txt').read_text('utf-8-sig').splitlines()[:3]
   if not cache.exists() or read(cache)['build']!=build:
-   def table(name,fields):
-    obj=json.loads(subprocess.check_output([game/'gu_modder.com','query',name,'*'],cwd=game))
-    return {r['id']:[r.get(f) for f in fields] for r in obj['rows']}
-   write(cache,dict(build=build,ships=table('ships',['price']),modules=table('module_families',['cat_min','cat_max'])))
+   if not (game/'gu_modder.com').exists() and cache.exists():
+    print('GU Modder unavailable, using cached ship prices and module ranges:',read(cache)['build'][1])
+   else:
+    def table(name,fields):
+     obj=json.loads(subprocess.check_output([game/'gu_modder.com','query',name,'*'],cwd=game))
+     return {r['id']:[r.get(f) for f in fields] for r in obj['rows']}
+    write(cache,dict(build=build,ships=table('ships',['price']),modules=table('module_families',['cat_min','cat_max'])))
   refs=read(cache)
   for r in read(w/b/'Data/Sandbox/module_families.json'):
    fam=r['id'];name=r['name']
@@ -79,7 +82,7 @@ def generate(w,game,src,read,write):
    display=names.get(ship,ship)
    if not val or val<1:val=80000
    def prompt(status,zh):
-    add('insurance',f'New Eden Insurance · {ship} [{status}]. Select a 12-hour policy:',f'新伊甸保险 · {display}［{zh}］。请选择 12 小时保单：')
+    add('insurance',f'New Eden Insurance · {ship} [{status}]. Select a 12-hour policy:',f'New Eden 保险 · {display}［{zh}］。请选择 12 小时保单：')
    prompt('UNINSURED','未投保')
    for tier,pre,pay in re.findall(r'label = "(\w+)", premium_pct = ([\d.]+), payout_pct = ([\d.]+)',ne):
     label=dict(Basic='基础',Standard='标准',Platinum='白金')[tier]
