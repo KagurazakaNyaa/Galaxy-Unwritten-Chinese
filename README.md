@@ -38,7 +38,7 @@
 - 界面增强直接编辑 [简中词典](GU_Chinese_UI/Localization/zh-Hans.json)。工坊译文维护在 [source](workshop/source/) 和 [dynamic.py](workshop/dynamic.py)，构建后连同 `workshop/release` 一起提交。
 - [共享术语表](terms.txt) 每行用空格分隔英文和参考译法，多个译法用 `|` 分隔。[工坊术语表](workshop/glossary.txt) 记录模组专用词。检查工具不会自动替换译文。
 - 数值类 Standing 译为“声望”。常驻命令、站立、存活、固定薪饷和脚本字段按语境处理。结局界面的 Credits 指制作名单，Trade Station 简称交易站。
-- Corvette 译为轻护舰，Light Corvette 和 Heavy Corvette 分别为轻护舰（轻型）和轻护舰（重型）。Frigate 为护卫舰，Heavy Frigate 为重型护卫舰。Destroyer、Cruiser、Battlecruiser、Battleship、Dreadnought 和 Capital Ship 依次为驱逐舰、巡洋舰、战列巡洋舰、战列舰、无畏舰和主力舰。
+- Corvette 译为护卫艇，Light Corvette 和 Heavy Corvette 分别为轻型护卫艇和重型护卫艇。Frigate 为护卫舰，Heavy Frigate 为重型护卫舰。Destroyer、Cruiser、Battlecruiser、Battleship、Dreadnought 和 Capital Ship 依次为驱逐舰、巡洋舰、战列巡洋舰、战列舰、无畏舰和主力舰。
 - 两个 Mod 独立发布。ZIP 内保留各自顶层目录，按实际变动分别打 `ui-vX.Y.Z` 或 `workshop-vX.Y.Z` 标签。
 
 ### 舰船图鉴

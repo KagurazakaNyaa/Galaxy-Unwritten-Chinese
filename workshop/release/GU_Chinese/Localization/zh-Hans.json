@@ -76,19 +76,19 @@
     ],
     [
       "A Rift Brood Dart mutated with Bio-Siphon organs to sustain its barrier during swarm passes.",
-      "裂隙虫群的 Dart 变异出生物虹吸器官，在集群掠袭时维持自身护盾。"
+      "Rift Brood 的 Dart 变异出生物虹吸器官，在集群掠袭时维持自身护盾。"
     ],
     [
       "A Rift Brood Scythe armed with Acid Spitter Turrets to dissolve frigate armor at close quarters.",
-      "裂隙虫群的 Scythe 装有喷酸炮塔，可近距离溶解护卫舰装甲。"
+      "Rift Brood 的 Scythe 装有喷酸炮塔，可近距离溶解护卫舰装甲。"
     ],
     [
       "A Rift Brood Stalker carrying Bio-Siphon, Acid Spitter, and Guided Spore Turrets.",
-      "裂隙虫群的 Stalker 搭载生物虹吸、喷酸和制导孢子炮塔。"
+      "Rift Brood 的 Stalker 搭载生物虹吸、喷酸和制导孢子炮塔。"
     ],
     [
       "A Rift Carapace corvette whose cannon turrets fire Spore and Siphon orbs.",
-      "裂隙 Carapace 轻护舰的炮塔可发射孢子球和虹吸球。"
+      "裂隙 Carapace 护卫艇的炮塔可发射孢子球和虹吸球。"
     ],
     [
       "A Rift Fang destroyer with Leviathan Cyst cannons over a ring of Spore and Siphon turrets.",
@@ -1188,7 +1188,7 @@
     ],
     [
       "An Axiom Null corvette with Null Pulse drivers, Phase Turrets and Dart Cannons.",
-      "Axiom 的 Null 轻护舰配备零域脉冲加速炮、相位炮塔和飞镖炮。"
+      "Axiom 的 Null 护卫艇配备零域脉冲加速炮、相位炮塔和飞镖炮。"
     ],
     [
       "An Axiom Quanta destroyer with a Monolith siege turret, Lattice and Phase Turrets and Prismatic Flak.",
@@ -1208,7 +1208,7 @@
     ],
     [
       "An Orion Cerberus corvette carrying EMP Turrets and Pulse Flak around its railguns.",
-      "Orion 的 Cerberus 轻护舰在轨道炮周围部署了 EMP 炮塔和脉冲防空炮。"
+      "Orion 的 Cerberus 护卫艇在轨道炮周围部署了 EMP 炮塔和脉冲防空炮。"
     ],
     [
       "An Orion Gryphon destroyer built around EMP Mortars and Rail Snipers to crack capital shields.",
@@ -1292,7 +1292,7 @@
     ],
     [
       "Anti-Fighter Corvette",
-      "反战机轻护舰"
+      "反战机护卫艇"
     ],
     [
       "Anti-Fighter Escort",
@@ -1336,7 +1336,7 @@
     ],
     [
       "Armed mining hauler",
-      "武装采矿运输舰"
+      "武装采矿运输船"
     ],
     [
       "Armor-Piercing Raid Rockets",
@@ -1356,7 +1356,7 @@
     ],
     [
       "Ashen Reavers, Black Comet Clan and Red Jackals raid with salvaged shrapnel guns.",
-      "灰烬掠夺者、黑彗星氏族和红豺帮使用回收的破片炮进行劫掠。"
+      "Ashen Reavers、Black Comet Clan 和 Red Jackals 使用回收的破片炮进行劫掠。"
     ],
     [
       "Assault destroyer",
@@ -1476,7 +1476,7 @@
     ],
     [
       "Axiom Axis-Dart",
-      "Axiom Axis 飞镖型"
+      "Axiom Axis-Dart"
     ],
     [
       "Axiom Axis-Matrix",
@@ -1588,7 +1588,7 @@
     ],
     [
       "Axiom Theorem-Phase",
-      "Axiom Theorem 相位型"
+      "Axiom Theorem-Phase"
     ],
     [
       "Axiom Vector PD Turret",
@@ -3716,7 +3716,7 @@
     ],
     [
       "Brawler Fighter",
-      "格斗战斗机"
+      "近战战斗机"
     ],
     [
       "Breach a fortified smuggler nest across three sharp waves of defenders.",
@@ -3792,7 +3792,7 @@
     ],
     [
       "Brutal pirate scrap-cannon blasting 7 jagged kinetic pellets with a high critical rate at point-blank range and wild spread.",
-      "海盗废料重炮，一次轰出 7 枚带锐角的动能弹丸，贴身射击暴击率高，散布极大。"
+      "海盗废料重炮，一次轰出 7 枚锯齿状动能弹丸，贴身射击暴击率高，散布极大。"
     ],
     [
       "Brynn's Modified Combat Drive",
@@ -4184,11 +4184,11 @@
     ],
     [
       "Clone Backup consumed — all Capsuleer implants preserved!",
-      "已消耗克隆备份，所有飞行员植入体均已保留！"
+      "已消耗克隆备份，所有克隆飞行员植入体均已保留！"
     ],
     [
       "Clone Backup is already active.",
-      "克隆备份已启用。"
+      "克隆备份当前已启用。"
     ],
     [
       "Clone Bay Implants & Backup",
@@ -4236,7 +4236,7 @@
     ],
     [
       "Close-range ambush corvette",
-      "近程伏击轻护舰"
+      "近程伏击护卫艇"
     ],
     [
       "Close-range blaster battleship",
@@ -4360,7 +4360,7 @@
     ],
     [
       "Core X-Type MWD Travel Drive",
-      "科尔 X 型微曲跃迁航行引擎"
+      "科尔 X 型微曲巡航引擎"
     ],
     [
       "Core X-Type Military Plating",
@@ -4396,7 +4396,7 @@
     ],
     [
       "Corrosive Corvette",
-      "腐蚀轻护舰"
+      "腐蚀护卫艇"
     ],
     [
       "Corrosive Maw",
@@ -4440,7 +4440,7 @@
     ],
     [
       "Corvette hull",
-      "轻护舰船体"
+      "护卫艇船体"
     ],
     [
       "Couronne des Brisants",
@@ -10448,15 +10448,15 @@
     ],
     [
       "Dropped: Core X-Type MWD Travel Drive (EG_CoreXEngine:5:4).",
-      "掉落：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:5:4）。"
+      "掉落：科尔 X 型微曲巡航引擎（EG_CoreXEngine:5:4）。"
     ],
     [
       "Dropped: Core X-Type MWD Travel Drive (EG_CoreXEngine:6:4).",
-      "掉落：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:6:4）。"
+      "掉落：科尔 X 型微曲巡航引擎（EG_CoreXEngine:6:4）。"
     ],
     [
       "Dropped: Core X-Type MWD Travel Drive (EG_CoreXEngine:7:4).",
-      "掉落：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:7:4）。"
+      "掉落：科尔 X 型微曲巡航引擎（EG_CoreXEngine:7:4）。"
     ],
     [
       "Dropped: Core X-Type Military Plating (EG_CoreXArmor:5:4).",
@@ -10724,15 +10724,15 @@
     ],
     [
       "Dropped: Meridian Navy PD Laser (EG_MeridianNavyPD:3:3).",
-      "掉落：Meridian Navy 近防激光（EG_MeridianNavyPD:3:3）。"
+      "掉落：Meridian Navy 点防御激光（EG_MeridianNavyPD:3:3）。"
     ],
     [
       "Dropped: Meridian Navy PD Laser (EG_MeridianNavyPD:4:3).",
-      "掉落：Meridian Navy 近防激光（EG_MeridianNavyPD:4:3）。"
+      "掉落：Meridian Navy 点防御激光（EG_MeridianNavyPD:4:3）。"
     ],
     [
       "Dropped: Meridian Navy PD Laser (EG_MeridianNavyPD:5:3).",
-      "掉落：Meridian Navy 近防激光（EG_MeridianNavyPD:5:3）。"
+      "掉落：Meridian Navy 点防御激光（EG_MeridianNavyPD:5:3）。"
     ],
     [
       "Dropped: Meridian Navy Rapid Shield (EG_MeridianNavyRapidS:3:3).",
@@ -10747,6 +10747,18 @@
       "掉落：Meridian Navy 速充护盾（EG_MeridianNavyRapidS:5:3）。"
     ],
     [
+      "Dropped: Meridian Navy 点防御激光 (EG_MeridianNavyPD:3:3).",
+      "掉落：Meridian Navy 点防御激光（EG_MeridianNavyPD:3:3）。"
+    ],
+    [
+      "Dropped: Meridian Navy 点防御激光 (EG_MeridianNavyPD:4:3).",
+      "掉落：Meridian Navy 点防御激光（EG_MeridianNavyPD:4:3）。"
+    ],
+    [
+      "Dropped: Meridian Navy 点防御激光 (EG_MeridianNavyPD:5:3).",
+      "掉落：Meridian Navy 点防御激光（EG_MeridianNavyPD:5:3）。"
+    ],
+    [
       "Dropped: Meridian Navy 聚变核心 (EG_MeridianNavyGen:3:3).",
       "掉落：Meridian Navy 聚变核心（EG_MeridianNavyGen:3:3）。"
     ],
@@ -10757,18 +10769,6 @@
     [
       "Dropped: Meridian Navy 聚变核心 (EG_MeridianNavyGen:5:3).",
       "掉落：Meridian Navy 聚变核心（EG_MeridianNavyGen:5:3）。"
-    ],
-    [
-      "Dropped: Meridian Navy 近防激光 (EG_MeridianNavyPD:3:3).",
-      "掉落：Meridian Navy 近防激光（EG_MeridianNavyPD:3:3）。"
-    ],
-    [
-      "Dropped: Meridian Navy 近防激光 (EG_MeridianNavyPD:4:3).",
-      "掉落：Meridian Navy 近防激光（EG_MeridianNavyPD:4:3）。"
-    ],
-    [
-      "Dropped: Meridian Navy 近防激光 (EG_MeridianNavyPD:5:3).",
-      "掉落：Meridian Navy 近防激光（EG_MeridianNavyPD:5:3）。"
     ],
     [
       "Dropped: Meridian Navy 速充护盾 (EG_MeridianNavyRapidS:3:3).",
@@ -11455,16 +11455,16 @@
       "掉落：科尔 X 型加特林炮塔（EG_CoreXGatlingT:7:4）。"
     ],
     [
-      "Dropped: 科尔 X 型微曲跃迁航行引擎 (EG_CoreXEngine:5:4).",
-      "掉落：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:5:4）。"
+      "Dropped: 科尔 X 型微曲巡航引擎 (EG_CoreXEngine:5:4).",
+      "掉落：科尔 X 型微曲巡航引擎（EG_CoreXEngine:5:4）。"
     ],
     [
-      "Dropped: 科尔 X 型微曲跃迁航行引擎 (EG_CoreXEngine:6:4).",
-      "掉落：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:6:4）。"
+      "Dropped: 科尔 X 型微曲巡航引擎 (EG_CoreXEngine:6:4).",
+      "掉落：科尔 X 型微曲巡航引擎（EG_CoreXEngine:6:4）。"
     ],
     [
-      "Dropped: 科尔 X 型微曲跃迁航行引擎 (EG_CoreXEngine:7:4).",
-      "掉落：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:7:4）。"
+      "Dropped: 科尔 X 型微曲巡航引擎 (EG_CoreXEngine:7:4).",
+      "掉落：科尔 X 型微曲巡航引擎（EG_CoreXEngine:7:4）。"
     ],
     [
       "Dropped: 科尔 X 型法拉第装甲 (EG_CoreXFaraday:5:4).",
@@ -11552,7 +11552,7 @@
     ],
     [
       "EMP Picket Corvette",
-      "EMP 警戒轻护舰"
+      "EMP 警戒护卫艇"
     ],
     [
       "EMP Pulse Turret",
@@ -11604,7 +11604,7 @@
     ],
     [
       "Ein industrieller Großminer für reguläre Handels- und Bergbauflotten. Leistungsstark, aber deutlich unter der Vanguard.",
-      "供常规贸易和采矿船队使用的大型工业采矿舰。性能强劲，但与 Vanguard 级仍有明显差距。"
+      "供常规贸易和采矿船队使用的大型工业采矿舰。性能强劲，但与 Vanguard 仍有明显差距。"
     ],
     [
       "Ein industrieller Schwerlastfrachter von Starforge Industries, entwickelt für den Transport gewaltiger Frachtmengen über interstellare Handelsrouten. Seine modulare Bauweise ermöglicht eine außergewöhnlich hohe Ladekapazität.",
@@ -11636,7 +11636,7 @@
     ],
     [
       "Eine Korvette für die Sicherung von Konvois und Stationen, mit Hauptbatterie und eigener Punktverteidigung.",
-      "配备主炮组和独立点防御系统的轻型护卫舰，负责保护船队和空间站。"
+      "配备主炮组和独立点防御系统的护卫艇，负责保护船队和空间站。"
     ],
     [
       "Eine befestigte Militärstation mit schweren Batterien, Raketenstellung und Jägerhangars. Für die spätere Sicherung eigener Territorien ausgelegt.",
@@ -11744,23 +11744,23 @@
     ],
     [
       "Epic Arc (1/5) · The Broken Signal",
-      "史诗任务线 (1/5) · 断续的信号"
+      "史诗任务线（1/5） · 断续的信号"
     ],
     [
       "Epic Arc (2/5) · Smuggler's Ledger",
-      "史诗任务线 (2/5) · 走私者的账本"
+      "史诗任务线（2/5） · 走私者的账本"
     ],
     [
       "Epic Arc (3/5) · Raider Supply Line",
-      "史诗任务线 (3/5) · 掠袭者补给线"
+      "史诗任务线（3/5） · 掠袭者补给线"
     ],
     [
       "Epic Arc (4/5) · Worlds Collide",
-      "史诗任务线 (4/5) · 世界碰撞"
+      "史诗任务线（4/5） · 世界碰撞"
     ],
     [
       "Epic Arc (5/5) · The Unwritten Vault",
-      "史诗任务线 (5/5) · 未书之库"
+      "史诗任务线（5/5） · 未书之库"
     ],
     [
       "Epic Arc complete! Legendary module, Faction Blueprint and 600,000 Cr awarded.",
@@ -11780,7 +11780,7 @@
     ],
     [
       "Eskortkorvette",
-      "护航轻型护卫舰"
+      "护航护卫艇"
     ],
     [
       "Estamel's Modified Aegis Shield",
@@ -12064,11 +12064,11 @@
     ],
     [
       "Fixed Orion anti-shield ion cannon for fighters and corvettes.",
-      "Orion 固定式反护盾离子炮，供战斗机和轻护舰使用。"
+      "Orion 固定式反护盾离子炮，供战斗机和护卫艇使用。"
     ],
     [
       "Fixed Varda high-velocity kinetic rail-carbine for heavy fighters and corvettes.",
-      "Varda 固定式高速动能短管轨道炮，供重型战斗机和轻护舰使用。"
+      "Varda 固定式高速动能短管轨道炮，供重型战斗机和护卫艇使用。"
     ],
     [
       "Fixed fitting",
@@ -12084,7 +12084,7 @@
     ],
     [
       "Flak Corvette",
-      "防空轻护舰"
+      "防空护卫艇"
     ],
     [
       "Flak escort",
@@ -12388,7 +12388,7 @@
     ],
     [
       "Hammerfall Crucible",
-      "Hammerfall 坩埚型"
+      "Hammerfall Crucible"
     ],
     [
       "Hammerfall Seismic",
@@ -12536,7 +12536,7 @@
     ],
     [
       "Heavy unguided Rift Brood bio-mortar hurling colossal, slow violet-cyan bio-bolts with +50% capital-hull damage and a light 4% shield siphon.",
-      "裂隙虫群重型无制导生物迫击炮，发射缓慢的巨型青紫色生物弹，对主力舰伤害提高 50%，护盾虹吸率 4%。"
+      "Rift Brood 重型无制导生物迫击炮，发射缓慢的巨型青紫色生物弹，对主力舰伤害提高 50%，护盾虹吸率 4%。"
     ],
     [
       "Heavy, very slow Caldera thermal demolition torpedo, more effective against armor and big hulls such as stations and Titans.",
@@ -14816,7 +14816,7 @@
     ],
     [
       "Kilnward Pyre",
-      "Kilnward 烈焰型"
+      "Kilnward Pyre"
     ],
     [
       "Kompakter und preiswerter Einstieg in den Abbau fester Rohstoffe. Für einzelne Piloten und kurze Bergbautouren.",
@@ -15096,7 +15096,7 @@
     ],
     [
       "Mantis Swarm Corvette",
-      "Mantis Swarm Corvette（轻护舰）"
+      "Mantis Swarm Corvette（护卫艇）"
     ],
     [
       "Map the outer border — deploying a satellite awards +50 bonus Loyalty Points!",
@@ -15204,7 +15204,7 @@
     ],
     [
       "Meridian Navy PD Laser",
-      "Meridian Navy 近防激光"
+      "Meridian Navy 点防御激光"
     ],
     [
       "Meridian Navy Rapid Shield",
@@ -67980,7 +67980,7 @@
     ],
     [
       "Missile Saturation Corvette",
-      "导弹饱和攻击轻护舰"
+      "导弹饱和攻击护卫艇"
     ],
     [
       "Missile battleship",
@@ -67992,7 +67992,7 @@
     ],
     [
       "Missile saturation corvette",
-      "导弹饱和攻击轻护舰"
+      "导弹饱和攻击护卫艇"
     ],
     [
       "Mistral Vampire",
@@ -77416,19 +77416,19 @@
     ],
     [
       "Organic Rift Brood battery draining target energy on impact to sustain brood warships in prolonged engagements.",
-      "裂隙虫群的有机炮组，命中时汲取目标能量，维持虫群战舰的持久战能力。"
+      "Rift Brood 的有机炮组，命中时汲取目标能量，维持虫群战舰的持久战能力。"
     ],
     [
       "Organic Rift Brood battery softly draining target energy (3% siphon) to sustain brood warships in prolonged battles.",
-      "裂隙虫群的有机炮组，汲取目标能量（虹吸率 3%），支持虫群战舰持久作战。"
+      "Rift Brood 的有机炮组，汲取目标能量（虹吸率 3%），支持虫群战舰持久作战。"
     ],
     [
       "Organic Rift Brood hive launcher releasing slow twin-launch micro-spores with light 2% siphon and modest warhead damage to pressure point defenses.",
-      "裂隙虫群有机蜂巢发射器，双发射出缓慢的微型孢子，虹吸率 2%，单发威力一般，可压制点防御。"
+      "Rift Brood 有机蜂巢发射器，双发射出缓慢的微型孢子，虹吸率 2%，单发威力一般，可压制点防御。"
     ],
     [
       "Organic Rift Brood turret spitting fast globs of corrosive bio-plasma that eat into corvette and frigate armor.",
-      "裂隙虫群有机炮塔，高速喷射腐蚀性生物等离子团，侵蚀轻护舰和护卫舰的装甲。"
+      "Rift Brood 有机炮塔，高速喷射腐蚀性生物等离子团，侵蚀护卫艇和护卫舰的装甲。"
     ],
     [
       "Organic Rift anti-fighter turret bursting corrosive spore clouds.",
@@ -85500,7 +85500,7 @@
     ],
     [
       "Phase Corvette",
-      "相位轻护舰"
+      "相位护卫艇"
     ],
     [
       "Phase Cruiser",
@@ -87412,7 +87412,7 @@
     ],
     [
       "Prism Corvette",
-      "棱镜轻护舰"
+      "棱镜护卫艇"
     ],
     [
       "Prism Destroyer",
@@ -87508,7 +87508,7 @@
     ],
     [
       "Raider Corvette",
-      "掠袭轻护舰"
+      "掠袭护卫艇"
     ],
     [
       "Raider Fighter",
@@ -87916,15 +87916,15 @@
     ],
     [
       "Received: Core X-Type MWD Travel Drive (EG_CoreXEngine:5:4).",
-      "获得：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:5:4）。"
+      "获得：科尔 X 型微曲巡航引擎（EG_CoreXEngine:5:4）。"
     ],
     [
       "Received: Core X-Type MWD Travel Drive (EG_CoreXEngine:6:4).",
-      "获得：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:6:4）。"
+      "获得：科尔 X 型微曲巡航引擎（EG_CoreXEngine:6:4）。"
     ],
     [
       "Received: Core X-Type MWD Travel Drive (EG_CoreXEngine:7:4).",
-      "获得：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:7:4）。"
+      "获得：科尔 X 型微曲巡航引擎（EG_CoreXEngine:7:4）。"
     ],
     [
       "Received: Core X-Type Military Plating (EG_CoreXArmor:5:4).",
@@ -88192,15 +88192,15 @@
     ],
     [
       "Received: Meridian Navy PD Laser (EG_MeridianNavyPD:3:3).",
-      "获得：Meridian Navy 近防激光（EG_MeridianNavyPD:3:3）。"
+      "获得：Meridian Navy 点防御激光（EG_MeridianNavyPD:3:3）。"
     ],
     [
       "Received: Meridian Navy PD Laser (EG_MeridianNavyPD:4:3).",
-      "获得：Meridian Navy 近防激光（EG_MeridianNavyPD:4:3）。"
+      "获得：Meridian Navy 点防御激光（EG_MeridianNavyPD:4:3）。"
     ],
     [
       "Received: Meridian Navy PD Laser (EG_MeridianNavyPD:5:3).",
-      "获得：Meridian Navy 近防激光（EG_MeridianNavyPD:5:3）。"
+      "获得：Meridian Navy 点防御激光（EG_MeridianNavyPD:5:3）。"
     ],
     [
       "Received: Meridian Navy Rapid Shield (EG_MeridianNavyRapidS:3:3).",
@@ -88215,6 +88215,18 @@
       "获得：Meridian Navy 速充护盾（EG_MeridianNavyRapidS:5:3）。"
     ],
     [
+      "Received: Meridian Navy 点防御激光 (EG_MeridianNavyPD:3:3).",
+      "获得：Meridian Navy 点防御激光（EG_MeridianNavyPD:3:3）。"
+    ],
+    [
+      "Received: Meridian Navy 点防御激光 (EG_MeridianNavyPD:4:3).",
+      "获得：Meridian Navy 点防御激光（EG_MeridianNavyPD:4:3）。"
+    ],
+    [
+      "Received: Meridian Navy 点防御激光 (EG_MeridianNavyPD:5:3).",
+      "获得：Meridian Navy 点防御激光（EG_MeridianNavyPD:5:3）。"
+    ],
+    [
       "Received: Meridian Navy 聚变核心 (EG_MeridianNavyGen:3:3).",
       "获得：Meridian Navy 聚变核心（EG_MeridianNavyGen:3:3）。"
     ],
@@ -88225,18 +88237,6 @@
     [
       "Received: Meridian Navy 聚变核心 (EG_MeridianNavyGen:5:3).",
       "获得：Meridian Navy 聚变核心（EG_MeridianNavyGen:5:3）。"
-    ],
-    [
-      "Received: Meridian Navy 近防激光 (EG_MeridianNavyPD:3:3).",
-      "获得：Meridian Navy 近防激光（EG_MeridianNavyPD:3:3）。"
-    ],
-    [
-      "Received: Meridian Navy 近防激光 (EG_MeridianNavyPD:4:3).",
-      "获得：Meridian Navy 近防激光（EG_MeridianNavyPD:4:3）。"
-    ],
-    [
-      "Received: Meridian Navy 近防激光 (EG_MeridianNavyPD:5:3).",
-      "获得：Meridian Navy 近防激光（EG_MeridianNavyPD:5:3）。"
     ],
     [
       "Received: Meridian Navy 速充护盾 (EG_MeridianNavyRapidS:3:3).",
@@ -88923,16 +88923,16 @@
       "获得：科尔 X 型加特林炮塔（EG_CoreXGatlingT:7:4）。"
     ],
     [
-      "Received: 科尔 X 型微曲跃迁航行引擎 (EG_CoreXEngine:5:4).",
-      "获得：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:5:4）。"
+      "Received: 科尔 X 型微曲巡航引擎 (EG_CoreXEngine:5:4).",
+      "获得：科尔 X 型微曲巡航引擎（EG_CoreXEngine:5:4）。"
     ],
     [
-      "Received: 科尔 X 型微曲跃迁航行引擎 (EG_CoreXEngine:6:4).",
-      "获得：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:6:4）。"
+      "Received: 科尔 X 型微曲巡航引擎 (EG_CoreXEngine:6:4).",
+      "获得：科尔 X 型微曲巡航引擎（EG_CoreXEngine:6:4）。"
     ],
     [
-      "Received: 科尔 X 型微曲跃迁航行引擎 (EG_CoreXEngine:7:4).",
-      "获得：科尔 X 型微曲跃迁航行引擎（EG_CoreXEngine:7:4）。"
+      "Received: 科尔 X 型微曲巡航引擎 (EG_CoreXEngine:7:4).",
+      "获得：科尔 X 型微曲巡航引擎（EG_CoreXEngine:7:4）。"
     ],
     [
       "Received: 科尔 X 型法拉第装甲 (EG_CoreXFaraday:5:4).",
@@ -89132,7 +89132,7 @@
     ],
     [
       "Rhakhar Pyre-Kharvex",
-      "Rhakhar Kharvex 烈焰型"
+      "Rhakhar Pyre-Kharvex"
     ],
     [
       "Rhakhar Siege Rail",
@@ -89208,7 +89208,7 @@
     ],
     [
       "Rift Brood cannon turret lobbing large, slow straight-flying bio-spore bolts that hit hard on capital hulls at modest raw DPS.",
-      "裂隙虫群炮塔，抛射直飞的大型低速生物孢子弹，基础秒伤一般，对主力舰威力强大。"
+      "Rift Brood 炮塔，抛射直飞的大型低速生物孢子弹，基础秒伤一般，对主力舰威力强大。"
     ],
     [
       "Rift Broodnest Spore Turret",
@@ -89260,7 +89260,7 @@
     ],
     [
       "Rift Spore-Leviathan",
-      "裂隙 Leviathan 孢子型"
+      "Rift Spore-Leviathan"
     ],
     [
       "Rift Spore-Stalker",
@@ -89576,7 +89576,7 @@
     ],
     [
       "Slagguard Flak Corvette",
-      "Slagguard Flak Corvette（轻护舰）"
+      "Slagguard Flak Corvette（护卫艇）"
     ],
     [
       "Slaghammer Furnace",
@@ -89600,7 +89600,7 @@
     ],
     [
       "Sniper Corvette",
-      "狙击轻护舰"
+      "狙击护卫艇"
     ],
     [
       "Solar Diffraction Projector",
@@ -89888,7 +89888,7 @@
     ],
     [
       "Standard Rift Brood bio-missile: slower top speed but tenacious long-burning pursuit with a subtle 3% shield siphon on impact.",
-      "裂隙虫群标准生物导弹，极速较低，但能长时间推进追击，命中时护盾虹吸率 3%。"
+      "Rift Brood 标准生物导弹，极速较低，但能长时间推进追击，命中时护盾虹吸率 3%。"
     ],
     [
       "Standard Varda Dominion warhead: slightly slower with a longer lock time, packing reinforced armor-cracking punch against heavy hulls.",
@@ -91720,31 +91720,31 @@
     ],
     [
       "Starforge 1400mm Howitzer Artillery",
-      "Starforge 1400毫米榴弹炮"
+      "Starforge 1400 毫米榴弹炮"
     ],
     [
       "Starforge 200mm Autocannon",
-      "Starforge 200毫米自动炮"
+      "Starforge 200 毫米自动炮"
     ],
     [
       "Starforge 200mm Autocannon Turret",
-      "Starforge 200毫米自动炮塔"
+      "Starforge 200 毫米自动炮塔"
     ],
     [
       "Starforge 250mm Railgun",
-      "Starforge 250毫米磁轨炮"
+      "Starforge 250 毫米磁轨炮"
     ],
     [
       "Starforge 425mm Autocannon",
-      "Starforge 425毫米自动炮"
+      "Starforge 425 毫米自动炮"
     ],
     [
       "Starforge 425mm Railgun",
-      "Starforge 425毫米磁轨炮"
+      "Starforge 425 毫米磁轨炮"
     ],
     [
       "Starforge 720mm Howitzer Artillery",
-      "Starforge 720毫米榴弹炮"
+      "Starforge 720 毫米榴弹炮"
     ],
     [
       "Starforge Aegis Point Defense",
@@ -92368,7 +92368,7 @@
     ],
     [
       "Tidewarden Sanctuary",
-      "Tidewarden 庇护型"
+      "Tidewarden Sanctuary"
     ],
     [
       "Titan",
@@ -92640,7 +92640,7 @@
     ],
     [
       "Valkyrie Fleet Defender",
-      "Valkyrie 舰队防卫型"
+      "Valkyrie Fleet Defender"
     ],
     [
       "Valkyrie Horizon",
@@ -92660,11 +92660,11 @@
     ],
     [
       "Vampiric Rift Brood energy organ that channels 16% of damage dealt back into the host's barrier at lower raw DPS.",
-      "裂隙虫群的吸能器官，将所造成伤害的 16% 转化为宿主护盾，基础秒伤较低。"
+      "Rift Brood 的吸能器官，将所造成伤害的 16% 转化为宿主护盾，基础秒伤较低。"
     ],
     [
       "Vampiric Rift Brood energy organ that channels a light 3% of damage dealt back into the host's barrier.",
-      "裂隙虫群的吸能器官，将所造成伤害的 3% 转化为宿主护盾。"
+      "Rift Brood 的吸能器官，将所造成伤害的 3% 转化为宿主护盾。"
     ],
     [
       "Vanguard (Caldera)",
@@ -92708,7 +92708,7 @@
     ],
     [
       "Varda Imperial Missile",
-      "Varda 帝国导弹"
+      "Varda Imperial 导弹"
     ],
     [
       "Varda Imperial Reactive Armor",
@@ -92716,7 +92716,7 @@
     ],
     [
       "Varda Imperial Spinal Driver",
-      "Varda 帝国轴向加速炮"
+      "Varda Imperial 轴向加速炮"
     ],
     [
       "Varda point-defence laser: heavier individual hits, with a slower cadence and slightly shorter reach.",

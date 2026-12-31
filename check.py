@@ -24,12 +24,28 @@ def main():
             en,zh = line.split(maxsplit=1)
             rules.append((en,zh,re.compile(r'\b'+re.escape(en)+r's?\b',re.I)))
     seen, errors, review = {}, [], []
+    proper_names = [n for n in read(root/'proper-names.json') if ' ' in n or len(n) >= 5]
+    proper_res = [(n, re.compile(r'(?<![A-Za-z])'+re.escape(n)+r'(?![A-Za-z])')) for n in proper_names]
     for folder in ('GU_Chinese_UI','workshop/release/GU_Chinese'):
         for key,value in read(root/folder/'Localization/zh-Hans.json')['pairs']:
             if key in seen or not value.strip():
                 errors.append(('重复键或空译文',key))
             if tokens(key)!=tokens(value):
                 errors.append(('占位符',key[:65],tokens(key),tokens(value)))
+            for plural in re.findall(r'\|plural\([^)]*\)', value):
+                if '，' in plural:
+                    errors.append(('复数分隔符',key[:65],plural))
+            if value.startswith('News：'):
+                errors.append(('未译前缀',key[:65],value[:40]))
+            stripped_plural = re.sub(r'\|plural\([^)]*\)', '', value)
+            if re.search(r'\([^)]*[\u4e00-\u9fff][^)]*\)', stripped_plural):
+                errors.append(('半角括号包裹中文',key[:65],value[:65]))
+            if key.strip()!=value.strip():
+                for pn,ppat in proper_res:
+                    if ppat.search(key) and pn not in value:
+                        if pn.endswith(' Navy') and pn[:-5] in value:
+                            continue
+                        errors.append(('正文专名未保留',pn,key[:55],value[:55]))
             seen[key]=value
             text=prose(key)
             for en,zh,pat in rules:
@@ -39,7 +55,7 @@ def main():
                     review.append((folder,en,zh,key,value))
     merged=dict(read(data/'Localization/zh-Hans.json')['pairs'])|seen
     for key,value in merged.items():
-        for word,zh in [('corvette','轻护舰'),('frigate','护卫舰')]:
+        for word,zh in [('corvette','护卫艇'),('frigate','护卫舰')]:
             if re.search(r'\b'+word+r's?\b',key,re.I) and zh not in value:
                 errors.append(('舰级',key[:50],value[:50]))
     from library import audit
@@ -94,7 +110,7 @@ def main():
                     model,faction=livery.groups()
                     expected=f'{ship_names.get(model,model)}（{faction}）'
                 elif name.endswith(' Corvette'):
-                    expected=name+'（轻护舰）'
+                    expected=name+'（护卫艇）'
             if name and name not in ('DLS Mining Drone','Unknown Titan Behemoth') and merged.get(name)!=expected:
                 errors.append(('工坊舰名未保留',name))
             mod_count+=1

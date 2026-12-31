@@ -164,23 +164,23 @@
     ],
     [
       "Brood Corvette",
-      "虫群轻护舰"
+      "虫群护卫艇"
     ],
     [
       "Code name LURKER. A long black blade of scales with red eyes along its spine and two drive bells astern - the Brood's hunting corvette.",
-      "代号“LURKER”。一把长长的黑色鳞片之刃，舰脊上排列着红色眼点，船尾两个喷口——虫群的猎杀轻护舰。"
+      "代号“LURKER”。一把长长的黑色鳞片之刃，舰脊上排列着红色眼点，船尾两个喷口——虫群的猎杀护卫艇。"
     ],
     [
       "Brood Light Corvette",
-      "虫群轻护舰（轻型）"
+      "虫群轻型护卫艇"
     ],
     [
       "Brood Armoured Corvette",
-      "虫群装甲轻护舰"
+      "虫群装甲护卫艇"
     ],
     [
       "Brood Scythe Corvette",
-      "虫群镰刃轻护舰"
+      "虫群镰刃护卫艇"
     ],
     [
       "Brood Frigate",
@@ -628,7 +628,7 @@
     ],
     [
       "{0} {0}|plural(one=SHIP,other=SHIPS)",
-      "{0} {0}|plural(one=艘飞船，other=艘飞船)"
+      "{0} {0}|plural(one=艘飞船,other=艘飞船)"
     ],
     [
       "The Rift Brood are here from the start: rifts, swarms and nests.",
@@ -884,7 +884,7 @@
     ],
     [
       "A long mill hall under glazed sawtooth roofs where alloy is rolled and pressed into hull panels, served by portal gantries.",
-      "一座玻璃锯齿屋顶下的长形轧制大厅，合金在此被轧制并压成船体板材，由龙门作业。"
+      "一座玻璃锯齿屋顶下的长形轧制大厅，合金在此被轧制并压成船体板材，由龙门吊作业。"
     ],
     [
       "Hull Panel Complex",
@@ -952,27 +952,27 @@
     ],
     [
       "Attack now (its {0} {0}|plural(one=order waits,other=orders wait))",
-      "立即攻击（其 {0} {0}|plural(one=条命令等待，other=条命令等待)）"
+      "立即攻击（其 {0} {0}|plural(one=条命令等待,other=条命令等待)）"
     ],
     [
       "Attack now (cancels {0} {0}|plural(one=order,other=orders))",
-      "立即攻击（取消 {0} {0}|plural(one=条命令，other=条命令)）"
+      "立即攻击（取消 {0} {0}|plural(one=条命令,other=条命令)）"
     ],
     [
       "its fleet: {0} {0}|plural(one=ship,other=ships) - pick the role",
-      "其舰队：{0} {0}|plural(one=艘飞船，other=艘飞船) - 选择角色"
+      "其舰队：{0} {0}|plural(one=艘飞船,other=艘飞船) - 选择角色"
     ],
     [
       "its {0} {0}|plural(one=ship holds its place,other=ships hold their places)",
-      "其 {0} {0}|plural(one=艘飞船原地待命，other=艘飞船原地待命)"
+      "其 {0} {0}|plural(one=艘飞船原地待命,other=艘飞船原地待命)"
     ],
     [
       "its {0} {0}|plural(one=order waits,other=orders wait)",
-      "其 {0} {0}|plural(one=条命令等待，other=条命令等待)"
+      "其 {0} {0}|plural(one=条命令等待,other=条命令等待)"
     ],
     [
       "Fleet: {0} {0}|plural(one=ship,other=ships)",
-      "舰队：{0} {0}|plural(one=艘飞船，other=艘飞船)"
+      "舰队：{0} {0}|plural(one=艘飞船,other=艘飞船)"
     ],
     [
       "Gate jumps",
@@ -1096,15 +1096,15 @@
     ],
     [
       "A long ivory blade with sand-gold bands: a narrow foredeck ending in a three-pronged bow, wings swept back around a raised command deck, three drive bells between the tail fins. The Helion Concord's corvette outruns and out-turns every other power's, and the railgun in its bow reaches further than a patrol boat's guns - but its plating and shield are thin, and it carries no cannon turret, only point-defence lasers: it must point its bow at what it fights. Only the Helion Concord's yards build it.",
-      "一柄细长的象牙色利刃，配沙金色条带：狭窄的前甲板收成三叉船首，机翼后掠环绕着升高的指挥甲板，尾翼之间是三个引擎喷口。Helion Concord 的轻护舰无论速度还是转向都胜过其他强权，船首的磁轨炮射程超过巡逻艇的火炮——但装甲和护盾很薄，也没有加农炮塔，只有点防御激光：必须把船首对准对手作战。只有 Helion Concord 的船坞才造它。"
+      "一柄细长的象牙色利刃，配沙金色条带：狭窄的前甲板收成三叉船首，机翼后掠环绕着升高的指挥甲板，尾翼之间是三个引擎喷口。Helion Concord 的护卫艇无论速度还是转向都胜过其他强权，船首的磁轨炮射程超过巡逻艇的火炮——但装甲和护盾很薄，也没有加农炮塔，只有点防御激光：必须把船首对准对手作战。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "The heavy sister of the Brightspear: a broad ivory wedge under a stepped command tower, five drive bells across its stern and three barrels in its bow. The Helion Concord builds it for the fights its lighter corvettes must run from - a twin railgun forward, a cannon turret under the bow and the thickest plating its yards put on a corvette. It is the slowest Helion corvette and still quicker than a Cardinal. Only the Helion Concord's yards build it.",
-      "Brightspear 的重型姊妹舰：宽阔的象牙色楔形，上有阶梯式指挥塔，船尾排着五个引擎喷口，船首有三根炮管。Helion Concord 造它，是为了应对较轻的轻护舰只能逃避的战斗——前方双联磁轨炮，船首下方一座加农炮塔，还有船坞能给轻护舰装上的最厚装甲。它是最慢的 Helion 轻护舰，但仍快于 Cardinal。只有 Helion Concord 的船坞才造它。"
+      "Brightspear 的重型姊妹舰：宽阔的象牙色楔形，上有阶梯式指挥塔，船尾排着五个引擎喷口，船首有三根炮管。Helion Concord 造它，是为了应对较轻的护卫艇只能逃避的战斗——前方双联磁轨炮，船首下方一座加农炮塔，还有船坞能给护卫艇装上的最厚装甲。它是最慢的 Helion 护卫艇，但仍快于 Cardinal。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "A needle of ivory between two swept sand-gold wing pods: the lightest hull the Helion Concord calls a corvette, and the fastest corvette in known space. A machinery trench runs the length of its spine to two drive bells, and a railgun lies under its bow. It scouts, runs messages and harries - nothing its size can catch it, and almost anything its size can break it: thin plating, a light shield, four point-defence lasers. Only the Helion Concord's yards build it.",
-      "一枚夹在两个后掠沙金色机翼舱之间的象牙色长针：Helion Concord 称之为轻护舰的最轻船体，也是已知空间最快的轻护舰。机械沟槽沿舰脊通向两个引擎喷口，船首下方有一门磁轨炮。它负责侦察、送信和袭扰——同级别的无人追得上它，同级别的几乎都能击毁它：装甲薄，护盾轻，四门点防御激光。只有 Helion Concord 的船坞才造它。"
+      "一枚夹在两个后掠沙金色机翼舱之间的象牙色长针：Helion Concord 称之为护卫艇的最轻船体，也是已知空间最快的护卫艇。机械沟槽沿舰脊通向两个引擎喷口，船首下方有一门磁轨炮。它负责侦察、送信和袭扰——同级别的无人追得上它，同级别的几乎都能击毁它：装甲薄，护盾轻，四门点防御激光。只有 Helion Concord 的船坞才造它。"
     ],
     [
       "A long ivory lens with a single railgun tube in its bow and a stepped command tower two thirds of the way aft: the Helion Concord's fast destroyer keeps pace with frigates and turns like one. It strikes with the railgun and one heavy turret, then leaves before a battle line can answer - its plating is the thinnest of any destroyer and its shield a set lighter than the Amarath's. Only the Helion Concord's yards build it.",
@@ -1156,11 +1156,11 @@
     ],
     [
       "The Varda Dominion's gun corvette: a broad graphite arrowhead with bordeaux plates on its shoulders, twin barrels under the bow and four round drives in armoured nacelles. Slower than the patrol cutters of the other powers and harder to break, it carries the punch of a much bigger ship - twin railguns, a keel cannon and six point-defence lasers. Only the Varda Admiralty's yards build it.",
-      "Varda Dominion 的炮击轻护舰：宽阔的石墨色箭头，肩部有波尔多红板块，船首下方是双炮管，装甲引擎舱里有四台圆形引擎。它比其他强权的巡逻艇慢，却更难击破，火力堪比更大的飞船——双联磁轨炮、一门龙骨加农炮和六门点防御激光。只有 Varda Admiralty 的船坞才造它。"
+      "Varda Dominion 的炮击护卫艇：宽阔的石墨色箭头，肩部有波尔多红板块，船首下方是双炮管，装甲引擎舱里有四台圆形引擎。它比其他强权的巡逻艇慢，却更难击破，火力堪比更大的飞船——双联磁轨炮、一门龙骨加农炮和六门点防御激光。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's escort corvette: a graphite arrowhead on two armoured engine nacelles with blood-red plates along its shoulders and a pair of thin barrels under the bow. A little quicker than the Sable and lighter armoured, it screens the Varda line against fighters and missiles with eight point-defence lasers, and its twin railguns still hit like a frigate's. Only the Varda Admiralty's yards build it.",
-      "Varda Dominion 的护航轻护舰：石墨色箭头，架在两个装甲引擎舱上，肩部有血红色板块，船首下方是一对细炮管。它比 Sable 略快，装甲更轻，以八门点防御激光为 Varda 战列线抵御战斗机和导弹，双联磁轨炮的威力仍不亚于护卫舰。只有 Varda Admiralty 的船坞才造它。"
+      "Varda Dominion 的护航护卫艇：石墨色箭头，架在两个装甲引擎舱上，肩部有血红色板块，船首下方是一对细炮管。它比 Sable 略快，装甲更轻，以八门点防御激光为 Varda 战列线抵御战斗机和导弹，双联磁轨炮的威力仍不亚于护卫舰。只有 Varda Admiralty 的船坞才造它。"
     ],
     [
       "The Varda Dominion's artillery destroyer: a long graphite blade with blood-red plates down its spine, a stepped command tower amidships and nine round drives in armoured housings at its stern. Slower than the destroyers of the other powers and heavier armoured, it carries a twin spinal railgun in its bow and three heavy cannon turrets - a ship built to end a battle line's argument. Only the Varda Admiralty's yards build it.",
@@ -1200,31 +1200,31 @@
     ],
     [
       "News: a GREAT RIFT is forming in %s - Brood capital ships and a nest will come through in about %.0f minutes.",
-      "News：大裂隙正在 %s 形成——虫群主力舰和巢穴将在约 %.0f 分钟后通过。"
+      "新闻：大裂隙正在 %s 形成——虫群主力舰和巢穴将在约 %.0f 分钟后通过。"
     ],
     [
       "News: a stray Brood rift is flickering in %s - a few fighters will slip through.",
-      "News：一道游离的虫群裂隙在 %s 闪烁——几架战斗机将溜过来。"
+      "新闻：一道游离的虫群裂隙在 %s 闪烁——几架战斗机将溜过来。"
     ],
     [
       "News: the Rift Brood hold %s now (it was %s's) - their nest administers it.",
-      "News：Rift Brood 现已占据 %s（原属 %s）——其巢穴负责管辖。"
+      "新闻：Rift Brood 现已占据 %s（原属 %s）——其巢穴负责管辖。"
     ],
     [
       "News: the Rift Brood claim %s - their nest administers it.",
-      "News：Rift Brood 宣称占领 %s——其巢穴负责管辖。"
+      "新闻：Rift Brood 宣称占领 %s——其巢穴负责管辖。"
     ],
     [
       "News: the Rift Nest in %s is destroyed - no more Brood will hatch there.",
-      "News：%s 的裂隙巢穴已被摧毁——那里不会再孵化虫群。"
+      "新闻：%s 的裂隙巢穴已被摧毁——那里不会再孵化虫群。"
     ],
     [
       "News: the Rift Nest in %s has grown complete - the Brood are breeding there.",
-      "News：%s 的裂隙巢穴已长成——虫群正在那里繁殖。"
+      "新闻：%s 的裂隙巢穴已长成——虫群正在那里繁殖。"
     ],
     [
       "News: a Brood strike of %d sets out from the Rift Nest in %s against %s%s.",
-      "News：一支 %d 的虫群突击队从 %s 的裂隙巢穴出发，攻击 %s%s。"
+      "新闻：一支 %d 的虫群突击队从 %s 的裂隙巢穴出发，攻击 %s%s。"
     ],
     [
       "The first Brood rift is forming in %s%s - level %s, it opens in %s. More will follow.",
@@ -1320,23 +1320,23 @@
     ],
     [
       "Subscribed to {0} of {1} Workshop {1}|plural(one=item,other=items). Steam downloads them; they load after a restart (Mods page: Restart now). Then load the save again.",
-      "已订阅 {0} 个（共 {1} 个创意工坊{1}|plural(one=项目，other=项目)）。Steam 会下载它们；重启后载入（“模组”页：立即重启）。然后再次载入存档。"
+      "已订阅 {0} 个（共 {1} 个创意工坊{1}|plural(one=项目,other=项目)）。Steam 会下载它们；重启后载入（“模组”页：立即重启）。然后再次载入存档。"
     ],
     [
       "{0} {0}|plural(one=ERROR,other=ERRORS)  ·  {1} {1}|plural(one=WARNING,other=WARNINGS)",
-      "{0} {0}|plural(one=个错误，other=个错误)  ·  {1} {1}|plural(one=个警告，other=个警告)"
+      "{0} {0}|plural(one=个错误,other=个错误)  ·  {1} {1}|plural(one=个警告,other=个警告)"
     ],
     [
       "{0} {0}|plural(one=ERROR,other=ERRORS)",
-      "{0} {0}|plural(one=个错误，other=个错误)"
+      "{0} {0}|plural(one=个错误,other=个错误)"
     ],
     [
       "{0} {0}|plural(one=WARNING,other=WARNINGS)",
-      "{0} {0}|plural(one=个警告，other=个警告)"
+      "{0} {0}|plural(one=个警告,other=个警告)"
     ],
     [
       "Checked every mod: {0} {0}|plural(one=error,other=errors).",
-      "已检查所有模组：{0} {0}|plural(one=个错误，other=个错误)。"
+      "已检查所有模组：{0} {0}|plural(one=个错误,other=个错误)。"
     ],
     [
       "Sold at the shipyards of",
@@ -1352,7 +1352,7 @@
     ],
     [
       "Rare - 1 in 5 as often; only its owners build it, no yard sells it",
-      "稀有 - 五分之一的频率;只有拥有者建造，没有船坞出售"
+      "稀有——出现频率为五分之一；仅限所属势力建造，船厂不对外出售"
     ],
     [
       "Automatic - sold unless the ship is rare",
@@ -1404,7 +1404,7 @@
     ],
     [
       "{0} {0}|plural(one=ship,other=ships)  ·  {1}  ·  {2}",
-      "{0} {0}|plural(one=艘飞船，other=艘飞船)  ·  {1}  ·  {2}"
+      "{0} {0}|plural(one=艘飞船,other=艘飞船)  ·  {1}  ·  {2}"
     ],
     [
       "They do not trade with you: your standing is too low",
@@ -1412,7 +1412,7 @@
     ],
     [
       "{0} {0}|plural(one=person,other=people) · {1} · at {2}",
-      "{0} {0}|plural(one=人，other=人) · {1} · 在 {2}"
+      "{0} {0}|plural(one=人,other=人) · {1} · 在 {2}"
     ],
     [
       "NEW FACTION",
@@ -1464,11 +1464,11 @@
     ],
     [
       "What its command says on the radio when it turns on the player (text, no voice). Empty: the game's own lines for its five powers, a common one for a mod's.",
-      "其司令部与玩家为敌时在无线电中所说的话(文字，无语音)。留空：游戏五大国使用游戏自带台词，模组的大国使用通用台词。"
+      "司令部与玩家为敌时在无线电中所说的话（仅文字，无语音）。留空时，五大国使用游戏自带台词，模组势力使用通用台词。"
     ],
     [
       "A new great power grows its realm in new games like the game's five (more powers: each realm a little smaller). Ship lists left empty fly the Orion Free Worlds' ships; its companies name it as their home.",
-      "新大国会像游戏的五大国一样在新游戏中扩展疆域(大国越多，每个疆域略小)。飞船列表留空时，使用 Orion Free Worlds 的飞船;其公司将其作为总部。"
+      "新大势力会在新游戏中像五大国一样扩张疆域（势力越多，各势力疆域略小）。舰船列表留空时，沿用 Orion Free Worlds 的舰船；其下属企业会将其标为总部。"
     ],
     [
       "re-dress the %s",
@@ -1492,7 +1492,7 @@
     ],
     [
       "In place of GALAXY UNWRITTEN while the scenario runs (empty: its name)",
-      "剧本运行时代替 GALAXY UNWRITTEN 显示(留空：用它的名称)"
+      "剧本运行时代替 GALAXY UNWRITTEN 显示（留空则显示剧本名称）"
     ],
     [
       "Credits (the ending's screen)",
@@ -1576,7 +1576,7 @@
     ],
     [
       "Fields at most {0} {0}|plural(one=jump,other=jumps) from the station's sector",
-      "距空间站所在星区最多 {0} {0}|plural(one=次跃迁，other=次跃迁)的矿区"
+      "距空间站所在星区最多 {0} {0}|plural(one=次跃迁,other=次跃迁)的矿区"
     ],
     [
       "Click a sector: banned (red, crossed) for every ship that uses this list - it neither goes there nor passes through; click again: allowed.  Green frame: this station's sector, never banned.  Thin red frame: an enemy's sector - the Enemy tile bans those.  Wheel: closer, drag: move.  The lists are saved with the game.",
@@ -1608,7 +1608,7 @@
     ],
     [
       "%s was shot down in %s: its load is lost (%d in all).",
-      "%1$s在%2$s被击落：载荷已损失(共%3$d)。"
+      "%1$s 在 %2$s 被击落：载荷已损失（共 %3$d）。"
     ],
     [
       "%s was shot down: its load is lost",
@@ -1696,11 +1696,11 @@
     ],
     [
       "{0} {0}|plural(one=thing,other=things)",
-      "{0}{0}|plural(one=件，other=件)"
+      "{0}{0}|plural(one=件,other=件)"
     ],
     [
       "{0} free crew {0}|plural(one=berth,other=berths) aboard",
-      "船上有{0}{0}|plural(one=个，other=个)空闲船员床位"
+      "船上有{0}{0}|plural(one=个,other=个)空闲船员床位"
     ],
     [
       "BROOD",
@@ -1852,7 +1852,7 @@
     ],
     [
       "Afterburner (twice: travel drive)",
-      "加力燃烧(按两次：巡航引擎)"
+      "加力燃烧（连按两次：巡航引擎）"
     ],
     [
       "hat down",
@@ -1880,7 +1880,7 @@
     ],
     [
       "Flight: left stick steers, right stick strafes, RT fires the guns, LT the missile, the bumpers roll, D-pad up / down set the throttle and left / right pick targets, A afterburner (twice: travel drive), B flares, X the target's orders, Y cruise, L3 drift, R3 dock, View the map, Menu the game menu.\nClassic: the triggers are the throttle, the stick clicks fire (R3 guns, L3 missile), B drift, D-pad down flares, up the nearest target, right the next one.",
-      "飞行：左摇杆转向，右摇杆平移，RT 开火，LT 发射导弹，肩键翻滚，方向键上 / 下调节油门、左 / 右选择目标，A 加力燃烧(按两次：巡航引擎),B 诱饵弹，X 目标指令，Y 巡航，L3 漂移，R3 停靠，View 地图，Menu 游戏菜单。\n经典：扳机键控制油门，按下摇杆开火(R3 机炮，L3 导弹),B 漂移，方向键下诱饵弹、上最近目标、右下一个目标。"
+      "飞行：左摇杆转向，右摇杆平移，RT 开火，LT 发射导弹，肩键翻滚，方向键上 / 下调节油门、左 / 右选择目标，A 加力燃烧（连按两次：巡航引擎），B 诱饵弹，X 目标指令，Y 巡航，L3 漂移，R3 停靠，View 地图，Menu 游戏菜单。\n经典：扳机键控制油门，按下摇杆开火（R3 机炮，L3 导弹），B 漂移，方向键下诱饵弹、上最近目标、右下一个目标。"
     ],
     [
       "How much of the stick's middle does nothing - raise it if the ship drifts while you do not touch the stick.",
@@ -1892,7 +1892,7 @@
     ],
     [
       "A flight stick and throttle (any stick Windows lists under game controllers, up to four at once): give its axes to the controls below and bind its buttons. The hat strafes unless you bind it. Beta: tell us which stick you use and what is missing.",
-      "飞行摇杆和油门杆(Windows 游戏控制器中列出的任何摇杆，最多同时四个):将其轴分配给下方的操控项并绑定按钮。帽子开关未绑定时用于平移。测试版：欢迎告诉我们你用的摇杆以及还缺少什么。"
+      "飞行摇杆与油门杆（支持 Windows 游戏控制器中列出的任意摇杆，最多同时四个）：在下方分配摇杆轴并绑定按钮。帽子开关未绑定时默认用于平移。测试版：欢迎反馈你使用的型号及缺少的功能。"
     ],
     [
       "No stick found - plug it in, then click here to look again",
@@ -1908,11 +1908,11 @@
     ],
     [
       "The first stick's Y pitches the nose, its X turns it, its twist (R) rolls; the first Z axis found - the throttle lever, on the stick or on a throttle of its own - is the throttle.",
-      "第一个摇杆的 Y 轴控制机头俯仰，X 轴控制转向，扭转(R)控制翻滚;找到的第一个 Z 轴（摇杆上或独立油门杆上的油门拉杆）用作油门。"
+      "第一个摇杆的 Y 轴控制机头俯仰，X 轴控制转向，扭转（R）控制翻滚；检测到的第一个 Z 轴（摇杆自带或独立油门杆上的拉杆）用作油门。"
     ],
     [
       "The lever sets the throttle where it stands, once it is moved - the keys and the wheel still work in between.",
-      "拉杆一经移动，油门就停在它所在的位置;期间按键和滚轮依然有效。"
+      "拉杆一经移动，油门便会设为拉杆所在位置；期间按键和滚轮依然有效。"
     ],
     [
       "The stick axis for this control. The number on the right is where it stands now: move the stick to see which one it is.",
@@ -1928,7 +1928,7 @@
     ],
     [
       "Click (or press Enter), then press the stick's button or push its hat. Delete clears the binding, Esc cancels. A button already used moves to this action.",
-      "点击(或按 Enter),然后按下摇杆按钮或拨动帽子开关。Delete 清除绑定，Esc 取消。已被占用的按钮会转移到此动作。"
+      "点击（或按 Enter），然后按下摇杆按钮或拨动帽子开关。Delete 清除绑定，Esc 取消。已被占用的按钮会改绑到此动作。"
     ],
     [
       "Stick button: {0}",
@@ -1944,7 +1944,7 @@
     ],
     [
       "{0} goes for good: its world, its backups and the companies of the {1} other {1}|plural(one=pilot,other=pilots) who flew in it. Click again to delete it.",
-      "{0}将被永久删除：包括其世界、备份，以及曾在其中飞行的另外{1}名{1}|plural(one=飞行员，other=飞行员)的公司。再次点击即可删除。"
+      "{0}将被永久删除：包括其世界、备份，以及曾在其中飞行的另外{1}名{1}|plural(one=飞行员,other=飞行员)的公司。再次点击即可删除。"
     ],
     [
       "{0} Station make: fits station mounts only, reaches a quarter further.",
@@ -2228,11 +2228,11 @@
     ],
     [
       "A .blend file needs Blender (blender.org, free) on this computer - none was found. Pick its blender.exe, or export the model from Blender as glTF 2.0 (.glb).",
-      ".blend 文件需要 Blender ( blender.org , 免费)在这台计算机上 - 没有找到。选择它的 blender.exe , 或将模型从 Blender 导出为 glTF 2.0 ( .glb )。"
+      ".blend 文件需要本机安装 Blender（blender.org，免费），但未检测到。请选择其 blender.exe，或在 Blender 中将模型导出为 glTF 2.0（.glb）。"
     ],
     [
       "A .blend works too: Blender (your own) writes it out as a .glb - the nose toward you in its Front view, Z up.",
-      ".blend 也可以：Blender ( 你自己的)将它写成.glb - 鼻子向你在它的前景，Z上升。"
+      "也支持 .blend：由你本机的 Blender 导出为 .glb——在前视图中机头朝向你，Z 轴向上。"
     ],
     [
       "Blender is turning %s into a .glb - the new ship opens when it is done",
@@ -2240,15 +2240,15 @@
     ],
     [
       "A Blender file (.blend) can be imported too: Blender (your own, it runs in the background) writes it out as a .glb with its modifiers applied - the mod keeps the .glb, the .blend stays where it is. Importing the same .blend again updates its .glb.",
-      "Blender文件(.blend ) 也可以导入 : Blender (你自己的，它在后台运行)将其写为.glb , 并应用修饰符 - 保留所有权利 .glb,  .blend 是的，是的。再次导入相同的 .blend 将更新其 .glb。"
+      "也可导入 Blender 文件（.blend）：由你本机的 Blender 在后台运行并应用修改器后导出为 .glb；模组只保留 .glb，原 .blend 留在原处。再次导入同一个 .blend 会更新对应的 .glb。"
     ],
     [
       "Blender is turning %s into a .glb in Models (in the background: seconds, minutes for a big model)",
-      "Blender 将%s 转换为模型中的 .glb ( 在背景中：大型模型的秒数、分数)"
+      "Blender 正在后台将 %s 转换为 Models 目录中的 .glb（小型模型需数秒，大型模型需数分钟）"
     ],
     [
       "%s added - give it a name, a colour and ships, then Save (Ctrl+S)",
-      "%s 增加 - 给它一个名字，颜色和船只，然后保存 ( Ctrl+S)"
+      "已添加 %s——请设置名称、颜色和舰船，然后保存（Ctrl+S）"
     ],
     [
       "Left click: pick a hex.  Right click a neighbour: add a gate to the picked sector. Existing gates stay in place.  White square: capital, red: pirate haven, orange ring: rim; faint hexes: the generator's preview.",
@@ -2284,7 +2284,7 @@
     ],
     [
       "Sandbox: speak to your AI companion (hold); tap: type to it",
-      "沙盒：与 AI 伴侣交谈（按住） ; 点击：向其键入"
+      "沙盒：按住与 AI 伙伴语音对话；轻按改为文字输入"
     ],
     [
       "Sandbox: speak to your AI companion, second key",
@@ -2460,7 +2460,7 @@
     ],
     [
       "The AI plans: {0} - it waits for your OK (Faction > CEO)",
-      "人工智能计划: {0} - 它等待你的OK (势力 > CEO)"
+      "AI 计划：{0}——等待你批准（势力 > 首席执行官）"
     ],
     [
       "You lead this fleet yourself: entrust its ships one by one, or give the lead to another ship",
@@ -2472,7 +2472,7 @@
     ],
     [
       "That sounds like {0}: give it another name, so that each knows when you mean it",
-      "这听起来像{0} : 给它一个新的名字，这样每个人都知道你是什么意思"
+      "这听起来和 {0} 太像了：请换个名字，免得彼此分不清你在叫谁"
     ],
     [
       "You can have {0} AI companions at once",
@@ -2504,11 +2504,11 @@
     ],
     [
       "{0}: yours again",
-      "{0} : 再次感谢你"
+      "{0}：已重新归你所有"
     ],
     [
       "News: a %s raiding party was destroyed in %s (it took %d ships of %s with it).",
-      "新闻：%s 袭击队在 %s 被摧毁(它带走了 %d 船只的 %s )。"
+      "新闻：%s 袭击队在 %s 被摧毁（击毁了 %d 艘 %s 舰船）。"
     ],
     [
       "News: a %s raiding party is home from %s: %d ships of %s destroyed, %d lost.",
@@ -2520,15 +2520,15 @@
     ],
     [
       "News: %s sends a raiding party (%s) into %s to hunt the %s freighters and miners.",
-      "新闻：%s 派遣一支突袭队(%s ) 进入%s 捕捉 %s 货船和矿工。"
+      "新闻：%s 派遣一支袭击队（%s）进入 %s，猎杀 %s 的货船与采矿船。"
     ],
     [
       "News: %s sends a raiding party (%s) against %s in %s (%s).",
-      "新闻：%1$s 在%4$s ( %5$s ) 中派出一支突袭队(%2$s ) 对抗%3$s。"
+      "新闻：%1$s 向 %4$s（%5$s）派出一支袭击队（%2$s）进攻 %3$s。"
     ],
     [
       "News: %s sends %s to scout %s (%s).",
-      "新闻：%s 发送%s 到侦察员 %s ( %s )。"
+      "新闻：%s 派出 %s 前往侦察 %s（%s）。"
     ],
     [
       "Standing with %s %s, now %s (%s",
@@ -2536,7 +2536,7 @@
     ],
     [
       "Patrol %s: %d ships (%d leaders, %d escorts). %s",
-      "巡逻%s : %d艘船(%d领导者，%d护航 )。 %s"
+      "巡逻队 %s：%d 艘舰船（%d 艘领队，%d 艘护航）。%s"
     ],
     [
       "Waiting at gate",
@@ -3472,11 +3472,11 @@
     ],
     [
       "They would refuse: no common enemy, relations %+d (20 needed)",
-      "他们会拒绝：没有共同敌人，亲属%+d ( 需要20人)"
+      "对方会拒绝：没有共同敌人，当前关系 %+d（需要 20）"
     ],
     [
       "They would refuse: the war is too young (%d min, an hour needed)",
-      "他们会拒绝：战争还太年轻(%d分钟，需要一个小时)"
+      "对方会拒绝：开战时间太短（已进行 %d 分钟，需满 1 小时）"
     ],
     [
       "They would refuse: the war goes their way (they took %d sectors, we took %d) until it is %d h old",
@@ -3488,7 +3488,7 @@
     ],
     [
       "Not enough in your war chest: %.1f M needed, %.1f M left",
-      "战斗箱里没有足够的金币：%.1f 需要M, %.1f 剩下M"
+      "军费储备不足：需要 %.1f M，当前剩余 %.1f M"
     ],
     [
       "Warship ordered · %s",
@@ -3576,11 +3576,11 @@
     ],
     [
       "%s: nobody aboard needs the gear from %s any more, the money is back.",
-      "%s : 船上没有人需要从%s的装备再，钱是回来。"
+      "%s：船上已无人需要 %s 的装备，费用已退回。"
     ],
     [
       "%s: its magazines are full already, the money is back (%s).",
-      "%s : 其杂志已经满，钱是回来了 ( %s )。"
+      "%s：弹仓已满，费用已退回（%s）。"
     ],
     [
       "%s will be sold at %s for %s.",
@@ -3632,7 +3632,7 @@
     ],
     [
       "This yard has no {0}; {1} builds it",
-      "此船厂无法建造：{0}; 造船厂：{1}"
+      "此船厂无法建造 {0}；请前往 {1} 建造"
     ],
     [
       "No ship of your own: you serve in a great power's fleet. Take the helm of any of its warships your rank allows, earn pay and promotions.",
@@ -3752,7 +3752,7 @@
     ],
     [
       "No microphone: type it instead (Windows may keep it from the game: Settings, Privacy, Microphone)",
-      "没有麦克风：键入它而不是(Windows可能会保留它从游戏：设置，隐私，麦克风)"
+      "未检测到麦克风，请改为打字输入（可能是 Windows 阻止了游戏访问：设置 > 隐私 > 麦克风）"
     ],
     [
       "Speaking is switched off: the AI page of the menu switches it on, under Voice. Type it instead",
@@ -3856,7 +3856,7 @@
     ],
     [
       "Slide to send the best fighters, or open a ship to pick them by name",
-      "滑动来发送最好的战斗机，或打开一个船只，以选择他们的名字"
+      "拖动滑块派出最精锐的战斗机，或打开舰船按名称挑选"
     ],
     [
       "%s  ·  There at once",
@@ -3932,7 +3932,7 @@
     ],
     [
       "Lead ship: %s  ·  %s from the target (5 km at most)",
-      "领航船：%s  ·  距离目标%s ( 最多5 km)"
+      "领航舰：%s  ·  距目标 %s（最多 5 km）"
     ],
     [
       "What everybody is hired with: no bonus",
@@ -4188,7 +4188,7 @@
     ],
     [
       "Command seat of the %s fleet. Open the Command page (J) and take the helm of any of its warships your rank allows - or buy a ship of your own.",
-      "舰队指挥所%s. 打开指挥页面(J ) , 掌控你级别允许的任何战舰 - 或者买一艘自己的船。"
+      "%s 舰队的指挥席。打开“指挥”页（J），即可接管军衔允许驾驶的任意战舰——或购买一艘属于自己的飞船。"
     ],
     [
       "On EVA. Board your ship to transfer control.",
@@ -4256,7 +4256,7 @@
     ],
     [
       "Copies a short invitation. Paste it into an AI that can run commands on this computer, like Claude Code or Codex, and it joins by itself.",
-      "复制短暂的邀请。将它粘贴到能够在此计算机上运行命令的 AI 中，如 Claude Code 或 Codex , 它会自动加入。"
+      "复制一段简短的邀请文本。将其粘贴到能在本机运行命令的 AI（如 Claude Code 或 Codex）中，它便会自动接入。"
     ],
     [
       "Once only, for a chat of the Claude app: adds the game's tools to it. A new session on the app's Code tab does not need this: the invitation is enough there.",
@@ -4300,7 +4300,7 @@
     ],
     [
       "Say what you want in your own words. Begin with a name and only that one does it:",
-      "用你自己的话说出你想说的话。从一个名字开始，只有那个做到:"
+      "用你自己的话下达指令。在开头加上名字，就只有对方会执行："
     ],
     [
       "You type to them. Nothing is kept in the memory.",
@@ -4484,7 +4484,7 @@
     ],
     [
       "You carry out no order now. Take one of fleet command's:",
-      "你现在不执行任何命令。拿一个舰队指挥官的:"
+      "你当前没有执行中的命令。请从舰队司令部的命令中接取一项："
     ],
     [
       "Nothing waits for you now. Fleet command sends orders every ten minutes - at once when the enemy is seen.",
@@ -4500,7 +4500,7 @@
     ],
     [
       "The picked ships leave their fleets and make a new fleet of yours.",
-      "选择的船只离开他们的舰队，并使一个新的舰队你的。"
+      "所选舰船将脱离原舰队，组建为你的一支新舰队。"
     ],
     [
       "Faction shipyard",
@@ -5300,7 +5300,7 @@
     ],
     [
       "Two exhausts distinguish this assault corvette from the single-nozzle Cipher. Both ships use lightweight systems to keep production costs low.",
-      "这艘突击轻护舰有两个喷口，Cipher 则只有一个。两者都采用轻量化系统降低造价。"
+      "这艘突击护卫艇有两个喷口，Cipher 则只有一个。两者都采用轻量化系统降低造价。"
     ],
     [
       "Speed sets this frigate apart from the Axis escort. Both carry eight stern exhausts, but a Flux takes longer to build.",
@@ -5332,7 +5332,7 @@
     ],
     [
       "Six exhausts crowd the stern of this unusually light corvette. Like the smaller Axiom drones, it needs no pilot or crew.",
-      "这艘格外轻巧的轻护舰尾部挤着六个喷口。和较小的 Axiom 无人机一样，它无需驾驶员或船员。"
+      "这艘格外轻巧的护卫艇尾部挤着六个喷口。和较小的 Axiom 无人机一样，它无需驾驶员或船员。"
     ],
     [
       "Hangars flank the computing core of this autonomous mothership. The Overseer has considerably more cargo space than the Monad command ship.",
@@ -5436,7 +5436,7 @@
     ],
     [
       "The Ironhide carries enough armour to rival a corvette. Even with six engines, this heavy fighter needs room to turn.",
-      "Ironhide 的装甲厚度堪比轻护舰。即使有六台引擎，这架重型战斗机转弯时仍需要充足空间。"
+      "Ironhide 的装甲厚度堪比护卫艇。即使有六台引擎，这架重型战斗机转弯时仍需要充足空间。"
     ],
     [
       "Caldera built the Ironmantle to hold the line along its ore routes. A heavy armour belt slows this frigate down.",
@@ -5464,7 +5464,7 @@
     ],
     [
       "The Orebreaker's forked bow and thick side plates stand out on patrol. Few corvettes are tougher, and most are faster.",
-      "巡逻时，Orebreaker 分叉的舰首和厚重的舷侧装甲格外醒目。很少有轻护舰比它坚固，但多数都比它快。"
+      "巡逻时，Orebreaker 分叉的舰首和厚重的舷侧装甲格外醒目。很少有护卫艇比它坚固，但多数都比它快。"
     ],
     [
       "Striped hatches beneath the Orefort open onto vast ore holds. This armoured freighter moves whole shipments of rock from mines to smelters.",
@@ -5484,7 +5484,7 @@
     ],
     [
       "This broad escort corvette travels alongside Caldera's ore haulers. Its heavy wedge of armour suits the convoy's unhurried pace.",
-      "这艘宽体轻护舰伴随 Caldera 的矿石运输船航行。厚重的楔形装甲很适合船队不紧不慢的行进节奏。"
+      "这艘宽体护卫艇伴随 Caldera 的矿石运输船航行。厚重的楔形装甲很适合船队不紧不慢的行进节奏。"
     ],
     [
       "This broad heavy fighter carries even thicker plating than the Ironhide. Its shield and firepower are typical for the class.",
@@ -5520,7 +5520,7 @@
     ],
     [
       "Ochre containers line the hull of this compact clan corvette. Its salvage equipment lets the crew recover more than the cargo alone.",
-      "赭色货箱沿着这艘小型氏族轻护舰的舰体排列。凭借打捞设备，船员除了货物还能回收其他物资。"
+      "赭色货箱沿着这艘小型氏族护卫艇的舰体排列。凭借打捞设备，船员除了货物还能回收其他物资。"
     ],
     [
       "The Cerberus takes its name from its three armoured bows. Twin ring engines give this raider the speed for brief, hard strikes.",
@@ -5580,7 +5580,7 @@
     ],
     [
       "A three-pronged bow sets the Brightspear apart from its sister corvettes. It turns sharply even by Helion standards.",
-      "三叉舰首让 Brightspear 在同系列轻护舰中格外醒目。即使按 Helion 的标准衡量，它的转向也十分敏捷。"
+      "三叉舰首让 Brightspear 在同系列护卫艇中格外醒目。即使按 Helion 的标准衡量，它的转向也十分敏捷。"
     ],
     [
       "This heavy destroyer gave its name to a whole family of ships. None of its sisters can match its firepower.",
@@ -5588,7 +5588,7 @@
     ],
     [
       "When a report cannot wait, Helion sends its fastest corvette. This lightly built scout often doubles as a courier.",
-      "遇到十万火急的战报，Helion 就会派出最快的轻护舰。这艘轻型侦察舰也经常充当通信船。"
+      "遇到十万火急的战报，Helion 就会派出最快的护卫艇。这艘轻型侦察舰也经常充当通信船。"
     ],
     [
       "Helion merchants favour this nimble little freighter for everyday deliveries. Three slender probes extend beneath its bow.",
@@ -5656,7 +5656,7 @@
     ],
     [
       "Helion's heaviest corvette wears more armour than either of its sisters. Five engines still give it a lead over the Cardinal.",
-      "Helion 最重的轻护舰比另外两艘姊妹舰的装甲都厚。五台引擎仍能让它跑赢 Cardinal。"
+      "Helion 最重的护卫艇比另外两艘姊妹舰的装甲都厚。五台引擎仍能让它跑赢 Cardinal。"
     ],
     [
       "The Sunlark can turn inside an Aurelian. Its split nose and wingtip pods give this light fighter more firepower than its small capacitor can sustain.",
@@ -5676,7 +5676,7 @@
     ],
     [
       "Twin towers rise above the narrow deck of this escort frigate. Six engines and light plating let it keep up with fast convoys.",
-      "这艘护航型护卫舰狭窄的甲板上耸立着两座高塔。六台引擎和轻型装甲使它能跟上高速船队。"
+      "这艘护航护卫舰狭窄的甲板上耸立着两座高塔。六台引擎和轻型装甲使它能跟上高速船队。"
     ],
     [
       "Helion sends the Sunwatch on routes where escorts are scarce. Its hourglass hull gives up cargo space for the means to defend itself.",
@@ -5692,7 +5692,7 @@
     ],
     [
       "Red Meridian's smallest fighter has a compact wedge hull. Its tight turning circle gives it an edge in a close chase.",
-      "赤 Meridian 最小的战斗机拥有紧凑的楔形机身。极小的转弯半径使它在近距离追逐中占尽优势。"
+      "Red Meridian 最小的战斗机拥有紧凑的楔形机身。极小的转弯半径使它在近距离追逐中占尽优势。"
     ],
     [
       "This flat, olive fighter is nearly as wide as it is long. Thick armour gives it excellent endurance and a broad turning circle.",
@@ -5792,7 +5792,7 @@
     ],
     [
       "Meridian fitted its heaviest fighter with a corvette's shield generator. The Heartwood takes a long time to turn and even longer to wear down.",
-      "Meridian 给旗下最重的战斗机装上了轻护舰的护盾发生器。Heartwood 调头很慢，想要耗垮它则更费时间。"
+      "Meridian 给旗下最重的战斗机装上了护卫艇的护盾发生器。Heartwood 调头很慢，想要耗垮它则更费时间。"
     ],
     [
       "The Lark is an inexpensive patrol fighter with forgiving controls. Its thin plating makes the generous shield especially valuable.",
@@ -5824,7 +5824,7 @@
     ],
     [
       "Crews scan Meridian's trade routes from the Riverwatch's domed bridge. This fast corvette has a particularly strong shield for its size.",
-      "船员在 Riverwatch 的穹顶舰桥上监视 Meridian 的贸易航线。以这艘高速轻护舰的体型而言，它的护盾尤为强大。"
+      "船员在 Riverwatch 的穹顶舰桥上监视 Meridian 的贸易航线。以这艘高速护卫艇的体型而言，它的护盾尤为强大。"
     ],
     [
       "This compact miner matches the Aurora Miner's pace in the asteroid fields. A strong shield protects its green ore tanks.",
@@ -5840,7 +5840,7 @@
     ],
     [
       "Four compact drives give this patrol corvette the speed to catch raiders. Larger warships soon test the limits of its shield.",
-      "四台紧凑型引擎让这艘巡逻轻护舰能追上掠袭者。遇到大型战舰时，它的护盾很快就会逼近极限。"
+      "四台紧凑型引擎让这艘巡逻护卫艇能追上掠袭者。遇到大型战舰时，它的护盾很快就会逼近极限。"
     ],
     [
       "The Tidewarden sets a leisurely pace at the head of a convoy. Few destroyers can match the strength of its shield.",
@@ -5936,7 +5936,7 @@
     ],
     [
       "Red Meridian designed the Raptor for sorties against larger ships. It outpaces the Warden at the cost of lighter armour.",
-      "赤 Meridian 专门设计 Raptor 来突袭大型舰船。它的装甲比 Warden 薄，速度却更快。"
+      "Red Meridian 专门设计 Raptor 来突袭大型舰船。它的装甲比 Warden 薄，速度却更快。"
     ],
     [
       "Freelance pilots favour this twin-engine heavy fighter for long contracts. Its tough hull is easy to patch up between jobs.",
@@ -5952,7 +5952,7 @@
     ],
     [
       "The two enormous crescents of this assault corvette dwarf its narrow command section. It advances slowly behind heavy armour and a reinforced shield.",
-      "两道巨大的新月形结构让这艘突击轻护舰的指挥舱显得格外狭窄。它依靠重甲和强化护盾缓缓推进。"
+      "两道巨大的新月形结构让这艘突击护卫艇的指挥舱显得格外狭窄。它依靠重甲和强化护盾缓缓推进。"
     ],
     [
       "Between war halls the Spoilhauler carries raw materials. When a new station goes up, it delivers alloy and energy cells to the builders.",
@@ -5988,7 +5988,7 @@
     ],
     [
       "The two sides of this heavy corvette have never quite matched. A long central blade divides the broad crescent of forged armour.",
-      "这艘轻护舰的重型改型的两侧从来就不完全对称。一道长刃从中央劈开宽大的新月形锻造装甲。"
+      "这艘重型护卫艇的两侧从来就不完全对称。一道长刃从中央劈开宽大的新月形锻造装甲。"
     ],
     [
       "Even a small clan yard can build the Orecutter. It brings home ore, silicon and ice for the smelter and reactor.",
@@ -5996,7 +5996,7 @@
     ],
     [
       "Overlapping bronze blades surround a tall command tower on this corvette. Its two engines carry that weight at a stately pace.",
-      "这艘轻护舰高耸的指挥塔周围环绕着层叠的青铜刀刃。两台引擎载着这副重躯缓缓前行。"
+      "这艘护卫艇高耸的指挥塔周围环绕着层叠的青铜刀刃。两台引擎载着这副重躯缓缓前行。"
     ],
     [
       "The Bonepicker follows the fleet from battle to battle. It strips wrecks for scrap that the clan smelters turn into fresh alloy.",
@@ -6044,7 +6044,7 @@
     ],
     [
       "The paired horns of this corvette emerge from two layers of overlapping plates. Few ships its size can match that protection, or move so slowly.",
-      "这艘轻护舰的双角从两层交叠甲片间伸出。同级舰船中鲜有如此坚固的，也鲜有如此缓慢的。"
+      "这艘护卫艇的双角从两层交叠甲片间伸出。同级舰船中鲜有如此坚固的，也鲜有如此缓慢的。"
     ],
     [
       "Red light traces the inner curve of this crescent-shaped capital ship. Nearly a kilometre separates the tips of its horns.",
@@ -6072,7 +6072,7 @@
     ],
     [
       "Twin engines give this hunting corvette its distinctive stern. From above, a single line of red eyes runs down its long black back.",
-      "双引擎让这艘猎杀型轻护舰的舰尾格外醒目。俯瞰时，一列红眼沿着修长的黑色背脊排开。"
+      "双引擎让这艘猎杀型护卫艇的舰尾格外醒目。俯瞰时，一列红眼沿着修长的黑色背脊排开。"
     ],
     [
       "This assault destroyer looks deceptively narrow head-on. Behind the long spike of its bow the hull opens out into massive shoulders.",
@@ -6092,7 +6092,7 @@
     ],
     [
       "This corvette gets its crooked silhouette from a cluster of engines on one flank. A thinner shell gives it an edge in speed.",
-      "一侧成簇的引擎造就了这艘轻护舰歪斜的轮廓。较薄的外壳带来了速度优势。"
+      "一侧成簇的引擎造就了这艘护卫艇歪斜的轮廓。较薄的外壳带来了速度优势。"
     ],
     [
       "Four armoured pods spread like fingers from the spine of this heavy fighter. Its thick shell makes it tough but slow to turn.",
@@ -6108,7 +6108,7 @@
     ],
     [
       "An enormous crescent curves past the bow of this corvette. Even pilots who have seen the blade up close can only guess at its purpose.",
-      "巨大的新月形刀刃绕过这艘轻护舰的舰首。就连近距离见过它的飞行员也只能猜测其用途。"
+      "巨大的新月形刀刃绕过这艘护卫艇的舰首。就连近距离见过它的飞行员也只能猜测其用途。"
     ],
     [
       "This battleship watches from the rear of the fleet. A single tower above and a spike below break the line of its slender hull.",
@@ -6184,7 +6184,7 @@
     ],
     [
       "The Bloodwrit gives up some of the Sable's armour for speed. Varda assigns this escort corvette to protect larger ships from fighters.",
-      "Bloodwrit 牺牲了 Sable 的部分装甲来换取更高航速。Varda 派这艘轻护舰保护大型舰船免受战斗机攻击。"
+      "Bloodwrit 牺牲了 Sable 的部分装甲来换取更高航速。Varda 派这艘护卫艇保护大型舰船免受战斗机攻击。"
     ],
     [
       "The Admiralty entrusts its most precious consignments to this unarmed courier. Thick plating leaves less room for cargo than on an Aurora.",
@@ -6264,7 +6264,7 @@
     ],
     [
       "Each of the Sable's four engines has its own armoured housing. This stocky corvette brings unusual firepower to a patrol.",
-      "Sable 的四台引擎各有独立的装甲外壳。这艘敦实的轻护舰能为巡逻队提供超乎寻常的火力。"
+      "Sable 的四台引擎各有独立的装甲外壳。这艘敦实的护卫艇能为巡逻队提供超乎寻常的火力。"
     ],
     [
       "Two sets of crushing rollers sit inside the jaws of this mining ship. Its heavy armour suits the roughest asteroid belts.",
@@ -6308,7 +6308,7 @@
     ],
     [
       "Red stripes on black plating mark this heavyweight of the Red Meridian fleet. Pilots trade a quick turn for staying power.",
-      "黑色装甲上的红色条纹是赤 Meridian 舰队这款重型战机的标志。飞行员以转向速度换取持久作战能力。"
+      "黑色装甲上的红色条纹是Red Meridian 舰队这款重型战机的标志。飞行员以转向速度换取持久作战能力。"
     ],
     [
       "A bunk beneath the cargo rack makes long solo trips possible. Twin shield projectors help this versatile fighter bring small consignments home.",
@@ -6668,7 +6668,7 @@
     ],
     [
       "A ship became the player's by capture (a boarding, a derelict claimed).",
-      "船只通过捕获(登船，弃船)成为玩家的财产。"
+      "玩家通过捕获获得了船只（登船夺取或认领弃船）。"
     ],
     [
       "People signed on with the player: at a station, or a hero captain on the radio.",
@@ -6676,19 +6676,19 @@
     ],
     [
       "The player joined a great power's fleet (the Enlisted start, or signing on at its Outpost).",
-      "玩家加入了一个伟大的力量的舰队(招募开始，或签署在其前哨 )。"
+      "玩家加入了某个大势力的舰队（“从军”开局，或在其前哨站登记入伍）。"
     ],
     [
       "The company's payday (every six hours of game time): crews, ships and fees are paid.",
-      "公司的发薪日（每六小时游戏时间） : 船员，船只和费用支付。"
+      "公司发薪日（每六小时游戏时间触发一次）：支付船员薪酬、舰船维护和各项费用。"
     ],
     [
       "Onslaught: every ship of the wave is down and another wave follows.",
-      "Onslaught : 波浪中的每艘船都下沉了，另一波浪随之而来。"
+      "Onslaught：本波敌舰已全部击毁，下一波即将抵达。"
     ],
     [
       "Onslaught, a mission whose ending is its script's (coop_kinds \"end\": \"script\"): the base mission would have ended here - each reason once. The battle goes on until game.victory or game.defeat (or the team runs out of ships).",
-      "Onslaught , 任务的结束是它的脚本 ( coop_kinds \"end\" : \"script\" ) : 基础任务将在这里结束 - 每个原因一次。战斗一直持续到 game.victory 或 game.defeat ( 或队伍用完船只 )。"
+      "Onslaught，且任务结局由脚本控制（coop_kinds \"end\": \"script\"）时触发：基础任务原本会在此结束（每种原因仅触发一次）。战斗会持续到调用 game.victory / game.defeat，或队伍耗尽飞船。"
     ],
     [
       "Game time, seconds since the galaxy was made (saved with it).",
@@ -6740,7 +6740,7 @@
     ],
     [
       "The objective line of the step now (the HUD's mission line, the briefing).",
-      "目标线的步骤现在(HUD的任务线，简报 )。"
+      "当前步骤的目标文本（显示在 HUD 任务栏与简报中）。"
     ],
     [
       "One ship of a faction (not the player's side): near the player (`near = \"player\"`, the default), beside a station (`near` = its id) or in a sector (`sector`, at x, y, z km). It holds there unless `free = true` (then it goes about its faction's business). Counts against sf.Script.FleetPerMinute.",
@@ -6756,11 +6756,11 @@
     ],
     [
       "The game is lost: the same screen with DEFEAT. In an Onslaught battle (Scripts/coop/) game.victory and game.defeat end the map - only on a mod's own mission whose ending is its script's (coop_kinds \"end\": \"script\"); the text is the end screen's line; a map is not won in its first 60 seconds.",
-      "游戏输了：同一屏幕与DEFEAT. Onslaught 战斗(Scripts/coop/ ) game.victory 和 game.defeat 结束地图 - 只适用于修改者自己的任务，其结局与其脚本相同(coop_kinds \"end\" : \"script\" ) ;文本是结束屏幕的一行;地图在前60秒内不会赢得。"
+      "判定战败：显示 DEFEAT 结算界面。在 Onslaught 战斗（Scripts/coop/）中，game.victory 与 game.defeat 会结束地图——仅适用于结局由脚本控制的模组自定义任务（coop_kinds \"end\": \"script\"）；参数文本会显示在结算界面；地图开局前 60 秒内无法获胜。"
     ],
     [
       "Onslaught only: the objective's line on everybody's screen (no text: the mission's own again).",
-      "Onslaught 仅：每个人屏幕上的目标行(没有文本：任务的自己的 )。"
+      "仅限 Onslaught：设置所有玩家屏幕上的目标行文本（留空则恢复任务自带文本）。"
     ],
     [
       "Onslaught only: a banner line on everybody's screen. The same limit as game.message.",
@@ -6772,19 +6772,19 @@
     ],
     [
       "Onslaught only, a mod's own mission on a base without a clock of its own: a clock on everybody's HUD (10 - 3600 s; 0 takes it off). \"clock_over\" follows when it runs out - what that means is the script's to say.",
-      "Onslaught 只，一个模组的自己的任务在基地上没有自己的时钟：一个时钟在每个人的 HUD (10 - 3600 s ; 0 将其关闭 )。 \"clock_over\" 当它耗尽时会继续 - 这意味着剧本要说什么。"
+      "仅限 Onslaught，用于无自带计时器的模组自定义任务：在所有玩家 HUD 上显示倒计时（10–3600 秒；0 为关闭）。时间耗尽时触发 \"clock_over\"，具体后果由脚本决定。"
     ],
     [
       "Writes a line to the game's log and (the first 20 of a run) to the mod's report as a note.",
-      "将一行写入游戏日志，并将(运行的前20行)作为注释写入模组报告。"
+      "向游戏日志写入一行记录，并将本次运行的前 20 行作为备注写入模组报告。"
     ],
     [
       "Compiles a text chunk in the mod's environment (or env). Text only: binary chunks are refused.",
-      "编译一个文本块在mod的环境(或env )。仅文本：拒绝二进制块。"
+      "在模组环境（或指定 env）中编译一段 Lua 文本代码。仅支持文本，拒绝二进制字节码。"
     ],
     [
       "Select a wingman for more tactics",
-      "选择一个翼手，以获得更多战术"
+      "选择一名僚机查看可执行的战术"
     ],
     [
       "Hit and run  ·  pass, break, again",
@@ -6792,7 +6792,7 @@
     ],
     [
       "No free berth. You can decide later.",
-      "没有免费泊位。您可以稍后决定。"
+      "没有空余泊位。你可以稍后决定。"
     ],
     [
       "Execute the prisoner? This decision is final.",
@@ -6828,7 +6828,7 @@
     ],
     [
       "A training wing waits for you far from the front: a flight leader, two wingmen and the fighter you will fly. The training shows one thing at a time. You can end it whenever you like: ESC, then End tutorial.",
-      "训练翼远离前线等待你：飞行领导，两个翼手和战斗机，你将飞。培训一次展示一件事。你可以随时结束它 : ESC 然后选择结束教程。"
+      "一支训练中队在远离前线的空域等你：一名长机、两名僚机，以及你将驾驶的战斗机。训练会一步步演示各项操作。随时可按 ESC 并选择“结束教程”退出。"
     ],
     [
       "CLICK A SECTOR: ITS SHIPS AND WHAT GOES ON THERE",
@@ -6848,7 +6848,7 @@
     ],
     [
       "Click your training fighter, %s.",
-      "点击您的训练战斗机，%s。"
+      "点击你的训练战斗机：%s。"
     ],
     [
       "Double-click one: its map. The ships' list on the right keeps to the sector you pick.",
@@ -6864,7 +6864,7 @@
     ],
     [
       "For a long way press [%s]: the travel drive flies four times your top speed. A hit or a ram shuts it down for a while.",
-      "对于长途行驶，请按[%s] : 行驶驱动器飞行速度为您的最高速度的四倍。一个打击或公羊关闭它一段时间。"
+      "长距离航行请按 [%s]：巡航引擎的速度为最高常规速度的四倍。被击中或发生撞击时会暂时失效。"
     ],
     [
       "Gate added. Map switched to partial. Save with Ctrl+S.",
@@ -7040,7 +7040,7 @@
     ],
     [
       "Welcome aboard, miner. The station's flight officer will show you the basics, one step at a time: missions, docking, the mining laser, guns, the map and your captain. Your reward: a military armour plate. ESC, then End tutorial ends it any time.",
-      "欢迎来到这里，矿工。空间站的飞行员会一步一步地向你展示基础知识：任务、对接、采矿激光、枪支、地图和你的船长。你的奖励：军用装甲板。 ESC , 然后 End tutorial 随时结束。"
+      "欢迎登船，矿工。空间站飞行官会逐步向你介绍基础操作：任务、停靠、采矿激光器、火炮、星图和船长。完成奖励：军用装甲板。随时可按 ESC 并选择“结束教程”退出。"
     ],
     [
       "Welcome aboard, trader. The station's flight officer will show you the basics, one step at a time: missions, docking, trading, the map and your captain. Your reward: a military armour plate. ESC, then End tutorial ends it any time.",
@@ -7052,7 +7052,7 @@
     ],
     [
       "You are ready. Sell your load where it pays more - the Trade page shows prices. The galaxy is yours.",
-      "你已就绪。出售您的货物，在那里它的回报更高 - 交易页面显示价格。银河系是你的。"
+      "你已准备就绪。把货物卖到出价更高的地方——价格可在“贸易”页面查看。银河由你驰骋。"
     ],
     [
       "You are ready. Sell your ore at a station that buys it, and fly back for more. The galaxy is yours.",
@@ -7076,7 +7076,7 @@
     ],
     [
       "PLACE %s  -  CLICK WHERE IT GOES   (RIGHT CLICK / ESC: CANCEL)",
-      "放置 %s  -  点击它去哪里（右键单击） / ESC: 取消)"
+      "放置 %s — 点击放置位置（右键 / ESC：取消）"
     ],
     [
       "FLEET SERVICE",
@@ -7088,7 +7088,7 @@
     ],
     [
       "a console command - Enter runs it; Up / Down: the last ones; ALL COMMANDS lists them",
-      "一个控制台命令 - Enter 运行它; 上 / 向下：最后一个;ALL COMMANDS列出它们"
+      "控制台命令——按 Enter 执行；上 / 下键切换历史命令；输入 ALL COMMANDS 查看全部命令"
     ],
     [
       "game x%.2f    galaxy x%.0f",
@@ -7184,7 +7184,7 @@
     ],
     [
       "Your faction's emblem",
-      "您势力的徽章"
+      "你势力的徽章"
     ],
     [
       "This faction does not buy stations",
@@ -7932,7 +7932,7 @@
     ],
     [
       "1: corvettes and frigates need +10 standing, destroyers +20, battleships and capitals +30 (the class: rows of yard_offers); 0 (and GRound115Compat): every warship +10",
-      "1：轻护舰和护卫舰需要 +10 声望，驱逐舰需要 +20，战列舰和主力舰需要 +30（舰种见 yard_offers）。设为 0 或启用 GRound115Compat 时，所有战舰只需 +10 声望。"
+      "1：护卫艇和护卫舰需要 +10 声望，驱逐舰需要 +20，战列舰和主力舰需要 +30（舰种见 yard_offers）。设为 0 或启用 GRound115Compat 时，所有战舰只需 +10 声望。"
     ],
     [
       "Needs +{0} standing with {1}",
@@ -8104,7 +8104,7 @@
     ],
     [
       "Standing with %s %s, now %.0f (%s",
-      "在%s的声望%s，现为 %.0f（%s"
+      "在 %s 的声望变化 %s，当前为 %.0f（%s"
     ],
     [
       "Standing, last hour",
@@ -8588,7 +8588,7 @@
     ],
     [
       "The Meridian Union's escort frigate: a long pearl-white blade with clean sage-green fields along its spine and aft wings, oval bridge windows and two round drives with turquoise throats. A touch quicker than most frigates and shielded far beyond them, it screens convoys against fighters with eight point-defence lasers - its hull is light and its two cannons are few. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "Meridian Union 的护航型护卫舰：长长的珍珠白刀锋，舰脊和后翼有整洁的鼠尾草绿区块，椭圆形舰桥舷窗，两台圆形引擎带青绿色喷口。它比多数护卫舰略快，护盾强得多，以八门点防御激光为船队抵御战斗机——船体轻，两门加农炮也不多。只有 Meridian Union 的船坞以低廉成本成批建造。"
+      "Meridian Union 的护航护卫舰：长长的珍珠白刀锋，舰脊和后翼有整洁的鼠尾草绿区块，椭圆形舰桥舷窗，两台圆形引擎带青绿色喷口。它比多数护卫舰略快，护盾强得多，以八门点防御激光为船队抵御战斗机——船体轻，两门加农炮也不多。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Riverwatch",
@@ -8596,7 +8596,7 @@
     ],
     [
       "The Meridian Union's picket corvette: a pearl-white arrowhead with sage-green fields on its deck, a domed bridge ringed with oval windows and round drives with turquoise throats in its nacelles. As quick as any patrol cutter and shielded well beyond them, it watches the Union's lanes with six point-defence lasers and leaves the heavy fighting to others. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "Meridian Union 的哨戒轻护舰：珍珠白箭头，甲板上有鼠尾草绿区块，圆顶舰桥环绕着椭圆舷窗，引擎舱里是带青绿色喷口的圆形引擎。它的速度不亚于任何巡逻艇，护盾强得多，用六门点防御激光守望联盟的航道，把重型战斗留给别人。只有 Meridian Union 的船坞以低廉成本成批建造。"
+      "Meridian Union 的哨戒护卫艇：珍珠白箭头，甲板上有鼠尾草绿区块，圆顶舰桥环绕着椭圆舷窗，引擎舱里是带青绿色喷口的圆形引擎。它的速度不亚于任何巡逻艇，护盾强得多，用六门点防御激光守望联盟的航道，把重型战斗留给别人。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Sylvan",
@@ -8604,7 +8604,7 @@
     ],
     [
       "The Meridian Union's patrol corvette: a slender pearl-white dagger with a broad sage-green field across its shoulders, a low bridge block with oval windows and four small round drives in its stern gallery. A little quicker than other patrol cutters and shielded far beyond them, it carries a keel cannon and four point-defence lasers - enough to chase off a raider, not to fight a warship. Built cheaply in numbers by the Meridian Union's yards alone.",
-      "Meridian Union 的巡逻轻护舰：纤细的珍珠白匕首，肩部有一大片鼠尾草绿区块，低矮的舰桥带椭圆舷窗，尾廊里有四台小型圆形引擎。它比其他巡逻艇略快，护盾强得多，配一门龙骨加农炮和四门点防御激光——足以赶走袭击者，却不足以对抗战舰。只有 Meridian Union 的船坞以低廉成本成批建造。"
+      "Meridian Union 的巡逻护卫艇：纤细的珍珠白匕首，肩部有一大片鼠尾草绿区块，低矮的舰桥带椭圆舷窗，尾廊里有四台小型圆形引擎。它比其他巡逻艇略快，护盾强得多，配一门龙骨加农炮和四门点防御激光——足以赶走袭击者，却不足以对抗战舰。只有 Meridian Union 的船坞以低廉成本成批建造。"
     ],
     [
       "Lifelink",
@@ -8732,7 +8732,7 @@
     ],
     [
       "The Caldera Syndicate's armoured corvette: a forked dark-steel bow, thick stepped plates of burnt orange down its flanks, a bridge block on short legs and four round drives glowing amber in ribbed steel shrouds. Slower than other patrol cutters and no better armed, it carries armour and a hull that a corvette's guns barely scratch. Only the Caldera Syndicate's foundries build it.",
-      "Caldera Syndicate 的装甲轻护舰：分叉的深钢色船首，两舷是厚重的阶梯式焦橙色装甲板，舰桥立在短腿上，四台圆形引擎在带筋条的钢罩里发出琥珀色光芒。它比其他巡逻艇慢，火力也不更强，但装甲和船体连轻护舰的火炮也几乎打不动。只有 Caldera Syndicate 的铸造厂才造它。"
+      "Caldera Syndicate 的装甲护卫艇：分叉的深钢色船首，两舷是厚重的阶梯式焦橙色装甲板，舰桥立在短腿上，四台圆形引擎在带筋条的钢罩里发出琥珀色光芒。它比其他巡逻艇慢，火力也不更强，但装甲和船体连护卫艇的火炮也几乎打不动。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "The Caldera Syndicate's line frigate: a long, slab-sided dark-steel hull banded with thick plates of burnt orange, a stepped bridge tower aft and two round drives glowing amber deep in an armoured stern box. Slower than other frigates, it carries four cannons and an armour belt few frigates can pierce, and it holds the line where the Syndicate's ore convoys run. Only the Caldera Syndicate's foundries build it.",
@@ -8744,7 +8744,7 @@
     ],
     [
       "The Caldera Syndicate's escort corvette: a broad wedge of burnt-orange armour over dark steel, a stepped bridge block aft and four round drives glowing amber in two heavy octagonal stern blocks. Slower than other escorts and no better armed, it rides beside the Syndicate's ore haulers and takes the hits meant for them. Only the Caldera Syndicate's foundries build it.",
-      "Caldera Syndicate 的护航轻护舰：宽阔的焦橙色装甲楔形盖在深钢色之上，后部是阶梯式舰桥，两个厚重的八角形尾块里有四台发出琥珀色光芒的圆形引擎。它比其他护航舰慢，火力也不更强，紧随财团的运矿船，替它们挨下攻击。只有 Caldera Syndicate 的铸造厂才造它。"
+      "Caldera Syndicate 的护航护卫艇：宽阔的焦橙色装甲楔形盖在深钢色之上，后部是阶梯式舰桥，两个厚重的八角形尾块里有四台发出琥珀色光芒的圆形引擎。它比其他护航舰慢，火力也不更强，紧随财团的运矿船，替它们挨下攻击。只有 Caldera Syndicate 的铸造厂才造它。"
     ],
     [
       "Redoubt",
@@ -9212,7 +9212,7 @@
     ],
     [
       "Corvettes and frigates",
-      "轻护舰和护卫舰"
+      "护卫艇和护卫舰"
     ],
     [
       "Standing: {0}",
@@ -9256,7 +9256,7 @@
     ],
     [
       "A sage-grey strike fighter with red trim: two long mass-driver needles under its beak, an autocannon on each wingtip and a six-tube rocket pod under each wing. Red Meridian built it to kill big ships - it is quicker than the Warden but not as tough.",
-      "鼠尾草灰配红色饰边的攻击战斗机：喙部下方伸出两根长长的质量投射器炮管，两侧翼尖各有一门自动炮，每侧机翼下挂一个六联火箭吊舱。赤 Meridian 造它是为了击杀大型飞船——比 Warden 更快，但没那么结实。"
+      "鼠尾草灰配红色饰边的攻击战斗机：喙部下方伸出两根长长的质量投射器炮管，两侧翼尖各有一门自动炮，每侧机翼下挂一个六联火箭吊舱。Red Meridian 造它是为了击杀大型飞船——比 Warden 更快，但没那么结实。"
     ],
     [
       "Glacier Works' storm in steel blue: a wing-body nearly as wide as it is long under layered armour, a big glazed canopy that sees almost all round, two long rotary cannons beside the chin and an armoured pod with twin heavy plasma barrels on each wing corner. It turns like a barge and hits like a frigate.",
@@ -9324,11 +9324,11 @@
     ],
     [
       "Red Meridian asked how much armour a fighter can carry and still be called one. The answer is the Ironclad: a flat wedge as wide as it is long under weathered olive plates, a narrow cockpit block behind teal glass, three light rotary cannons in each wing-tip pod, two autocannons in long barrels under the cockpit and four engine cans the size of a shuttle. It turns like a freight barge; it is also very hard to stop.",
-      "赤 Meridian 曾问：一架战斗机能扛多少装甲还算战斗机？答案就是 Ironclad：长宽相当的扁平楔形机身覆着风化的橄榄色装甲板，狭窄的驾驶舱块藏在青色玻璃后，每个翼尖吊舱装有三门轻型转管炮，驾驶舱下方是两门长管自动炮，还有四个穿梭机大小的引擎筒。它转起来像货运驳船，但也极难被阻止。"
+      "Red Meridian 曾问：一架战斗机能扛多少装甲还算战斗机？答案就是 Ironclad：长宽相当的扁平楔形机身覆着风化的橄榄色装甲板，狭窄的驾驶舱块藏在青色玻璃后，每个翼尖吊舱装有三门轻型转管炮，驾驶舱下方是两门长管自动炮，还有四个穿梭机大小的引擎筒。它转起来像货运驳船，但也极难被阻止。"
     ],
     [
       "The smallest of the Red Meridian family: a compact wedge with cannons on the flanks and a plasma pair in the nose, built to turn inside anything it meets.",
-      "赤 Meridian 家族中最小的一员：紧凑的楔形机身，两侧装加农炮，机鼻装一对等离子炮，专为在缠斗中转得比任何对手都急而造。"
+      "Red Meridian 家族中最小的一员：紧凑的楔形机身，两侧装加农炮，机鼻装一对等离子炮，专为在缠斗中转得比任何对手都急而造。"
     ],
     [
       "Heavy plasma under the intake pods and a full missile rack: the Corsair goes straight for the target and trusts its armour on the way in.",
@@ -9336,7 +9336,7 @@
     ],
     [
       "Black armour with red stripes on the heaviest fighter frame Red Meridian builds: two long mass-driver tubes along the flanks with an autocannon beside each muzzle, and two more autocannons in the chin. Slow to turn, slower to die.",
-      "赤 Meridian 所造最重的战斗机骨架，黑色装甲饰以红色条纹：两侧各有一根长长的质量投射器炮管，每个炮口旁配一门自动炮，下颚还有两门自动炮。转向慢，更难击落。"
+      "Red Meridian 所造最重的战斗机骨架，黑色装甲饰以红色条纹：两侧各有一根长长的质量投射器炮管，每个炮口旁配一门自动炮，下颚还有两门自动炮。转向慢，更难击落。"
     ],
     [
       "%s MULE",
@@ -9564,11 +9564,11 @@
     ],
     [
       "News: the Axiom have raised a hive in %s - the sector is theirs.",
-      "News：Axiom 已在 %s 建起蜂巢——该星区归其所有。"
+      "新闻：Axiom 已在 %s 建起蜂巢——该星区归其所有。"
     ],
     [
       "News: the Rhakhar have raised a war hall in %s - the sector is theirs.",
-      "News：Rhakhar 已在 %s 建起战争大厅——该星区归其所有。"
+      "新闻：Rhakhar 已在 %s 建起战争大厅——该星区归其所有。"
     ],
     [
       "News: an Axiom Forge has been seen surveying %s - the machines are spreading.",
@@ -9576,47 +9576,47 @@
     ],
     [
       "News: a Rhakhar builder has been seen marking out a war hall in %s - the clans are spreading.",
-      "News：有人看到 Rhakhar 建造船正在 %s 划定战争大厅地基——氏族正在扩散。"
+      "新闻：有人看到 Rhakhar 建造船正在 %s 划定战争大厅地基——氏族正在扩散。"
     ],
     [
       "News: an Axiom seed has taken root in %s on the rim. The machines are back.",
-      "News：Axiom 的种子已在边缘的 %s 扎根。机械回来了。"
+      "新闻：Axiom 的种子已在边缘的 %s 扎根。机械回来了。"
     ],
     [
       "News: a faint Rhakhar gate flickers in %s - a lone scout will slip through.",
-      "News：微弱的 Rhakhar 星门在 %s 闪烁——一名孤身侦察兵将溜过来。"
+      "新闻：微弱的 Rhakhar 星门在 %s 闪烁——一名孤身侦察兵将溜过来。"
     ],
     [
       "News: the Rhakhar hold %s now (it was %s's) - their war camp administers it.",
-      "News：Rhakhar 现已占据 %s（原属 %s）——其战争营地负责管辖。"
+      "新闻：Rhakhar 现已占据 %s（原属 %s）——其战争营地负责管辖。"
     ],
     [
       "News: the Rhakhar claim %s - their war camp administers it.",
-      "News：Rhakhar 宣称占领 %s——其战争营地负责管辖。"
+      "新闻：Rhakhar 宣称占领 %s——其战争营地负责管辖。"
     ],
     [
       "News: a Rhakhar warparty has come through at %s - %d ships with %d capital ship%s; their war camp is going up.",
-      "News：一支 Rhakhar 战团已在 %s 通过——共 %d 艘飞船，其中 %d 艘主力舰%s；其战争营地正在建起。"
+      "新闻：一支 Rhakhar 战团已在 %s 通过——共 %d 艘飞船，其中 %d 艘主力舰%s；其战争营地正在建起。"
     ],
     [
       "News: the Rhakhar warparty at %s is crippled - its portal is gone and it can neither mine nor build.",
-      "News：%s 的 Rhakhar 战团已瘫痪——传送门消失，既不能采矿也不能建造。"
+      "新闻：%s 的 Rhakhar 战团已瘫痪——传送门消失，既不能采矿也不能建造。"
     ],
     [
       "News: the Rhakhar warparty at %s is broken - its war camp and its capital ships are gone.",
-      "News：%s 的 Rhakhar 战团已被击溃——战争营地和主力舰全部消失。"
+      "新闻：%s 的 Rhakhar 战团已被击溃——战争营地和主力舰全部消失。"
     ],
     [
       "News: the Rhakhar war hall in %s is under attack - its war bands turn back to defend it.",
-      "News：%s 的 Rhakhar 战争大厅遭到攻击——其战斗队伍掉头回防。"
+      "新闻：%s 的 Rhakhar 战争大厅遭到攻击——其战斗队伍掉头回防。"
     ],
     [
       "News: a Rhakhar scout has slipped through at %s.",
-      "News：一名 Rhakhar 侦察兵已在 %s 溜入。"
+      "新闻：一名 Rhakhar 侦察兵已在 %s 溜入。"
     ],
     [
       "News: the Rhakhar gate in %s has opened - a war band of %d is loose.",
-      "News：%s 的 Rhakhar 星门已开启——一支 %d 人的战斗队伍已放出。"
+      "新闻：%s 的 Rhakhar 星门已开启——一支 %d 人的战斗队伍已放出。"
     ],
     [
       "Warning, all ships: a Rhakhar war gate is forming. A warparty is coming through - capital ships and a war camp. The sector is on your map. Stay clear or stand and fight.",
@@ -9744,7 +9744,7 @@
     ],
     [
       "Only big ships and stations - transports, corvettes and up. Fighters are ignored.",
-      "只攻击大型飞船和空间站——运输船、轻护舰及以上。忽略战斗机。"
+      "只攻击大型飞船和空间站——运输船、护卫艇及以上。忽略战斗机。"
     ],
     [
       "A twin cannon for everything: frigates, gunships, the odd fighter that strays too close.",
@@ -9756,11 +9756,11 @@
     ],
     [
       "Round 72: the same for the bigger ships (transports, corvettes, capital ships).",
-      "第 72 轮：对大型舰船（运输船、轻护舰、主力舰）采用相同处理。"
+      "第 72 轮：对大型舰船（运输船、护卫艇、主力舰）采用相同处理。"
     ],
     [
       "Escort Frigate",
-      "护航型护卫舰"
+      "护航护卫舰"
     ],
     [
       "Patrol Frigate",
@@ -9772,31 +9772,31 @@
     ],
     [
       "Unknown Corvette",
-      "未知轻护舰"
+      "未知护卫艇"
     ],
     [
       "Unknown Light Corvette",
-      "未知轻护舰（轻型）"
+      "未知轻型护卫艇"
     ],
     [
       "Code name PROWLER. A lean, lopsided corvette: a needle hull with a drive cluster swept out to one side. Thinner skinned than its kin, and quicker.",
-      "代号“PROWLER”。瘦长、不对称的轻护舰：针状船体，引擎组偏向一侧伸出。外壳比同类更薄，速度也更快。"
+      "代号“PROWLER”。瘦长、不对称的护卫艇：针状船体，引擎组偏向一侧伸出。外壳比同类更薄，速度也更快。"
     ],
     [
       "Unknown Armoured Corvette",
-      "未知装甲轻护舰"
+      "未知装甲护卫艇"
     ],
     [
       "Code name CARAPACE. Two armoured prongs under a shell of doubled plates. It gives up speed for a hide a corvette's guns can barely mark.",
-      "代号“CARAPACE”。双层装甲板外壳下伸出两根装甲尖叉。它牺牲速度换来一身轻护舰火炮几乎打不出痕迹的硬壳。"
+      "代号“CARAPACE”。双层装甲板外壳下伸出两根装甲尖叉。它牺牲速度换来一身护卫艇火炮几乎打不出痕迹的硬壳。"
     ],
     [
       "Unknown Special Corvette",
-      "未知特种轻护舰"
+      "未知特种护卫艇"
     ],
     [
       "Code name SCYTHE. A corvette under one great crescent blade that sweeps from its flank past its bow. Nobody knows what the blade is for.",
-      "代号“SCYTHE”。一艘轻护舰，上方横着一把巨大的新月形刀刃，从侧舷一直扫过船首。没人知道这把刀刃是做什么用的。"
+      "代号“SCYTHE”。一艘护卫艇，上方横着一把巨大的新月形刀刃，从侧舷一直扫过船首。没人知道这把刀刃是做什么用的。"
     ],
     [
       "Unknown Frigate",
@@ -9828,15 +9828,15 @@
     ],
     [
       "Forge Corvette",
-      "熔炉轻护舰"
+      "熔炉护卫艇"
     ],
     [
       "Clan Assault Corvette",
-      "氏族突击轻护舰"
+      "氏族突击护卫艇"
     ],
     [
       "Clan Heavy Corvette",
-      "氏族轻护舰（重型）"
+      "氏族重型护卫艇"
     ],
     [
       "A long bronze assault frigate with a curved blade prow, nine recessed plasma projectors and six ember drives. Two medium and four small clan turrets watch above and below its heavily plated hull.",
@@ -9848,11 +9848,11 @@
     ],
     [
       "A broad hooked capture frigate with an armoured central spine, three ember drives and twelve recessed plasma projectors. Independent clan turrets protect its approach while the reinforced shield absorbs return fire.",
-      "宽大的钩状俘获护卫舰，装甲中央舰脊，三台余烬引擎，十二台内嵌式等离子投射器。独立的氏族炮塔掩护其接近，强化护盾吸收还击火力。"
+      "宽大的钩状夺舰护卫舰，装甲中央舰脊，三台余烬引擎，十二台内嵌式等离子投射器。独立的氏族炮塔掩护其接近，强化护盾吸收还击火力。"
     ],
     [
       "Capture Frigate",
-      "俘获护卫舰"
+      "夺舰护卫舰"
     ],
     [
       "A broad heavy frigate framed by hooked bronze wings and a high command crown. Four ember drives carry fourteen fixed plasma projectors; two medium and four small independent turrets guard its upper hull and belly.",
@@ -9864,35 +9864,35 @@
     ],
     [
       "Assault corvette",
-      "突击轻护舰"
+      "突击护卫艇"
     ],
     [
       "An autonomous assault corvette with 2 stern exhaust nozzles. 6 forward accelerator mouths fire kinetic slugs. 10 mass-driver turrets cover the hull. Lightweight systems and defences allow cheap machine production. No crew is required.",
-      "自主突击轻护舰，船尾有 2 个排气喷口。6 个前置加速炮发射动能弹丸。10 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
+      "自主突击护卫艇，船尾有 2 个排气喷口。6 个前置加速炮发射动能弹丸。10 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
     ],
     [
       "Ultra-light corvette",
-      "轻护舰（超轻型）"
+      "超轻型护卫艇"
     ],
     [
       "An autonomous ultra-light corvette with 6 stern exhaust nozzles. 8 forward accelerator mouths fire kinetic slugs. 10 mass-driver turrets cover the hull. Lightweight systems and defences allow cheap machine production. No crew is required.",
-      "自主型轻护舰的超轻型号，船尾有 6 个排气喷口。8 个前置加速炮发射动能弹丸。10 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
+      "自主超轻型护卫艇，船尾有 6 个排气喷口。8 个前置加速炮发射动能弹丸。10 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
     ],
     [
       "Armoured corvette",
-      "装甲轻护舰"
+      "装甲护卫艇"
     ],
     [
       "An autonomous armoured corvette with 1 stern exhaust nozzles. 12 forward accelerator mouths fire kinetic slugs. 10 mass-driver turrets cover the hull. Lightweight systems and defences allow cheap machine production. No crew is required.",
-      "自主装甲轻护舰，船尾有 1 个排气喷口。12 个前置加速炮发射动能弹丸。10 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
+      "自主装甲护卫艇，船尾有 1 个排气喷口。12 个前置加速炮发射动能弹丸。10 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
     ],
     [
       "Escort frigate",
-      "护航型护卫舰"
+      "护航护卫舰"
     ],
     [
       "An autonomous escort frigate with 8 stern exhaust nozzles. 14 mass-driver turrets cover the hull. Lightweight systems and defences allow cheap machine production. No crew is required.",
-      "自主护航型护卫舰，船尾有 8 个排气喷口。14 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
+      "自主护航护卫舰，船尾有 8 个排气喷口。14 门质量投射器炮塔覆盖船体。轻量化的系统和防御使自动化生产成本低廉。无需船员。"
     ],
     [
       "Fast frigate",
@@ -9912,7 +9912,7 @@
     ],
     [
       "Corvette",
-      "轻护舰"
+      "护卫艇"
     ],
     [
       "Frigate",
@@ -9920,19 +9920,19 @@
     ],
     [
       " and a corvette",
-      " 和一艘轻护舰"
+      " 和一艘护卫艇"
     ],
     [
       "a few fighters, rarely a corvette",
-      "少量战斗机，偶尔有一艘轻护舰"
+      "少量战斗机，偶尔有一艘护卫艇"
     ],
     [
       "fighters, maybe a corvette",
-      "战斗机，可能有一艘轻护舰"
+      "战斗机，可能有一艘护卫艇"
     ],
     [
       "heavy fighters and corvettes",
-      "重型战斗机和轻护舰"
+      "重型战斗机和护卫艇"
     ],
     [
       "a swarm with a frigate",
@@ -9940,7 +9940,7 @@
     ],
     [
       "WARSHIPS  ·  CORVETTES",
-      "战舰  ·  轻护舰"
+      "战舰  ·  护卫艇"
     ],
     [
       "WARSHIPS  ·  FRIGATES",
@@ -9956,15 +9956,15 @@
     ],
     [
       "M  ·  Corvettes & frigates",
-      "M  ·  轻护舰与护卫舰"
+      "M  ·  护卫艇与护卫舰"
     ],
     [
       "Corvette & freighter yard",
-      "轻护舰与货船船坞"
+      "护卫艇与货船船坞"
     ],
     [
       "Corvette and freighter yard: an armoured dock block with a great round fitting-out frame, gantry cranes and a crane spine along a free berth for ships up to about 150 m, watched over by a control tower.",
-      "轻护舰与货船船坞：一座装甲船坞区块，配有大型圆形舾装框架、龙门吊和一条沿空闲泊位布置的起重脊梁，可容纳约 150 m 以内的舰船，由一座控制塔监管。"
+      "护卫艇与货船船坞：一座装甲船坞区块，配有大型圆形舾装框架、龙门吊和一条沿空闲泊位布置的起重脊梁，可容纳约 150 m 以内的舰船，由一座控制塔监管。"
     ],
     [
       "Frigate dock",
@@ -9976,15 +9976,15 @@
     ],
     [
       "corvettes, transports and up",
-      "轻护舰、运输船及更大型"
+      "护卫艇、运输船及更大型"
     ],
     [
       "Pirate Salvage Corvette",
-      "海盗打捞轻护舰"
+      "海盗打捞护卫艇"
     ],
     [
       "Ochre cargo casings, layered armour and working salvage gear surround a compact corvette hull. Weathered containers carry the spoils of boarding runs; a rugged drive frame brings them home. The captain chooses its separate turret layout.",
-      "赭色货箱外壳、多层装甲和可用的打捞设备包围着紧凑的轻护舰船体。饱经风霜的货箱装着登舰行动的战利品；坚固的引擎框架把它们带回家。炮塔布局由船长另行选择。"
+      "赭色货箱外壳、多层装甲和可用的打捞设备包围着紧凑的护卫艇船体。饱经风霜的货箱装着登舰行动的战利品；坚固的引擎框架把它们带回家。炮塔布局由船长另行选择。"
     ],
     [
       "Pirate Boarding Frigate",
@@ -9996,7 +9996,7 @@
     ],
     [
       "Fast Escort Frigate",
-      "快速护航型护卫舰"
+      "快速护航护卫舰"
     ],
     [
       "Support Frigate",
@@ -10004,15 +10004,15 @@
     ],
     [
       "Fast Corvette",
-      "快速轻护舰"
+      "快速护卫艇"
     ],
     [
       "Heavy Corvette",
-      "轻护舰（重型）"
+      "重型护卫艇"
     ],
     [
       "Light Corvette",
-      "轻护舰（轻型）"
+      "轻型护卫艇"
     ],
     [
       "Line Frigate",
@@ -10028,11 +10028,11 @@
     ],
     [
       "Gun Corvette",
-      "炮击轻护舰"
+      "炮击护卫艇"
     ],
     [
       "Escort Corvette",
-      "护航轻护舰"
+      "护航护卫艇"
     ],
     [
       "Shield Frigate",
@@ -10040,39 +10040,39 @@
     ],
     [
       "Picket Corvette",
-      "哨戒轻护舰"
+      "哨戒护卫艇"
     ],
     [
       "Patrol Corvette",
-      "巡逻轻护舰"
+      "巡逻护卫艇"
     ],
     [
       "Armoured Corvette",
-      "装甲轻护舰"
+      "装甲护卫艇"
     ],
     [
       "The Union's heaviest fighter: a long white-and-green hull with heavy plasma in the nose and a shield generator built for a corvette. Slow to kill, slow to kill with.",
-      "联盟最重的战斗机：长长的白绿色船体，机鼻里是重型等离子炮，护盾发生器是按轻护舰的规格装的。难被击杀，杀敌也慢。"
+      "联盟最重的战斗机：长长的白绿色船体，机鼻里是重型等离子炮，护盾发生器是按护卫艇的规格装的。难被击杀，杀敌也慢。"
     ],
     [
       "A heavy fighter like a slab of foundry steel: six drives, plasma guns and mass drivers in the nose and armour a corvette would envy. It needs a long run-up to turn.",
-      "像一块铸造厂钢板的重型战斗机：六台引擎，机鼻里是等离子炮和质量投射器，装甲连轻护舰都会眼红。转向需要很长的助跑。"
+      "像一块铸造厂钢板的重型战斗机：六台引擎，机鼻里是等离子炮和质量投射器，装甲连护卫艇都会眼红。转向需要很长的助跑。"
     ],
     [
       "Experience: enemies destroyed, by their size (a fighter 190-450, a corvette 1,100, a destroyer 2,600, a battleship 6,000; 40 % for a kill of your other ships), missions, mining (by the ore's worth; rare finds 100), what you sell by hand (0.3 % of the sale), salvage, every new sector (600).",
-      "经验：击毁敌人，按其大小计（战斗机 190-450，轻护舰 1,100，驱逐舰 2,600，战列舰 6,000；击毁你的其他飞船获得 40 %）、任务、采矿（按矿石价值；稀有发现 100）、手动出售（售价的 0.3 %）、打捞、每个新星区（600）。"
+      "经验：击毁敌人，按其大小计（战斗机 190-450，护卫艇 1,100，驱逐舰 2,600，战列舰 6,000；击毁你的其他飞船获得 40 %）、任务、采矿（按矿石价值；稀有发现 100）、手动出售（售价的 0.3 %）、打捞、每个新星区（600）。"
     ],
     [
       "Corvettes, frigates",
-      "轻护舰、护卫舰"
+      "护卫艇、护卫舰"
     ],
     [
       "Up to corvettes",
-      "至少为轻护舰"
+      "最高至护卫艇"
     ],
     [
       "a corvette and %d fighters",
-      "一艘轻护舰和 %d 战斗机"
+      "一艘护卫艇和 %d 战斗机"
     ],
     [
       "Bloodtalon",
@@ -10516,7 +10516,7 @@
     ],
     [
       "Eight hundred metres of scrapyard on four drives. The whole bow is a throat: an armoured collar, six rings of teeth turning against each other and two rollers behind them. Its beam draws in any wreck up to a corvette's size, and dead void beasts as well, and grinds them whole within a minute or two. That is some twenty times a Reclaimer's pace, for a quarter of the materials and nothing to learn a blueprint from. Two cannon turrets and eight point-defence lasers cover it from every side. Every human yard that builds large hulls sells it.",
-      "四台引擎推着一座长达八百米的废船拆解场。舰首的装甲环内，六圈利齿相向旋转，后方还有两根滚轴。牵引光束能吸入轻护舰及以下舰船的残骸，也能拖入虚空巨兽的尸体，一两分钟便可整具粉碎。处理速度约为 Packrat 回收型 的二十倍，代价是只能回收四分之一的材料，也无法从中获取蓝图。两座加农炮塔和八门点防御激光炮提供全向掩护。凡是能建造大型舰体的人类船厂都出售这艘船。"
+      "四台引擎推着一座长达八百米的废船拆解场。舰首的装甲环内，六圈利齿相向旋转，后方还有两根滚轴。牵引光束能吸入护卫艇及以下舰船的残骸，也能拖入虚空巨兽的尸体，一两分钟便可整具粉碎。处理速度约为 Packrat 回收型 的二十倍，代价是只能回收四分之一的材料，也无法从中获取蓝图。两座加农炮塔和八门点防御激光炮提供全向掩护。凡是能建造大型舰体的人类船厂都出售这艘船。"
     ],
     [
       "Wreck Grinder",
@@ -10528,7 +10528,7 @@
     ],
     [
       "The Axiom waste nothing, but they build cheaply. This eight hundred metre machine is a crude copy of a human wreck grinder with a furnace behind its teeth and one great eye where the bridge should be: any wreck up to a corvette's size goes in at the bow, structural alloy and energy cells come out for the next drones. It is slower and weaker than even the clans' Ripgut, and most of what it swallows goes up in slag. After a battle the machines send it to clear the field. No crew is required.",
-      "The Axiom 从不浪费资源，造船也极尽节省。这台长八百米的机器粗略仿制了人类的残骸粉碎船，在利齿后装上熔炉，舰桥的位置则是一只巨眼。轻护舰及以下舰船的残骸从舰首送入，产出的结构合金和能量电池可用于制造下一批无人机。它比氏族的 Ripgut 还慢、还脆弱，吞下的残骸大半都成了炉渣。战斗结束后，机械部队会派它清理战场。无需船员。"
+      "The Axiom 从不浪费资源，造船也极尽节省。这台长八百米的机器粗略仿制了人类的残骸粉碎船，在利齿后装上熔炉，舰桥的位置则是一只巨眼。护卫艇及以下舰船的残骸从舰首送入，产出的结构合金和能量电池可用于制造下一批无人机。它比氏族的 Ripgut 还慢、还脆弱，吞下的残骸大半都成了炉渣。战斗结束后，机械部队会派它清理战场。无需船员。"
     ],
     [
       "Wreck Smelting Machine",
@@ -10540,7 +10540,7 @@
     ],
     [
       "The clans never paid for the Gullet's plans, and it shows. The same great throat sits on a hull of salvaged plate under layers of black and red paint, with half its teeth recast from old armour. It swallows what the Gullet does - any wreck up to a corvette, dead void beasts too - but its mill turns a third slower, its holds are smaller and its shield is a class lighter. Only the clans' yards build it.",
-      "一看就知道，氏族没花钱买过 Gullet 的图纸。巨口还是那张巨口，层层黑红涂漆下的舰体却是用回收的金属板拼成的，半数利齿也由旧装甲重铸而成。和 Gullet 一样，它能吞下轻护舰及以下舰船的残骸和虚空巨兽的尸体，但粉碎机转速低了三分之一，货舱更小，护盾也低了一级。只有氏族船厂建造此舰。"
+      "一看就知道，氏族没花钱买过 Gullet 的图纸。巨口还是那张巨口，层层黑红涂漆下的舰体却是用回收的金属板拼成的，半数利齿也由旧装甲重铸而成。和 Gullet 一样，它能吞下护卫艇及以下舰船的残骸和虚空巨兽的尸体，但粉碎机转速低了三分之一，货舱更小，护盾也低了一级。只有氏族船厂建造此舰。"
     ],
     [
       "Clan Wreck Grinder",
@@ -10716,7 +10716,7 @@
     ],
     [
       "Right-click the leader with this ship selected and choose Join its fleet. The role Capital ships first suits it best: it goes for corvettes and larger ships near the leader.",
-      "选中这艘船，右键点击领队并选择“加入其舰队”。它最适合“优先攻击主力舰”角色：攻击领队附近的轻护舰及更大型的舰船。"
+      "选中这艘船，右键点击领队并选择“加入其舰队”。它最适合“优先攻击主力舰”角色：攻击领队附近的护卫艇及更大型的舰船。"
     ],
     [
       "Holds its own in a dogfight",
@@ -10760,7 +10760,7 @@
     ],
     [
       "Cannon turrets: {medium}. They turn towards the enemy by themselves and hit corvettes, frigates and freighters.",
-      "加农炮塔：{medium}。它们会自行转向敌人，打击轻护舰、护卫舰和货船。"
+      "加农炮塔：{medium}。它们会自行转向敌人，打击护卫艇、护卫舰和货船。"
     ],
     [
       "The Forge brings the guns of a battleship to Axiom construction sites. It raises the stations there without a single crew member aboard.",
@@ -10792,7 +10792,7 @@
     ],
     [
       "Light turrets: {pd}. They shoot down missiles and drive off single fighters. Against a corvette it needs an escort.",
-      "轻型炮塔：{pd}。可击落导弹并赶走落单的战斗机。对抗轻护舰时需要护航。"
+      "轻型炮塔：{pd}。可击落导弹并赶走落单的战斗机。对抗护卫艇时需要护航。"
     ],
     [
       "Four jointed arms feed rock into a crusher. This small mining machine works in the asteroid belts without a single person aboard.",
@@ -10912,11 +10912,11 @@
     ],
     [
       "This bright red cutter is a familiar sight at customs posts and rescue stations. It is a simple, affordable corvette for guarding a sector.",
-      "这艘鲜红色的巡逻舰是海关哨站和救援空间站的常见身影。作为轻护舰，它简单实惠，适合守卫星区。"
+      "这艘鲜红色的巡逻舰是海关哨站和救援空间站的常见身影。作为护卫艇，它简单实惠，适合守卫星区。"
     ],
     [
       "Ochre containers line the hull of this compact clan corvette. No other human gun corvette carries as much armour or as large a hold on a raid.",
-      "这艘紧凑的氏族轻护舰，舰体上排满了赭色货箱。在人类的炮击轻护舰中，没有哪一艘能带着这么厚的装甲和这么大的货舱去劫掠。"
+      "这艘紧凑的氏族护卫艇，舰体上排满了赭色货箱。在人类的炮击护卫艇中，没有哪一艘能带着这么厚的装甲和这么大的货舱去劫掠。"
     ],
     [
       "Railguns built into the hull: {bow}. They fire only straight ahead, so point the bow at the target.",
@@ -11000,7 +11000,7 @@
     ],
     [
       "A long pointed bow hides the railgun of this fast corvette. Only its lighter sister, the Dawnlance, outruns it in Helion service.",
-      "尖长的舰首藏着这艘快速轻护舰的磁轨炮。在 Helion 现役中，只有更轻的姊妹舰 Dawnlance 比它快。"
+      "尖长的舰首藏着这艘快速护卫艇的磁轨炮。在 Helion 现役中，只有更轻的姊妹舰 Dawnlance 比它快。"
     ],
     [
       "When a shipment cannot wait for the next convoy, the Dawnshield sails alone. This armed freighter carries about two thirds of a Caravan's load.",
@@ -11172,7 +11172,7 @@
     ],
     [
       "With Automation, Auto grind it looks for wrecks, draws each one into its throat and grinds it up. Everything up to a corvette's size fits, and even a corvette is gone in under two minutes. At the helm, target a wreck within 2 km and press {key:Tractor}.",
-      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入轻护舰及以下舰船的残骸。粉碎一艘轻护舰的残骸用时不到两分钟。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
+      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入护卫艇及以下舰船的残骸。粉碎一艘护卫艇的残骸用时不到两分钟。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
     ],
     [
       "Takes dead void beasts too",
@@ -11196,7 +11196,7 @@
     ],
     [
       "With Automation, Auto grind it looks for wrecks, draws each one into its throat and melts it down. Everything up to a corvette's size fits, and dead void beasts too. What comes aboard is structural alloy and energy cells, whatever the wreck was made of. At the helm, target a wreck within 2 km and press {key:Tractor}.",
-      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入轻护舰及以下舰船的残骸。它还能熔炼虚空巨兽的尸体。无论残骸由何种材料构成，熔炼后装入货舱的都是结构合金和能量电池。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
+      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入护卫艇及以下舰船的残骸。它还能熔炼虚空巨兽的尸体。无论残骸由何种材料构成，熔炼后装入货舱的都是结构合金和能量电池。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
     ],
     [
       "The clans built their own Gullet from stolen drawings and salvaged plate. It is slower and weaker than the original, and just as hungry.",
@@ -11204,7 +11204,7 @@
     ],
     [
       "With Automation, Auto grind it looks for wrecks, draws each one into its throat and grinds it up. Everything up to a corvette's size fits, and a corvette takes it less than three minutes. At the helm, target a wreck within 2 km and press {key:Tractor}.",
-      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入轻护舰及以下舰船的残骸。粉碎一艘轻护舰的残骸用时不到三分钟。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
+      "开启“自动化”中的“自动粉碎”后，舰船会自动搜寻并吸入护卫艇及以下舰船的残骸。粉碎一艘护卫艇的残骸用时不到三分钟。手动驾驶时，锁定2 km内的残骸并按下{key:Tractor}。"
     ],
     [
       "A shipyard lends it to pilots who have lost everything. It has no crew berths and takes no orders on the map.",
@@ -11252,7 +11252,7 @@
     ],
     [
       "It has berths for {crew} people, more than it needs itself. When you lose a corvette or a larger ship, some of the crew may get away in escape pods. Select the pod on the map, right-click the tug and choose Crew transfer: as many come aboard as there are free berths.",
-      "它有可容纳 {crew} 人的铺位，超过自身所需。当你失去一艘轻护舰或更大的飞船时，部分船员可能乘逃生舱脱险。在地图上选中逃生舱，右键点击拖船并选择“船员转运”：有多少空铺位，就接上多少人。"
+      "它有可容纳 {crew} 人的铺位，超过自身所需。当你失去一艘护卫艇或更大的飞船时，部分船员可能乘逃生舱脱险。在地图上选中逃生舱，右键点击拖船并选择“船员转运”：有多少空铺位，就接上多少人。"
     ],
     [
       "Two armoured outriggers carry the engines of the Redwake. It is the largest hull the clans' yards still turn out.",
@@ -11364,7 +11364,7 @@
     ],
     [
       "A rift of level 1 or 2 may bring one corvette, from level 3 on there is always at least one. A Rift Nest hatches it too.",
-      "1 级或 2 级裂隙可能带来一艘轻护舰，从 3 级起则必定至少有一艘。“裂隙巢穴”也会孵化它。"
+      "1 级或 2 级裂隙可能带来一艘护卫艇，从 3 级起则必定至少有一艘。“裂隙巢穴”也会孵化它。"
     ],
     [
       "Comes through the great rift",
@@ -11516,7 +11516,7 @@
     ],
     [
       "This heavyweight of the Red Meridian fleet looks like a flying strongroom. Pilots trade a quick turn for staying power.",
-      "赤 Meridian 舰队的这架重量级战机，看起来像一座会飞的金库。飞行员牺牲了转向速度，换来持久作战的能力。"
+      "Red Meridian 舰队的这架重量级战机，看起来像一座会飞的金库。飞行员牺牲了转向速度，换来持久作战的能力。"
     ],
     [
       "     ... and {0} more",
@@ -11668,19 +11668,19 @@
     ],
     [
       "Too big for the grinder: it swallows wrecks up to a corvette's size",
-      "残骸过大，粉碎机最多只能处理轻护舰大小的残骸"
+      "残骸过大，粉碎机最多只能处理护卫艇大小的残骸"
     ],
     [
       "Flies to the wrecks within its range, draws each one into its throat and grinds it up - ships up to a corvette's size, and void carcasses. It is quick and burns no energy cells, but only a quarter of what a Reclaimer would get reaches its holds. A carcass leaves void goods worth about a quarter of its price. It sells what it got by the settings below.",
-      "自动飞往作业范围内的残骸，逐一吸入巨口粉碎。可处理轻护舰及以下舰船的残骸和虚空生物尸体。作业速度快，无需消耗能量电池，但材料回收量仅为 Packrat 回收型的四分之一。处理尸体所得虚空货物的价值约为完整尸体售价的四分之一。所得货物将按下方设置出售。"
+      "自动飞往作业范围内的残骸，逐一吸入巨口粉碎。可处理护卫艇及以下舰船的残骸和虚空生物尸体。作业速度快，无需消耗能量电池，但材料回收量仅为 Packrat 回收型的四分之一。处理尸体所得虚空货物的价值约为完整尸体售价的四分之一。所得货物将按下方设置出售。"
     ],
     [
       "The nearest of either: ships' wrecks up to a corvette's size, and the carcasses of Void Drifters.",
-      "就近处理轻护舰及以下舰船的残骸或虚空漂流者的尸体。"
+      "就近处理护卫艇及以下舰船的残骸或虚空漂流者的尸体。"
     ],
     [
       "2,000 tonnes and up: medium transports and corvettes. Fewer jobs, more from each. Carcasses are not weighed.",
-      "2,000 吨及以上，包括中型运输船和轻护舰。作业次数较少，单次收益较高。尸体不受重量限制。"
+      "2,000 吨及以上，包括中型运输船和护卫艇。作业次数较少，单次收益较高。尸体不受重量限制。"
     ],
     [
       "Pay %s",
